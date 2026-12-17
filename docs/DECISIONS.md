@@ -534,3 +534,13 @@ Approved by the founder on 1 December 2026. An inner page carried 12 shell contr
 - **Growing tools.** The Make gate marks Game maker and Media studio with the sprout and "Growing: some parts are not ready yet" (`GROWING_PLACES`, new key `kok.growingTool`); the tools are untouched.
 - **Counted on a phone (390x844, Turkish, `button-audit.mjs`).** Shell controls on an inner page 12 to 9: the mark, the Menu and the five gates are 7; the two trail links ("Entrance / Gate") of the pages behind a gate remain and are not part of this change. Lesson list: 29 buttons to 3 (one per level). Settings: 9 buttons to 2, with 2 selects. Lesson page: the script switch (2 buttons) is gone.
 - **Not touched.** The five gates, the answer buttons in lessons, the learning-path screen, the record's backup and restore, the studio, game maker, media studio and lab, `public/sw.js`, the Charter checks and `GOVERNANCE.md`.
+
+## 75. The collective's signature
+
+The school is made in the Imaginistan collective, so the footer carries a quiet "by Imaginistan" signature that links to `https://imaginistan.org`. No new dependency.
+
+- **Where.** In the footer only, so on the entrance and on `/about` (`ShellFoot`, entry 74), on a line under the founders' credit. It stands beside the founder attribution and never replaces it; the Menu's attribution line is unchanged.
+- **How.** `src/components/attribution/by-collective.tsx`: the collective's mark drawn inline in one colour (the ink of either theme, no image file, nothing fetched) and the words from the message `project.byCollective`. At most 150 px wide, opacity 0.65, a 44 px target. It is a plain link with `rel="noreferrer noopener"` and `referrerPolicy="no-referrer"`, like every other outside link, so following it tells the other site nothing about the school or the learner. The footer does not print.
+- **Configuration.** `project.collectiveName` and `project.collectiveUrl` in `config/project.ts` (`NEXT_PUBLIC_COLLECTIVE_NAME`, `NEXT_PUBLIC_COLLECTIVE_URL`). An empty URL draws no signature: a fork outside the collective turns it off without touching the founder attribution, which the licence keeps.
+- **Words.** "by Imaginistan" is the collective's signature and is shown as it is in the interface languages, except Kurmanji, which keeps no English interface text (`translated.test.ts`) and says "ji aliyê Imaginistan ve". That line is a draft for a native speaker to review. The text is always laid out left to right.
+- **Not touched.** The founders' line, `public/sw.js`, the Charter checks and `GOVERNANCE.md`.

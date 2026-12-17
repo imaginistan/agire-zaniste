@@ -8,6 +8,7 @@
 import Link from "next/link";
 import type { CSSProperties, ReactNode } from "react";
 import { project } from "@config/project";
+import { ByCollective } from "@/components/attribution/by-collective";
 import { KokMark } from "@/components/kok/kok-mark";
 import { HydrationMarker } from "@/components/pwa/hydration-marker";
 import { ServiceWorkerRegistrar } from "@/components/pwa/service-worker-registrar";
@@ -74,6 +75,7 @@ export function AppShell({ locale, children }: { locale: UiLocale; children: Rea
             <p className="foot-credit">
               {project.name} · {t("diploma.founded", { name: project.founderName })} · {project.codeLicense}
             </p>
+            <ByCollective label={t("project.byCollective", { name: project.collectiveName })} />
           </div>
         </footer>
       </ShellFoot>

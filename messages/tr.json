@@ -643,6 +643,7 @@
   "game.tpl.robot.title": "Robot ve elma",
   "game.tpl.robot.wall": "Duvar!",
   "studio.defaultTeacher": "Öğreten",
+  "project.byCollective": "by {name}",
   "project.tagline": "Devletsiz ve tehlike altındaki diller için açık dijital okul",
   "project.teacherCollective": "{name} öğretenler kolektifi",
   "settings.ai.downloadProgress": "Model indiriliyor… %{percent}",

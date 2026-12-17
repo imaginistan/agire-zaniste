@@ -306,6 +306,10 @@ test("the footer stands on the entrance and on /about and on no other page; the 
     await expect(foot, url).toHaveCount(1);
     await expect(foot.locator(".foot-credit"), url).toContainText("Esat Kaya & Ahmet Argiş");
     await expect(foot.locator(".foot-credit"), url).toContainText("AGPL-3.0-or-later");
+    // The collective's signature stands under the founders' line, never in its place.
+    const by = foot.locator("[data-by-collective]");
+    await expect(by, url).toHaveAttribute("href", "https://imaginistan.org");
+    await expect(by, url).toContainText("Imaginistan");
   }
   for (const url of ["/tr/gate/learn", "/tr/learn", "/tr/learn/ku-kurmanji", "/tr/library", "/tr/settings", "/tr/record", "/tr/diploma", "/tr/credits", "/ku-sorani/gate/make"]) {
     await open(page, url);
