@@ -10,7 +10,7 @@ Any community can run its own school. The app is a standard Next.js application.
 ## Steps
 
 ```bash
-git clone https://github.com/kayaesatt-byte/agire-zaniste.git
+git clone https://github.com/imaginistan/agire-zaniste.git
 cd agire-zaniste
 npm install
 cp .env.example .env.local      # fill in what you need (everything is optional)

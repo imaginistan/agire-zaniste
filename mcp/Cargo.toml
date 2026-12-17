@@ -6,7 +6,7 @@ rust-version = "1.88"
 description = "Read-only MCP server for the public content of Agirê Zanistê: search lessons, books and films and prepare a learning path that opens in the app"
 license = "AGPL-3.0-or-later"
 authors = ["Esat Kaya", "Ahmet Argiş"]
-repository = "https://github.com/kayaesatt-byte/agire-zaniste"
+repository = "https://github.com/imaginistan/agire-zaniste"
 readme = "README.md"
 publish = false
 

@@ -16,7 +16,7 @@
  * (LICENSE-ADDITIONAL-TERMS.md).
  */
 
-const repoOwner = process.env.NEXT_PUBLIC_REPO_OWNER ?? "kayaesatt-byte";
+const repoOwner = process.env.NEXT_PUBLIC_REPO_OWNER ?? "imaginistan";
 const repoName = process.env.NEXT_PUBLIC_REPO_NAME ?? "agire-zaniste";
 const projectName = process.env.NEXT_PUBLIC_PROJECT_NAME ?? "Agirê Zanistê";
 
