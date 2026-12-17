@@ -642,6 +642,7 @@
   "game.tpl.robot.title": "Robot and apple",
   "game.tpl.robot.wall": "Wall!",
   "studio.defaultTeacher": "Teacher",
+  "project.byCollective": "by {name}",
   "project.tagline": "Open digital school for stateless and endangered languages",
   "project.teacherCollective": "{name} teacher collective",
   "settings.ai.downloadProgress": "Downloading the model… {percent}%",

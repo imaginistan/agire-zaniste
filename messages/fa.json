@@ -642,6 +642,7 @@
   "game.tpl.robot.title": "ربات و سیب",
   "game.tpl.robot.wall": "دیوار!",
   "studio.defaultTeacher": "معلم",
+  "project.byCollective": "by {name}",
   "project.tagline": "مدرسهٔ دیجیتال باز برای زبان‌های بی‌دولت و در معرض خطر",
   "project.teacherCollective": "جمع معلمان {name}",
   "settings.ai.downloadProgress": "در حال دانلود مدل… {percent}٪",

@@ -642,6 +642,7 @@
   "game.tpl.robot.title": "Robot û sêv",
   "game.tpl.robot.wall": "Dîwar!",
   "studio.defaultTeacher": "Mamoste",
+  "project.byCollective": "ji aliyê {name} ve",
   "project.tagline": "Dibistana dîjîtal a vekirî ji bo zimanên bêdewlet û di xetereyê de",
   "project.teacherCollective": "kolektîfa mamosteyan a {name}",
   "settings.ai.downloadProgress": "Model tê daxistin… %{percent}",

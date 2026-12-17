@@ -642,6 +642,7 @@
   "game.tpl.robot.title": "الروبوت والتفاحة",
   "game.tpl.robot.wall": "جدار!",
   "studio.defaultTeacher": "معلّم",
+  "project.byCollective": "by {name}",
   "project.tagline": "مدرسة رقمية مفتوحة للغات التي لا دولة لها والمهددة بالاندثار",
   "project.teacherCollective": "جماعة معلّمي {name}",
   "settings.ai.downloadProgress": "جارٍ تنزيل النموذج… {percent}٪",

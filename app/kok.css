@@ -234,6 +234,10 @@ body:has(.kok-home) .shell-main{max-width:none;padding:0}
 .kok.foot nav{display:flex;flex-wrap:wrap;gap:0 16px}
 .kok.foot nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-weight:500}
 .kok .foot-credit{flex-basis:100%;font-size:13px;color:var(--ink3)}
+/* The collective's signature: quiet, under the founders' line, never in its place. */
+.kok .by-collective{display:inline-flex;align-items:center;gap:7px;min-height:44px;max-width:150px;opacity:.65;color:var(--ink);font:500 13.5px/1 var(--sans);text-decoration:none;white-space:nowrap}
+.kok .by-collective:hover,.kok .by-collective:focus-visible{opacity:.9}
+.kok .by-collective svg{width:16px;height:18px;flex:none;fill:currentColor;stroke:currentColor}
 /* Phones: the bottom bar is fixed, so the page and the footer end above it. */
 @media (max-width:899.98px){
   .kok-shell{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}

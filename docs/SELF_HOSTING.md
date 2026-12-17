@@ -27,6 +27,7 @@ Put a reverse proxy (Caddy, nginx) with HTTPS in front. The `content/` folder mu
 | `NEXT_PUBLIC_PROJECT_NAME`, `NEXT_PUBLIC_PROJECT_SLUG` | no | Shown in the UI and manifest |
 | `NEXT_PUBLIC_PROJECT_TAGLINE` | no | Replaces the tagline in every language; leave unset to show the translated tagline (`project.tagline` in `messages/*.json`) |
 | `NEXT_PUBLIC_FOUNDER_NAME`, `NEXT_PUBLIC_FOUNDER_URL` | no | Founder attribution (keep it; licence) |
+| `NEXT_PUBLIC_COLLECTIVE_NAME`, `NEXT_PUBLIC_COLLECTIVE_URL` | no | The quiet "by Imaginistan" signature in the footer and its link (default `https://imaginistan.org`). A fork outside the collective sets the URL to `""` and the signature is not drawn; the founder attribution stays |
 | `NEXT_PUBLIC_ISSUER_URL`, `NEXT_PUBLIC_ISSUER_NAME` | for diplomas | Public URL of this deployment; name of the issuing organisation |
 | `ISSUER_PRIVATE_KEY` | for signed diplomas | `npm run keys:generate`; never commit |
 | `LLM_PROVIDER`, `LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL` | for the AI assistant | `openai-compatible` works with Ollama: `LLM_BASE_URL=http://localhost:11434/v1 LLM_MODEL=llama3` |

@@ -33,6 +33,13 @@ export const project = {
   /** Founder attribution (preserved under AGPLv3 §7(b), see LICENSE-ADDITIONAL-TERMS.md). */
   founderName: process.env.NEXT_PUBLIC_FOUNDER_NAME ?? "Esat Kaya & Ahmet Argiş",
   founderUrl: process.env.NEXT_PUBLIC_FOUNDER_URL ?? "",
+  /**
+   * The collective the school is made in, shown as a quiet "by …" signature under the founders'
+   * line in the footer. It stands beside the founder attribution and never replaces it. A fork that
+   * is not part of the collective sets NEXT_PUBLIC_COLLECTIVE_URL="" and the signature is not drawn.
+   */
+  collectiveName: process.env.NEXT_PUBLIC_COLLECTIVE_NAME ?? "Imaginistan",
+  collectiveUrl: process.env.NEXT_PUBLIC_COLLECTIVE_URL ?? "https://imaginistan.org",
   /** GitHub repository that receives teacher pull requests. */
   repoOwner,
   repoName,

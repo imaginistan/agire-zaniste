@@ -642,6 +642,7 @@
   "game.tpl.robot.title": "ڕۆبۆت و سێو",
   "game.tpl.robot.wall": "دیوار!",
   "studio.defaultTeacher": "مامۆستا",
+  "project.byCollective": "by {name}",
   "project.tagline": "قوتابخانەی دیجیتاڵیی کراوە بۆ ئەو زمانانەی دەوڵەتیان نییە و لە مەترسیدان",
   "project.teacherCollective": "کۆمەڵەی مامۆستایانی {name}",
   "settings.ai.downloadProgress": "مۆدێلەکە دادەبەزێت… {percent}٪",
