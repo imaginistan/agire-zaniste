@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "1.0",
+  "id": "vurnayise-madeyi",
+  "language": "ku-zazaki",
+  "level": 3,
+  "type": "logic",
+  "subject": "chemistry",
+  "title": "Vurnayîşê madeyî",
+  "description": "Vurnayîşo fizîkî yan kîmyayî? Bifikire û cewab bide.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "Kamcîn vurnayîş madeyêka newîye virazeno?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Veşayîşê darî",
+          "emoji": "🔥",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Bîyayîşê cemedî bi awe",
+          "emoji": "🧊",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Şikîyayîşê camî",
+          "emoji": "🪟",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Wexto ke dar vêşeno, wele û dû virazîyenê: made vurîyayo."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "Sole awe de vindî bî. Ma şenê reyna bigîrê?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Ê, wexto ke awe bibo buxar sole maneno",
+          "emoji": "🧂",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Nê, sole vindî bî",
+          "emoji": "❌",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Tena bi mexnatîs",
+          "emoji": "🧲",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Ena vurnayîşêko fizîkî yo: sole hema uca de yo."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "Adirî rê çi lazim o?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Veşnayox, oksîjen û germîye",
+          "emoji": "🔥",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Tena awe",
+          "emoji": "💧",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Tena roşnî",
+          "emoji": "💡",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Nê hîrê çîyî pîya adir virazenê. Eke yew kêm bo, adir hewl beno."
+    }
+  ]
+}

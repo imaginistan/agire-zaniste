@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "1.0",
+  "id": "riwek-u-jiyan",
+  "language": "ku-kurmanji",
+  "level": 1,
+  "type": "memory",
+  "subject": "biology",
+  "title": "Riwek û jiyan",
+  "description": "Peyvan û wêneyan cot bike.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "pel",
+      "prompt": {
+        "text": "pel",
+        "audioUrl": null
+      },
+      "match": {
+        "emoji": "🍃",
+        "audioUrl": null
+      }
+    },
+    {
+      "id": "tov",
+      "prompt": {
+        "text": "tov",
+        "audioUrl": null
+      },
+      "match": {
+        "emoji": "🌰",
+        "audioUrl": null
+      }
+    },
+    {
+      "id": "sitil",
+      "prompt": {
+        "text": "şitil",
+        "audioUrl": null
+      },
+      "match": {
+        "emoji": "🌱",
+        "audioUrl": null
+      }
+    },
+    {
+      "id": "kulilk",
+      "prompt": {
+        "text": "kulîlk",
+        "audioUrl": null
+      },
+      "match": {
+        "emoji": "🌸",
+        "audioUrl": null
+      }
+    },
+    {
+      "id": "dar",
+      "prompt": {
+        "text": "dar",
+        "audioUrl": null
+      },
+      "match": {
+        "emoji": "🌳",
+        "audioUrl": null
+      }
+    },
+    {
+      "id": "roj",
+      "prompt": {
+        "text": "roj",
+        "audioUrl": null
+      },
+      "match": {
+        "emoji": "🌞",
+        "audioUrl": null
+      }
+    }
+  ]
+}

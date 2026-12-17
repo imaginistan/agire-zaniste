@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "1.0",
+  "id": "hucre-u-fotosentez",
+  "language": "ku-zazaki",
+  "level": 3,
+  "type": "logic",
+  "subject": "biology",
+  "title": "Hucre û fotosentez",
+  "description": "Persê yewîna ciwîyayîşî û werdê nebatan ser.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "Yewîna ciwîyayîşî ya tewr qije çi ya?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Hucre",
+          "emoji": "🦠",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Kemer",
+          "emoji": "🪨",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Çirike",
+          "emoji": "💧",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Heme ciwîyayî hucreyan ra virazîyayê; tayê tena yew hucre yê."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "Nebatî fotosentez de çi şuxulnenê?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Roşnîya rojî, awe û karbondîoksît",
+          "emoji": "🌞",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Tena hard",
+          "emoji": "🟫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Şit û nan",
+          "emoji": "🍞",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Pelgê keskî roşnî gênê û aweyî û karbondîoksîtî kenê werd."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "Seba dîyayîşê hucreyan ma çi şuxulnenê?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Mîkroskop",
+          "emoji": "🔬",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Teleskop",
+          "emoji": "🔭",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Mexnatîs",
+          "emoji": "🧲",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Hucreyî zaf qij ê; mîkroskop înan gird musneno."
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "version": 1,
+  "id": "mother-tongue-teaching",
+  "edition": "2026-1",
+  "title": {
+    "en": "Teaching in the mother tongue",
+    "tr": "Ana dilde öğretim"
+  },
+  "summary": {
+    "en": "Teacher training, first level: write, translate, record, review and sequence lessons in this app, and use them with children. Every assignment is real work in the school.",
+    "tr": "Öğreten yetiştirme, birinci düzey: bu uygulamada ders yaz, çevir, seslendir, incele ve sırala; dersleri çocuklarla kullan. Her ödev okulda gerçek bir iştir."
+  },
+  "level": 1,
+  "participation": {
+    "en": "Self-paced and individual, on the learner's own device, online or offline; the last module includes practice with children.",
+    "tr": "Kendi hızında ve bireysel, öğrenenin kendi cihazında, internetli ya da internetsiz; son modül çocuklarla uygulama içerir."
+  },
+  "qualityAssurance": {
+    "en": "Peer review: each module's evidence is read and signed by at least two reviewers, identified by their public keys. There is no institutional quality assurance.",
+    "tr": "Hakem incelemesi: her modülün kanıtını açık anahtarlarıyla tanınan en az iki hakem okur ve imzalar. Kurumsal bir kalite güvencesi yoktur."
+  },
+  "modules": [
+    {
+      "id": "write-a-lesson",
+      "level": 1,
+      "title": {
+        "en": "Writing a first lesson",
+        "tr": "İlk dersi yazmak"
+      },
+      "description": {
+        "en": "Plan and write one complete lesson for children in your language with the teacher studio.",
+        "tr": "Öğreten atölyesiyle kendi dilinde çocuklar için eksiksiz bir ders planla ve yaz."
+      },
+      "reading": {
+        "placeholder": true,
+        "text": {
+          "en": "[Placeholder] The reading text of this module has not been written yet. Teachers and academics will write it; until then, this module is assessed on its practical assignment alone.",
+          "tr": "[Yer tutucu] Bu modülün okuma metni henüz yazılmadı. Metni öğretenler ve akademisyenler yazacak; o zamana kadar modül yalnızca uygulama ödeviyle değerlendirilir."
+        }
+      },
+      "outcomes": [
+        {
+          "en": "Choose a level and a single learning goal for one lesson.",
+          "tr": "Bir ders için bir seviye ve tek bir öğrenme hedefi seçer."
+        },
+        {
+          "en": "Write a complete, valid lesson in the teacher studio.",
+          "tr": "Öğreten atölyesinde eksiksiz ve geçerli bir ders yazar."
+        },
+        {
+          "en": "Explain why the lesson's cards are in the order they are.",
+          "tr": "Dersteki kartların neden bu sırada olduğunu açıklar."
+        }
+      ],
+      "workloadHours": 12,
+      "indicativeCredits": 0.5,
+      "evidence": [
+        {
+          "id": "reading",
+          "kind": "reading",
+          "proof": "read-confirmation",
+          "title": {
+            "en": "Reading",
+            "tr": "Okuma"
+          },
+          "task": {
+            "en": "Read the module text, then confirm. The app keeps the text's SHA-256, so your record names the exact version you read.",
+            "tr": "Modül metnini oku, sonra onayla. Uygulama metnin SHA-256 özetini saklar; böylece kaydın tam olarak hangi sürümü okuduğunu gösterir."
+          }
+        },
+        {
+          "id": "lesson",
+          "kind": "assignment",
+          "proof": "studio-lesson",
+          "title": {
+            "en": "Write a lesson in the studio",
+            "tr": "Atölyede bir ders yaz"
+          },
+          "task": {
+            "en": "Open the teacher studio and write a lesson in your language for one level: describe it to the assistant or build it card by card, check the preview, and keep the draft. Then come back here and attach the draft. You do not need to publish it.",
+            "tr": "Öğreten atölyesini aç ve bir seviye için kendi dilinde bir ders yaz: asistana anlat ya da kart kart kur, önizlemeyi kontrol et ve taslağı sakla. Sonra buraya dön ve taslağı ekle. Yayımlaman gerekmez."
+          }
+        },
+        {
+          "id": "review",
+          "kind": "assessment",
+          "proof": "peer-review",
+          "title": {
+            "en": "Assessment: peer review",
+            "tr": "Değerlendirme: hakem incelemesi"
+          },
+          "task": {
+            "en": "Export your evidence and hand it to 2 reviewers, phone to phone. Each reviewer reads it on their own device and signs it or declines with a reason. You import their signature files back.",
+            "tr": "Kanıtını dışa aktar ve telefondan telefona 2 hakeme ver. Her hakem kendi cihazında okur; imzalar ya da gerekçesini yazarak reddeder. Sen de imza dosyalarını geri alırsın."
+          }
+        }
+      ],
+      "review": {
+        "requiredSignatures": 2
+      }
+    },
+    {
+      "id": "helper-translation",
+      "level": 1,
+      "title": {
+        "en": "Translating helper text",
+        "tr": "Yardımcı metni çevirmek"
+      },
+      "description": {
+        "en": "Make a lesson understandable for children whose interface language is not the lesson's language.",
+        "tr": "Bir dersi, arayüz dili dersin dilinden farklı olan çocuklar için anlaşılır kılmak."
+      },
+      "reading": {
+        "placeholder": true,
+        "text": {
+          "en": "[Placeholder] The reading text of this module has not been written yet. Teachers and academics will write it; until then, this module is assessed on its practical assignment alone.",
+          "tr": "[Yer tutucu] Bu modülün okuma metni henüz yazılmadı. Metni öğretenler ve akademisyenler yazacak; o zamana kadar modül yalnızca uygulama ödeviyle değerlendirilir."
+        }
+      },
+      "outcomes": [
+        {
+          "en": "Tell the lesson's own words apart from the helper text that explains them.",
+          "tr": "Dersin kendi sözcüklerini, onları açıklayan yardımcı metinden ayırır."
+        },
+        {
+          "en": "Translate a lesson's title, hints and explanations into another language without changing the words being taught.",
+          "tr": "Öğretilen sözcükleri değiştirmeden bir dersin başlığını, ipuçlarını ve açıklamalarını başka bir dile çevirir."
+        }
+      ],
+      "workloadHours": 12,
+      "indicativeCredits": 0.5,
+      "evidence": [
+        {
+          "id": "reading",
+          "kind": "reading",
+          "proof": "read-confirmation",
+          "title": {
+            "en": "Reading",
+            "tr": "Okuma"
+          },
+          "task": {
+            "en": "Read the module text, then confirm. The app keeps the text's SHA-256, so your record names the exact version you read.",
+            "tr": "Modül metnini oku, sonra onayla. Uygulama metnin SHA-256 özetini saklar; böylece kaydın tam olarak hangi sürümü okuduğunu gösterir."
+          }
+        },
+        {
+          "id": "translation",
+          "kind": "assignment",
+          "proof": "translation",
+          "title": {
+            "en": "Translate a lesson's helper text",
+            "tr": "Bir dersin yardımcı metnini çevir"
+          },
+          "task": {
+            "en": "In the teacher studio, add a translation layer to your draft lesson: its title, hints and explanations in your language (the interface language of the children who will use it). Keep the draft and attach the translation here.",
+            "tr": "Öğreten atölyesinde taslak dersine bir çeviri katmanı ekle: başlığını, ipuçlarını ve açıklamalarını kendi dilinde (dersi kullanacak çocukların arayüz dilinde) yaz. Taslağı sakla ve çeviriyi buraya ekle."
+          }
+        },
+        {
+          "id": "review",
+          "kind": "assessment",
+          "proof": "peer-review",
+          "title": {
+            "en": "Assessment: peer review",
+            "tr": "Değerlendirme: hakem incelemesi"
+          },
+          "task": {
+            "en": "Export your evidence and hand it to 2 reviewers, phone to phone. Each reviewer reads it on their own device and signs it or declines with a reason. You import their signature files back.",
+            "tr": "Kanıtını dışa aktar ve telefondan telefona 2 hakeme ver. Her hakem kendi cihazında okur; imzalar ya da gerekçesini yazarak reddeder. Sen de imza dosyalarını geri alırsın."
+          }
+        }
+      ],
+      "review": {
+        "requiredSignatures": 2
+      }
+    },
+    {
+      "id": "recording-words",
+      "level": 1,
+      "title": {
+        "en": "Recording the words of a lesson",
+        "tr": "Bir dersin sözcüklerini seslendirmek"
+      },
+      "description": {
+        "en": "Give a lesson a human voice in its own language, so no child hears a word in the wrong voice.",
+        "tr": "Bir derse kendi dilinde bir insan sesi vermek; hiçbir çocuk bir sözcüğü yanlış sesle duymasın."
+      },
+      "reading": {
+        "placeholder": true,
+        "text": {
+          "en": "[Placeholder] The reading text of this module has not been written yet. Teachers and academics will write it; until then, this module is assessed on its practical assignment alone.",
+          "tr": "[Yer tutucu] Bu modülün okuma metni henüz yazılmadı. Metni öğretenler ve akademisyenler yazacak; o zamana kadar modül yalnızca uygulama ödeviyle değerlendirilir."
+        }
+      },
+      "outcomes": [
+        {
+          "en": "Record clear, single-word recordings in a quiet place.",
+          "tr": "Sessiz bir yerde net, tek sözcüklük kayıtlar yapar."
+        },
+        {
+          "en": "Check each recording against the written word and record it again when they differ.",
+          "tr": "Her kaydı yazılı sözcükle karşılaştırır, farklıysa yeniden kaydeder."
+        }
+      ],
+      "workloadHours": 12,
+      "indicativeCredits": 0.5,
+      "evidence": [
+        {
+          "id": "reading",
+          "kind": "reading",
+          "proof": "read-confirmation",
+          "title": {
+            "en": "Reading",
+            "tr": "Okuma"
+          },
+          "task": {
+            "en": "Read the module text, then confirm. The app keeps the text's SHA-256, so your record names the exact version you read.",
+            "tr": "Modül metnini oku, sonra onayla. Uygulama metnin SHA-256 özetini saklar; böylece kaydın tam olarak hangi sürümü okuduğunu gösterir."
+          }
+        },
+        {
+          "id": "recording",
+          "kind": "assignment",
+          "proof": "recording",
+          "minimum": 3,
+          "title": {
+            "en": "Record the words of a lesson",
+            "tr": "Bir dersin sözcüklerini kaydet"
+          },
+          "task": {
+            "en": "In the teacher studio, use the recorder on your draft lesson to record at least three of its words in your own voice. Listen to each one, keep the draft and attach the recordings here.",
+            "tr": "Öğreten atölyesinde taslak dersindeki kaydediciyle en az üç sözcüğü kendi sesinle kaydet. Her birini dinle, taslağı sakla ve kayıtları buraya ekle."
+          }
+        },
+        {
+          "id": "review",
+          "kind": "assessment",
+          "proof": "peer-review",
+          "title": {
+            "en": "Assessment: peer review",
+            "tr": "Değerlendirme: hakem incelemesi"
+          },
+          "task": {
+            "en": "Export your evidence and hand it to 2 reviewers, phone to phone. Each reviewer reads it on their own device and signs it or declines with a reason. You import their signature files back.",
+            "tr": "Kanıtını dışa aktar ve telefondan telefona 2 hakeme ver. Her hakem kendi cihazında okur; imzalar ya da gerekçesini yazarak reddeder. Sen de imza dosyalarını geri alırsın."
+          }
+        }
+      ],
+      "review": {
+        "requiredSignatures": 2
+      }
+    },
+    {
+      "id": "peer-review",
+      "level": 1,
+      "title": {
+        "en": "Reviewing another teacher's lesson",
+        "tr": "Başka bir öğretenin dersini incelemek"
+      },
+      "description": {
+        "en": "Read a colleague's lesson closely and write a review that helps them improve it.",
+        "tr": "Bir meslektaşın dersini dikkatle okumak ve onu geliştirmesine yardım eden bir inceleme yazmak."
+      },
+      "reading": {
+        "placeholder": true,
+        "text": {
+          "en": "[Placeholder] The reading text of this module has not been written yet. Teachers and academics will write it; until then, this module is assessed on its practical assignment alone.",
+          "tr": "[Yer tutucu] Bu modülün okuma metni henüz yazılmadı. Metni öğretenler ve akademisyenler yazacak; o zamana kadar modül yalnızca uygulama ödeviyle değerlendirilir."
+        }
+      },
+      "outcomes": [
+        {
+          "en": "Play a lesson through as a child would and note where a child could get stuck.",
+          "tr": "Bir dersi bir çocuk gibi baştan sona oynar ve çocuğun nerede takılabileceğini not eder."
+        },
+        {
+          "en": "Write a review that names what works, what to change and why.",
+          "tr": "Neyin işe yaradığını, neyin değişmesi gerektiğini ve nedenini söyleyen bir inceleme yazar."
+        }
+      ],
+      "workloadHours": 12,
+      "indicativeCredits": 0.5,
+      "evidence": [
+        {
+          "id": "reading",
+          "kind": "reading",
+          "proof": "read-confirmation",
+          "title": {
+            "en": "Reading",
+            "tr": "Okuma"
+          },
+          "task": {
+            "en": "Read the module text, then confirm. The app keeps the text's SHA-256, so your record names the exact version you read.",
+            "tr": "Modül metnini oku, sonra onayla. Uygulama metnin SHA-256 özetini saklar; böylece kaydın tam olarak hangi sürümü okuduğunu gösterir."
+          }
+        },
+        {
+          "id": "lesson-review",
+          "kind": "assignment",
+          "proof": "lesson-review",
+          "minimum": 400,
+          "title": {
+            "en": "Review another teacher's lesson",
+            "tr": "Başka bir öğretenin dersini incele"
+          },
+          "task": {
+            "en": "Choose a lesson of the school written by someone else, play it through, and write a review of at least 400 characters: what works, what a child might find hard, and one concrete change you suggest.",
+            "tr": "Okulun başka biri tarafından yazılmış bir dersini seç, baştan sona oyna ve en az 400 karakterlik bir inceleme yaz: ne işe yarıyor, bir çocuk neyi zor bulabilir ve önerdiğin somut bir değişiklik."
+          }
+        },
+        {
+          "id": "review",
+          "kind": "assessment",
+          "proof": "peer-review",
+          "title": {
+            "en": "Assessment: peer review",
+            "tr": "Değerlendirme: hakem incelemesi"
+          },
+          "task": {
+            "en": "Export your evidence and hand it to 2 reviewers, phone to phone. Each reviewer reads it on their own device and signs it or declines with a reason. You import their signature files back.",
+            "tr": "Kanıtını dışa aktar ve telefondan telefona 2 hakeme ver. Her hakem kendi cihazında okur; imzalar ya da gerekçesini yazarak reddeder. Sen de imza dosyalarını geri alırsın."
+          }
+        }
+      ],
+      "review": {
+        "requiredSignatures": 2
+      }
+    },
+    {
+      "id": "curriculum-sequence",
+      "level": 1,
+      "title": {
+        "en": "Sequencing a small curriculum",
+        "tr": "Küçük bir müfredatı sıralamak"
+      },
+      "description": {
+        "en": "Put several lessons in an order that lets children build on what they already know.",
+        "tr": "Birkaç dersi, çocukların bildiklerinin üzerine kurabileceği bir sıraya koymak."
+      },
+      "reading": {
+        "placeholder": true,
+        "text": {
+          "en": "[Placeholder] The reading text of this module has not been written yet. Teachers and academics will write it; until then, this module is assessed on its practical assignment alone.",
+          "tr": "[Yer tutucu] Bu modülün okuma metni henüz yazılmadı. Metni öğretenler ve akademisyenler yazacak; o zamana kadar modül yalnızca uygulama ödeviyle değerlendirilir."
+        }
+      },
+      "outcomes": [
+        {
+          "en": "Choose lessons that serve one group of children over several weeks.",
+          "tr": "Birkaç hafta boyunca bir çocuk grubuna hizmet eden dersleri seçer."
+        },
+        {
+          "en": "Order them so that each lesson uses what the earlier ones taught, and justify the order.",
+          "tr": "Her dersin öncekilerin öğrettiğini kullanacağı biçimde sıralar ve sırayı gerekçelendirir."
+        }
+      ],
+      "workloadHours": 12,
+      "indicativeCredits": 0.5,
+      "evidence": [
+        {
+          "id": "reading",
+          "kind": "reading",
+          "proof": "read-confirmation",
+          "title": {
+            "en": "Reading",
+            "tr": "Okuma"
+          },
+          "task": {
+            "en": "Read the module text, then confirm. The app keeps the text's SHA-256, so your record names the exact version you read.",
+            "tr": "Modül metnini oku, sonra onayla. Uygulama metnin SHA-256 özetini saklar; böylece kaydın tam olarak hangi sürümü okuduğunu gösterir."
+          }
+        },
+        {
+          "id": "sequence",
+          "kind": "assignment",
+          "proof": "sequence",
+          "minimum": 4,
+          "title": {
+            "en": "Sequence a small curriculum",
+            "tr": "Küçük bir müfredat sırala"
+          },
+          "task": {
+            "en": "From the school's lessons, choose at least four for one group of children, put them in teaching order and explain the order in a few sentences.",
+            "tr": "Okulun derslerinden bir çocuk grubu için en az dördünü seç, öğretim sırasına koy ve sırayı birkaç cümleyle açıkla."
+          }
+        },
+        {
+          "id": "review",
+          "kind": "assessment",
+          "proof": "peer-review",
+          "title": {
+            "en": "Assessment: peer review",
+            "tr": "Değerlendirme: hakem incelemesi"
+          },
+          "task": {
+            "en": "Export your evidence and hand it to 2 reviewers, phone to phone. Each reviewer reads it on their own device and signs it or declines with a reason. You import their signature files back.",
+            "tr": "Kanıtını dışa aktar ve telefondan telefona 2 hakeme ver. Her hakem kendi cihazında okur; imzalar ya da gerekçesini yazarak reddeder. Sen de imza dosyalarını geri alırsın."
+          }
+        }
+      ],
+      "review": {
+        "requiredSignatures": 2
+      }
+    },
+    {
+      "id": "classroom-practice",
+      "level": 1,
+      "title": {
+        "en": "Running a lesson with children",
+        "tr": "Çocuklarla bir ders yürütmek"
+      },
+      "description": {
+        "en": "Use a lesson with real children and learn from what happened.",
+        "tr": "Bir dersi gerçek çocuklarla kullanmak ve olanlardan öğrenmek."
+      },
+      "reading": {
+        "placeholder": true,
+        "text": {
+          "en": "[Placeholder] The reading text of this module has not been written yet. Teachers and academics will write it; until then, this module is assessed on its practical assignment alone.",
+          "tr": "[Yer tutucu] Bu modülün okuma metni henüz yazılmadı. Metni öğretenler ve akademisyenler yazacak; o zamana kadar modül yalnızca uygulama ödeviyle değerlendirilir."
+        }
+      },
+      "outcomes": [
+        {
+          "en": "Run a lesson of the school with a group of children.",
+          "tr": "Okulun bir dersini bir çocuk grubuyla yürütür."
+        },
+        {
+          "en": "Reflect in writing on what worked, what did not and what to change next time, without recording anything that identifies a child.",
+          "tr": "Neyin işe yaradığını, neyin yaramadığını ve bir dahaki sefere neyi değiştireceğini, bir çocuğu tanıtan hiçbir şey kaydetmeden yazılı olarak değerlendirir."
+        }
+      ],
+      "workloadHours": 12,
+      "indicativeCredits": 0.5,
+      "evidence": [
+        {
+          "id": "reading",
+          "kind": "reading",
+          "proof": "read-confirmation",
+          "title": {
+            "en": "Reading",
+            "tr": "Okuma"
+          },
+          "task": {
+            "en": "Read the module text, then confirm. The app keeps the text's SHA-256, so your record names the exact version you read.",
+            "tr": "Modül metnini oku, sonra onayla. Uygulama metnin SHA-256 özetini saklar; böylece kaydın tam olarak hangi sürümü okuduğunu gösterir."
+          }
+        },
+        {
+          "id": "reflection",
+          "kind": "assignment",
+          "proof": "reflection",
+          "minimum": 600,
+          "title": {
+            "en": "Run a lesson and reflect",
+            "tr": "Bir ders yürüt ve değerlendir"
+          },
+          "task": {
+            "en": "Run one lesson of the school with children. Afterwards write a reflection of at least 600 characters: what you planned, what happened, what you would change. Do not write children's names or anything else that identifies a child.",
+            "tr": "Okulun bir dersini çocuklarla yürüt. Sonra en az 600 karakterlik bir değerlendirme yaz: ne planladın, ne oldu, neyi değiştirirdin. Çocukların adlarını ya da bir çocuğu tanıtan başka bir şeyi yazma."
+          }
+        },
+        {
+          "id": "review",
+          "kind": "assessment",
+          "proof": "peer-review",
+          "title": {
+            "en": "Assessment: peer review",
+            "tr": "Değerlendirme: hakem incelemesi"
+          },
+          "task": {
+            "en": "Export your evidence and hand it to 2 reviewers, phone to phone. Each reviewer reads it on their own device and signs it or declines with a reason. You import their signature files back.",
+            "tr": "Kanıtını dışa aktar ve telefondan telefona 2 hakeme ver. Her hakem kendi cihazında okur; imzalar ya da gerekçesini yazarak reddeder. Sen de imza dosyalarını geri alırsın."
+          }
+        }
+      ],
+      "review": {
+        "requiredSignatures": 2
+      }
+    }
+  ],
+  "needsReview": true
+}

@@ -1,0 +1,377 @@
+@import "tailwindcss";
+
+/*
+ * Arabic-script font (Vazirmatn, SIL OFL 1.1 — public/fonts/VAZIRMATN-LICENSE.txt).
+ * Covers Arabic, Persian and the Kurdish letters ڕ ڵ ێ ۆ ڤ ە. Limited to the Arabic
+ * Unicode block so Latin text keeps the system font. Shipped locally so it works offline.
+ */
+@font-face {
+  font-family: "Arabic Script";
+  src: url("/fonts/vazirmatn-arabic.woff2") format("woff2-variations"), url("/fonts/vazirmatn-arabic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+/*
+ * Latin display + body font (Baloo 2, SIL OFL 1.1 — public/fonts/BALOO2-LICENSE.txt).
+ * Covers Kurdish Latin (ê î û ş ç), Turkish and Zazaki letters. Arabic script keeps Vazirmatn.
+ */
+@font-face {
+  font-family: "Baloo 2";
+  src: url("/fonts/baloo2-latin.woff2") format("woff2-variations"), url("/fonts/baloo2-latin.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Baloo 2";
+  src: url("/fonts/baloo2-latin-ext.woff2") format("woff2-variations"), url("/fonts/baloo2-latin-ext.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/*
+ * "Hearth & weave" design tokens (docs/DECISIONS.md #27). Natural-dye colours of a
+ * kilim — madder, indigo, saffron, olive, walnut — on undyed wool, with the ember
+ * glow of a hearth for moments of reward. Corners stay small: woven things are angular.
+ */
+:root {
+  --background: #fbe7c6;
+  --surface: #fffaf0;
+  --foreground: #2a1f1a;
+  --muted: #6e5a48;
+  --border: #e6cba0;
+  --tile-edge: #d2ad78;
+  --primary: #c42e1d;
+  --primary-deep: #8a1c10;
+  --primary-foreground: #fffaf0;
+  --secondary: #2350a0;
+  --secondary-deep: #15336b;
+  --accent: #f5b324;
+  --accent-deep: #c4860a;
+  --ember: #e0622a;
+  --olive: #3f7a12;
+  --olive-deep: #2a560a;
+  --plum: #7a2a6a;
+  --success: #3f7a12;
+  --success-deep: #2a560a;
+  --danger: #c42e1d;
+  --ring: #f5b324;
+  --night: #182747;
+  /* Text colours ("ink") are separate from fill colours so both pass WCAG AA in light and dark. */
+  --primary-ink: #b02a1a;
+  --secondary-ink: #2350a0;
+  --success-ink: #3f7a12;
+  --danger-ink: #b02a1a;
+  --corner-tl: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 7' shape-rendering='crispEdges'%3E%3Crect x='0' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='1' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='2' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='3' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='4' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='5' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='6' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='0' y='1' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='1' y='1' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='2' y='1' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='3' y='1' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='4' y='1' width='1.02' height='1.02' fill='%232350a0'/%3E%3Crect x='0' y='2' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='1' y='2' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='0' y='3' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='1' y='3' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='3' y='3' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='0' y='4' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='1' y='4' width='1.02' height='1.02' fill='%232350a0'/%3E%3Crect x='0' y='5' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='0' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3C/svg%3E");
+  --corner-tr: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 7' shape-rendering='crispEdges'%3E%3Crect x='0' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='1' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='2' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='3' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='4' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='5' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='6' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='2' y='1' width='1.02' height='1.02' fill='%232350a0'/%3E%3Crect x='3' y='1' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='4' y='1' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='5' y='1' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='6' y='1' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='5' y='2' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='6' y='2' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='3' y='3' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='5' y='3' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='6' y='3' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='5' y='4' width='1.02' height='1.02' fill='%232350a0'/%3E%3Crect x='6' y='4' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='6' y='5' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='6' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3C/svg%3E");
+  --corner-bl: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 7' shape-rendering='crispEdges'%3E%3Crect x='0' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='0' y='1' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='0' y='2' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='1' y='2' width='1.02' height='1.02' fill='%232350a0'/%3E%3Crect x='0' y='3' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='1' y='3' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='3' y='3' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='0' y='4' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='1' y='4' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='0' y='5' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='1' y='5' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='2' y='5' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='3' y='5' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='4' y='5' width='1.02' height='1.02' fill='%232350a0'/%3E%3Crect x='0' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='1' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='2' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='3' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='4' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='5' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='6' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3C/svg%3E");
+  --corner-br: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 7' shape-rendering='crispEdges'%3E%3Crect x='6' y='0' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='6' y='1' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='5' y='2' width='1.02' height='1.02' fill='%232350a0'/%3E%3Crect x='6' y='2' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='3' y='3' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='5' y='3' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='6' y='3' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='5' y='4' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='6' y='4' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='2' y='5' width='1.02' height='1.02' fill='%232350a0'/%3E%3Crect x='3' y='5' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='4' y='5' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='5' y='5' width='1.02' height='1.02' fill='%23f5b324'/%3E%3Crect x='6' y='5' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='0' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='1' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='2' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='3' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='4' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='5' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3Crect x='6' y='6' width='1.02' height='1.02' fill='%23c42e1d'/%3E%3C/svg%3E");
+  --radius: 0.75rem;
+  --kilim-band: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 6' shape-rendering='crispEdges'%3E%3Crect x='0' y='0' width='1.02' height='1.02' fill='%231f3a68'/%3E%3Crect x='1' y='0' width='1.02' height='1.02' fill='%231f3a68'/%3E%3Crect x='2' y='0' width='1.02' height='1.02' fill='%231f3a68'/%3E%3Crect x='3' y='0' width='1.02' height='1.02' fill='%231f3a68'/%3E%3Crect x='4' y='0' width='1.02' height='1.02' fill='%231f3a68'/%3E%3Crect x='5' y='0' width='1.02' height='1.02' fill='%231f3a68'/%3E%3Crect x='6' y='0' width='1.02' height='1.02' fill='%231f3a68'/%3E%3Crect x='7' y='0' width='1.02' height='1.02' fill='%231f3a68'/%3E%3Crect x='0' y='1' width='1.02' height='1.02' fill='%23f3e6cc'/%3E%3Crect x='1' y='1' width='1.02' height='1.02' fill='%23f3e6cc'/%3E%3Crect x='2' y='1' width='1.02' height='1.02' fill='%23f3e6cc'/%3E%3Crect x='3' y='1' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='4' y='1' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='5' y='1' width='1.02' height='1.02' fill='%23f3e6cc'/%3E%3Crect x='6' y='1' width='1.02' height='1.02' fill='%23f3e6cc'/%3E%3Crect x='7' y='1' width='1.02' height='1.02' fill='%23f3e6cc'/%3E%3Crect x='0' y='2' width='1.02' height='1.02' fill='%23f3e6cc'/%3E%3Crect x='1' y='2' width='1.02' height='1.02' fill='%23f3e6cc'/%3E%3Crect x='2' y='2' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='3' y='2' width='1.02' height='1.02' fill='%23a8281f'/%3E%3Crect x='4' y='2' width='1.02' height='1.02' fill='%23a8281f'/%3E%3Crect x='5' y='2' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='6' y='2' width='1.02' height='1.02' fill='%23f3e6cc'/%3E%3Crect x='7' y='2' width='1.02' height='1.02' fill='%23f3e6cc'/%3E%3Crect x='0' y='3' width='1.02' height='1.02' fill='%23f3e6cc'/%3E%3Crect x='1' y='3' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='2' y='3' width='1.02' height='1.02' fill='%23a8281f'/%3E%3Crect x='3' y='3' width='1.02' height='1.02' fill='%23a8281f'/%3E%3Crect x='4' y='3' width='1.02' height='1.02' fill='%23a8281f'/%3E%3Crect x='5' y='3' width='1.02' height='1.02' fill='%23a8281f'/%3E%3Crect x='6' y='3' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='7' y='3' width='1.02' height='1.02' fill='%23f3e6cc'/%3E%3Crect x='0' y='4' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='1' y='4' width='1.02' height='1.02' fill='%23a8281f'/%3E%3Crect x='2' y='4' width='1.02' height='1.02' fill='%23a8281f'/%3E%3Crect x='3' y='4' width='1.02' height='1.02' fill='%23a8281f'/%3E%3Crect x='4' y='4' width='1.02' height='1.02' fill='%23a8281f'/%3E%3Crect x='5' y='4' width='1.02' height='1.02' fill='%23a8281f'/%3E%3Crect x='6' y='4' width='1.02' height='1.02' fill='%23a8281f'/%3E%3Crect x='7' y='4' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='0' y='5' width='1.02' height='1.02' fill='%231f3a68'/%3E%3Crect x='1' y='5' width='1.02' height='1.02' fill='%231f3a68'/%3E%3Crect x='2' y='5' width='1.02' height='1.02' fill='%231f3a68'/%3E%3Crect x='3' y='5' width='1.02' height='1.02' fill='%231f3a68'/%3E%3Crect x='4' y='5' width='1.02' height='1.02' fill='%231f3a68'/%3E%3Crect x='5' y='5' width='1.02' height='1.02' fill='%231f3a68'/%3E%3Crect x='6' y='5' width='1.02' height='1.02' fill='%231f3a68'/%3E%3Crect x='7' y='5' width='1.02' height='1.02' fill='%231f3a68'/%3E%3C/svg%3E");
+  --kilim-stars: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 7' shape-rendering='crispEdges'%3E%3Crect x='0' y='0' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='1' y='0' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='2' y='0' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='3' y='0' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='4' y='0' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='5' y='0' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='6' y='0' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='7' y='0' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='8' y='0' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='9' y='0' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='10' y='0' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='11' y='0' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='0' y='1' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='6' y='1' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='2' y='2' width='1.02' height='1.02' fill='%23e0622a'/%3E%3Crect x='8' y='2' width='1.02' height='1.02' fill='%23e0622a'/%3E%3Crect x='1' y='3' width='1.02' height='1.02' fill='%23e0622a'/%3E%3Crect x='2' y='3' width='1.02' height='1.02' fill='%23e0622a'/%3E%3Crect x='3' y='3' width='1.02' height='1.02' fill='%23e0622a'/%3E%3Crect x='7' y='3' width='1.02' height='1.02' fill='%23e0622a'/%3E%3Crect x='8' y='3' width='1.02' height='1.02' fill='%23e0622a'/%3E%3Crect x='9' y='3' width='1.02' height='1.02' fill='%23e0622a'/%3E%3Crect x='2' y='4' width='1.02' height='1.02' fill='%23e0622a'/%3E%3Crect x='8' y='4' width='1.02' height='1.02' fill='%23e0622a'/%3E%3Crect x='0' y='5' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='6' y='5' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='0' y='6' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='1' y='6' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='2' y='6' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='3' y='6' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='4' y='6' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='5' y='6' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='6' y='6' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='7' y='6' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='8' y='6' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='9' y='6' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='10' y='6' width='1.02' height='1.02' fill='%23d99a14'/%3E%3Crect x='11' y='6' width='1.02' height='1.02' fill='%23d99a14'/%3E%3C/svg%3E");
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #141c30;
+    --surface: #1d2742;
+    --foreground: #f4e9d4;
+    --muted: #b9a891;
+    --border: #33406a;
+    --tile-edge: #0b1122;
+    --primary: #bf3e2e;
+    --primary-deep: #7d2318;
+    --secondary: #3d5f99;
+    --secondary-deep: #24395f;
+    --accent: #f5b324;
+    --success: #3f7a12;
+    --danger: #bf3e2e;
+    --night: #0e1528;
+    --primary-ink: #ff9a85;
+    --secondary-ink: #a9c4f0;
+    --success-ink: #a9d36b;
+    --danger-ink: #ff9a85;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-deep: var(--primary-deep);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-deep: var(--secondary-deep);
+  --color-accent: var(--accent);
+  --color-ember: var(--ember);
+  --color-olive: var(--olive);
+  --color-plum: var(--plum);
+  --color-night: var(--night);
+  --color-success: var(--success);
+  --color-tile-edge: var(--tile-edge);
+  --color-primary-ink: var(--primary-ink);
+  --color-secondary-ink: var(--secondary-ink);
+  --color-success-ink: var(--success-ink);
+  --color-danger-ink: var(--danger-ink);
+  --color-danger: var(--danger);
+  --radius-card: var(--radius);
+  --font-sans: "Arabic Script", "Baloo 2", ui-rounded, "Segoe UI", system-ui, -apple-system, "Noto Sans", sans-serif;
+  --font-display: "Arabic Script", "Baloo 2", ui-rounded, system-ui, sans-serif;
+}
+
+html {
+  color-scheme: light dark;
+}
+
+body {
+  background-color: var(--background);
+  background-attachment: fixed;
+  /* Faint wool grain so the page feels like cloth, not a screen. */
+  background-image: radial-gradient(120% 60% at 50% -10%, rgb(255 214 120 / 0.55), transparent 60%), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.25 0 0 0 0 0.15 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: contain;
+  /* Never let stray overflow widen the mobile layout viewport (it zooms the whole page out). */
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+/* A woven kilim stripe, used as a border on headers and cards. */
+.kilim-band {
+  background-image: var(--kilim-band);
+  background-size: auto 100%;
+  background-repeat: repeat-x;
+  image-rendering: pixelated;
+}
+.kilim-stars {
+  background-image: var(--kilim-stars);
+  background-size: auto 100%;
+  background-repeat: repeat-x;
+  image-rendering: pixelated;
+}
+
+/*
+ * Retro-game 3D buttons: a solid "slab" edge under the face and a light rim on top.
+ * Pressing pushes the face down onto the edge, like a real arcade button.
+ */
+.btn-felt,
+.btn-3d {
+  position: relative;
+  border: 0;
+  box-shadow:
+    inset 0 2px 0 0 rgb(255 255 255 / 0.28),
+    inset 0 -3px 0 0 rgb(0 0 0 / 0.12),
+    0 6px 0 0 var(--btn-edge, var(--primary-deep)),
+    0 8px 14px -4px rgb(42 31 26 / 0.35);
+  transform: translateY(0);
+  transition: transform 80ms ease-out, box-shadow 80ms ease-out, filter 120ms;
+}
+.btn-felt:hover:not(:disabled),
+.btn-3d:hover:not(:disabled) {
+  filter: brightness(1.06) saturate(1.05);
+}
+.btn-felt:active:not(:disabled),
+.btn-3d:active:not(:disabled),
+.btn-3d[data-pressed="true"] {
+  transform: translateY(5px);
+  box-shadow:
+    inset 0 2px 0 0 rgb(255 255 255 / 0.18),
+    inset 0 -2px 0 0 rgb(0 0 0 / 0.1),
+    0 1px 0 0 var(--btn-edge, var(--primary-deep)),
+    0 2px 4px -2px rgb(42 31 26 / 0.3);
+}
+.btn-3d-secondary { --btn-edge: var(--secondary-deep); }
+.btn-3d-accent { --btn-edge: var(--accent-deep); }
+.btn-3d-success { --btn-edge: var(--success-deep); }
+
+/* A pressable game tile (answer options, memory cards, sort items): light face, darker slab edge. */
+.tile-3d {
+  border-width: 2px;
+  box-shadow: 0 5px 0 0 var(--tile-shadow, var(--tile-edge));
+  transform: translateY(0);
+  transition: transform 80ms ease-out, box-shadow 80ms ease-out, border-color 120ms, background-color 120ms;
+}
+.tile-3d:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 0 var(--tile-shadow, var(--tile-edge));
+}
+.tile-3d.is-correct { --tile-shadow: var(--success-deep); }
+.tile-3d.is-wrong { --tile-shadow: var(--primary-deep); }
+.tile-3d.is-selected { --tile-shadow: var(--secondary-deep); transform: translateY(-3px); box-shadow: 0 8px 0 0 var(--tile-shadow, var(--tile-edge)); }
+
+/* A raised, non-pressable panel with a small slab edge. */
+.slab {
+  box-shadow: 0 4px 0 0 var(--tile-edge);
+}
+
+/* Traditional pixel motifs in the four corners of a card (kilim hooks). */
+.pixel-corners {
+  background-image: var(--corner-tl), var(--corner-tr), var(--corner-bl), var(--corner-br);
+  background-position: top 5px left 5px, top 5px right 5px, bottom 5px left 5px, bottom 5px right 5px;
+  background-size: 14px 14px;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+}
+
+/* The flame mascot breathes: a slow swell with a warm glow, never distracting. */
+@keyframes breathe {
+  0%, 100% { transform: translateY(0) scale(1); filter: drop-shadow(0 0 10px rgb(245 179 36 / 0.45)); }
+  50% { transform: translateY(-2px) scale(1.045, 1.06); filter: drop-shadow(0 0 22px rgb(224 98 42 / 0.75)); }
+}
+.animate-breathe {
+  animation: breathe 3.2s ease-in-out infinite;
+  transform-origin: 50% 90%;
+}
+
+/* Chunky retro progress bar with a shine stripe. */
+.progress-track {
+  height: 1.1rem;
+  border-radius: 999px;
+  background: var(--border);
+  box-shadow: inset 0 2px 0 rgb(0 0 0 / 0.08);
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(rgb(255 255 255 / 0.38), rgb(255 255 255 / 0.38)) no-repeat 0.6rem 0.2rem / calc(100% - 1.2rem) 0.24rem, var(--olive);
+  transition: width 300ms ease-out;
+}
+
+/* Square woven tile for numbers. */
+.woven-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--accent);
+  color: var(--secondary-deep);
+  font-weight: 800;
+  border-radius: 0.25rem;
+  background-image: repeating-linear-gradient(0deg, rgb(0 0 0 / 0.08) 0 1px, transparent 1px 6px), repeating-linear-gradient(90deg, rgb(255 255 255 / 0.1) 0 1px, transparent 1px 6px);
+  box-shadow: inset 0 0 0 4px var(--primary);
+}
+
+/* The hearth: an ember glow behind rewards and the home hero. */
+.hearth-glow {
+  background: radial-gradient(60% 70% at 50% 85%, rgb(224 98 42 / 0.55), rgb(217 154 20 / 0.18) 45%, transparent 70%), var(--night);
+}
+
+[dir="rtl"] .ltr-only {
+  direction: ltr;
+}
+
+/* Big, forgiving touch targets everywhere. */
+button,
+a[role="button"] {
+  min-height: 48px;
+}
+
+.touch-xl {
+  min-height: 64px;
+  min-width: 64px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ring);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.9);
+  }
+  60% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-6px);
+  }
+  75% {
+    transform: translateX(6px);
+  }
+}
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-10vh) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+.animate-pop {
+  animation: pop 320ms ease-out;
+}
+.animate-shake {
+  animation: shake 280ms ease-in-out;
+}
+.confetti-piece {
+  position: fixed;
+  top: 0;
+  width: 10px;
+  height: 16px;
+  border-radius: 2px;
+  animation: confetti-fall 2.4s linear forwards;
+  pointer-events: none;
+}
+
+/* Diploma print layout */
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 12mm;
+  }
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .diploma-sheet {
+    box-shadow: none !important;
+    border-width: 3px !important;
+    page-break-after: always;
+  }
+}
+.print-only {
+  display: none;
+}

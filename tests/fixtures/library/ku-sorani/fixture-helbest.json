@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0",
+  "id": "fixture-helbest",
+  "language": "ku-sorani",
+  "level": 2,
+  "kind": "tale",
+  "title": "هەڵبەست (fixture)",
+  "description": "هەڵبەستێکی دروستکراو، تەنها بۆ تاقیکردنەوە (fixture).",
+  "cover": "🌙",
+  "contributor": {
+    "name": "Teacher collective",
+    "attribution": "collective"
+  },
+  "provenance": {
+    "work": {
+      "title": "An invented poem (test fixture)",
+      "creators": [
+        {
+          "name": "B. Poet",
+          "role": "author"
+        }
+      ],
+      "source": {
+        "name": "Example Archive",
+        "url": "https://example.org/archive/moon"
+      },
+      "licence": "public-domain",
+      "retrieved": "2026-11-21",
+      "changes": [
+        "adapted"
+      ],
+      "changeNote": "spelling modernised",
+      "language": "ku-sorani",
+      "publicDomain": {
+        "basis": "author-died",
+        "jurisdiction": "EU",
+        "deathYear": 1940
+      }
+    }
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-22",
+  "needsReview": true,
+  "pages": [
+    {
+      "panels": [
+        {
+          "scene": [
+            "🌙"
+          ],
+          "text": "مانگ لە ئاسمانە."
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "⭐"
+          ],
+          "text": "ئەستێرە دەدرەوشێتەوە."
+        }
+      ]
+    }
+  ]
+}

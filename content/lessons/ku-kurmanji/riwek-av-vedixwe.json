@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "1.0",
+  "id": "riwek-av-vedixwe",
+  "language": "ku-kurmanji",
+  "level": 2,
+  "type": "steps",
+  "subject": "biology",
+  "title": "Riwek av vedixwe",
+  "description": "Ceribandin: kulîlkeke spî reng diguherîne.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "Riwek av vedixwe",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Qedehekê bi avê tije bike.",
+          "emoji": "🥛",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "Riwek av vedixwe",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Çend dilop rengê xwarinê yê şîn lê zêde bike.",
+          "emoji": "💧",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "Riwek av vedixwe",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Kulîlkeke spî bixe nav avê.",
+          "emoji": "🌸",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": {
+        "text": "Riwek av vedixwe",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Roja din: pelên kulîlkê şîn bûne!",
+          "emoji": "🔵",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": {
+        "text": "Riwek av vedixwe",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Riwek bi lûleyên zirav ên di qurmê de av vedixwe.",
+          "emoji": "🌿",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "Çima kulîlk şîn bû?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Av bi rengê xwe re hilkişiya",
+          "emoji": "💧",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Ezman şîn e",
+          "emoji": "🌌",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Kulîlk sar bû",
+          "emoji": "❄️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Riwek avê ji binî ber bi jor ve dikişîne; reng jî bi avê re diçe."
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "Riwek av bi kîjan beşan distîne?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Reh û qurm",
+          "emoji": "🌿",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Tenê kulîlk",
+          "emoji": "🌸",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Tenê pel",
+          "emoji": "🍃",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    }
+  ]
+}

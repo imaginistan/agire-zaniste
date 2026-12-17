@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "1.0",
+  "id": "reng",
+  "language": "ku-sorani",
+  "level": 1,
+  "type": "vocabulary",
+  "title": "ڕەنگەکان",
+  "description": "ڕەنگە سەرەکییەکان: کلیک لەسەر وێنەی ڕاست بکە.",
+  "cefrLevel": "pre-A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "c1",
+      "prompt": {
+        "text": "سوور",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🔴",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🟢",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🟡",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "🔴 سوور"
+    },
+    {
+      "id": "c2",
+      "prompt": {
+        "text": "سەوز",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🔵",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "⚫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🟢",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "🟢 سەوز"
+    },
+    {
+      "id": "c3",
+      "prompt": {
+        "text": "شین",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "⚪",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🔵",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🟡",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "🔵 شین"
+    },
+    {
+      "id": "c4",
+      "prompt": {
+        "text": "زەرد",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🟡",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "⚫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🔴",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "🟡 زەرد"
+    },
+    {
+      "id": "c5",
+      "prompt": {
+        "text": "ڕەش",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "⚪",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🟢",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "⚫",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "⚫ ڕەش"
+    },
+    {
+      "id": "c6",
+      "prompt": {
+        "text": "سپی",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🔵",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "⚪",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🔴",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "⚪ سپی"
+    }
+  ]
+}

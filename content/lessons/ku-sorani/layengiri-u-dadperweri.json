@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0",
+  "id": "layengiri-u-dadperweri",
+  "language": "ku-sorani",
+  "level": 3,
+  "type": "logic",
+  "subject": "ai",
+  "title": "لایەنگری و دادپەروەری",
+  "description": "زیرەکیی دەستکرد دەتوانێت دادپەروەر نەبێت ئەگەر داتاکەی کەم یان یەکلایەنە بێت. چۆن چاکی دەکەین؟",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "بەرنامەیەک تەنها بە دەنگی گەورەکان ڕاهێنراوە. دەنگی منداڵان باش تێناگات. بۆچی؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "نموونەی دەنگی منداڵان نەبوو",
+          "emoji": "📊",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "منداڵان خێرا قسە دەکەن",
+          "emoji": "🏃",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "کۆمپیوتەرەکە ماندوو بوو",
+          "emoji": "💻",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "ئەوەی لە داتادا نەبێت، بەرنامە باش فێری نابێت."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "بەرنامەیەکی وەرگێڕان کوردی باش نازانێت. باشترین چارەسەر چییە؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "زۆر دەق و دەنگی کوردیی باش زیاد بکەن",
+          "emoji": "📚",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "کوردی مەنووسن",
+          "emoji": "❌",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "بەرنامەکە بشکێنن",
+          "emoji": "🔨",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "بۆیە ئاگرێ زانستێ فەرهەنگ و دەنگی کوردی بە مۆڵەتی ئازاد کۆدەکاتەوە."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "دادپەروەری لێرەدا واتای چییە؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "بەرنامە لەگەڵ هەموو کەسێک یەکسان هەڵسوکەوت دەکات",
+          "emoji": "⚖️",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "بەرنامە هەمیشە ڕاستە",
+          "emoji": "✅",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "تەنها گەورەکان بەکاری دەهێنن",
+          "emoji": "👨",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "کێ بەرپرسیارە لەوەی زیرەکیی دەستکرد دادپەروەر بێت؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "ئەو مرۆڤانەی دروستی دەکەن و بەکاری دەهێنن",
+          "emoji": "🧑‍🤝‍🧑",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "تەنها کۆمپیوتەر",
+          "emoji": "💻",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "هیچ کەس",
+          "emoji": "❌",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "ئامێرەکان خۆیان بڕیار نادەن چی دادپەروەرە: مرۆڤەکان بڕیار دەدەن."
+    }
+  ]
+}

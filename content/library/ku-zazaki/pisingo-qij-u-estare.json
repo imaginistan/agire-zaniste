@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0",
+  "id": "pisingo-qij-u-estare",
+  "language": "ku-zazaki",
+  "level": 1,
+  "kind": "tale",
+  "title": "Pisîngo qij û estare",
+  "description": "Yew pisîngo qij wazeno ke yew estare bigîro.",
+  "cover": "🐱",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "pages": [
+    {
+      "panels": [
+        {
+          "scene": [
+            "🏠",
+            "🐱"
+          ],
+          "text": "Yew pisîngo qij keye de ciwîyeno."
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "🌙",
+            "⭐"
+          ],
+          "text": "Şew a. Aşme û estareyî asmên de berq danê."
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "🐱",
+            "⭐"
+          ],
+          "text": "Pisîng wazeno ke yew estare bigîro."
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "🌧️",
+            "🐱"
+          ],
+          "text": "Varan varena. Pisîng şil beno û agêreno keye."
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "👩",
+            "🐱",
+            "🥛"
+          ],
+          "text": "Maye pisîngî rê şit dana. «Estareyî dûrî yê, labelê ti tîya yî.»"
+        }
+      ]
+    }
+  ]
+}

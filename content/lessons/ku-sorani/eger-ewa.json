@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0",
+  "id": "eger-ewa",
+  "language": "ku-sorani",
+  "level": 2,
+  "type": "logic",
+  "subject": "ai",
+  "title": "ئەگەر… ئەوا…",
+  "description": "ئامێر و یارییەکان بە یاسای «ئەگەر… ئەوا…» بڕیار دەدەن. تۆش بڕیار بدە.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "ئەگەر باران ببارێت، ئەوا…",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "چەتر دەبەم",
+          "emoji": "☂️",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "دەچم بۆ دەریا",
+          "emoji": "🌊",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "بەفر دەبارێت",
+          "emoji": "❄️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "یاسا: ئەگەر مەرج ڕاست بێت، ئەوا کارەکە دەکرێت."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "ڕۆبۆت: ئەگەر ڕێگا چۆڵ بێت، بڕۆ. لە پێشیەوە دیوارێک هەیە. ڕۆبۆت چی دەکات؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "دەوەستێت",
+          "emoji": "✋",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "دەڕوات",
+          "emoji": "🚶",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "دەفڕێت",
+          "emoji": "🕊️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "مەرجەکە ڕاست نییە (ڕێگا چۆڵ نییە)، بۆیە ڕۆبۆت ناڕوات."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "یاری: کاتێک پشیلە بەر سێو دەکەوێت، +١ خاڵ. پشیلە دوو سێو دەگرێت. چەند خاڵ؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "٢",
+          "emoji": "2️⃣",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "١",
+          "emoji": "1️⃣",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "٣",
+          "emoji": "3️⃣",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "هەر جارێک مەرجەکە ڕاست بێت، کارەکە دووبارە دەکرێتەوە: ١ + ١ = ٢."
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "کامیان یاسایەکی «ئەگەر… ئەوا…»یە؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "ئەگەر خۆر هەبێت، ڕووناکی هەیە",
+          "emoji": "🌞",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "سێو سوورە",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "من دەڕۆم",
+          "emoji": "🚶",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    }
+  ]
+}

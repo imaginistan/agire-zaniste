@@ -1,0 +1,501 @@
+/*
+ * Kök screens (docs/design/KOK.md). These rules are the Kök study's own stylesheet, scoped under
+ * `.kok`, where the study's short colour names are restored from the generated `--k-…` tokens.
+ */
+.kok {
+  --paper: var(--k-paper);
+  --surf: var(--k-surf);
+  --wash: var(--k-wash);
+  --ink: var(--k-ink);
+  --ink2: var(--k-ink2);
+  --ink3: var(--k-ink3);
+  --rule: var(--k-rule);
+  --edge: var(--k-edge);
+  --hair: var(--k-hair);
+  --acc: var(--k-acc);
+  --acc-g: var(--k-acc-g);
+  --ember: var(--k-ember);
+  --ember-on: var(--k-ember-on);
+  --ember-h: var(--k-ember-h);
+  --ember-mark: var(--k-ember-mark);
+  --soil: var(--k-soil);
+  --soil-ink: var(--k-soil-ink);
+  --soil-2: var(--k-soil-2);
+  --soil-rule: var(--k-soil-rule);
+  --field: var(--k-field);
+  --field-ink: var(--k-field-ink);
+  --field-ph: var(--k-field-ph);
+  --sky0: var(--k-sky0);
+  --sky1: var(--k-sky1);
+  --sky4: var(--k-sky4);
+  --focus: var(--k-focus);
+  --ok: var(--k-ok);
+  --warn: var(--k-warn);
+  --v-learn: var(--k-v-learn);
+  --v-make: var(--k-v-make);
+  --v-share: var(--k-v-share);
+  --v-teach: var(--k-v-teach);
+  --v-develop: var(--k-v-develop);
+  --v-fruit: var(--k-v-fruit);
+  --serif: "Arabic Script", "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", "TeX Gyre Pagella", P052, "Source Serif 4", "Noto Serif", Georgia, serif;
+  --sans: "Seravek", "Gill Sans Nova", "Gill Sans", "Optima", "Candara", var(--serif);
+  --pad: 16px;
+  --r: 4px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 18px/1.6 "Arabic Script", var(--serif);
+  font-variant-numeric: lining-nums;
+  -webkit-font-smoothing: antialiased;
+}
+/*
+ * The study's element resets sit in the base layer, so the utilities of the components that live inside
+ * a Kök page (Tailwind, the school's own colour names) still win over them.
+ */
+@layer base {
+  .kok *,.kok *::before,.kok *::after{box-sizing:border-box}
+  .kok h1,.kok h2,.kok h3{font-family:"Arabic Script",var(--serif);line-height:1.2;margin:0;color:var(--ink);font-weight:600;letter-spacing:0;text-wrap:balance}
+  .kok p{margin:0}
+  .kok ul,.kok ol{margin:0;padding:0;list-style:none}
+  .kok a{color:var(--acc);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  .kok button,.kok input{font:inherit;color:inherit}
+  .kok button{cursor:pointer}
+}
+.kok :focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:3px}
+.kok .i{width:22px;height:22px;flex:none}
+.kok .i path{fill:currentColor}
+.kok .i .pool{opacity:.3}
+.kok svg.gl,.kok svg.twig,.kok svg.sig{overflow:visible}
+.kok input[type=search]{width:100%;min-height:48px;padding:10px 12px;border:1.5px solid var(--edge);border-radius:var(--r);background:var(--surf);color:var(--ink);font:400 18px/1.35 var(--serif)}
+.kok input::placeholder{color:var(--ink3);opacity:1}
+/* The Kök entrance fills the window: the shell's own bars step aside while it is on screen. */
+body:has(.kok-home) .shell-top,body:has(.kok-home) .shell-bottom,body:has(.kok-home) .trail{display:none}
+body:has(.kok-home) .shell-main{max-width:none;padding:0}
+.kok .vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.kok .i{width:22px;height:22px;flex:none}
+.kok .i path{fill:currentColor}
+.kok .i .pool{opacity:.3}
+.kok .gl{width:22px;height:22px;flex:none;display:inline-block;vertical-align:middle}
+.kok .gl-fruit{color:var(--v-fruit)}
+.kok .gl .ol{opacity:.95}
+.kok .sig{width:36px;height:36px;flex:none}
+.kok .mark{width:22px;height:33px;flex:none;color:currentColor}
+.kok .mark .mk-f{fill:var(--ember-mark)}
+.kok .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:600 19px/1 var(--serif);letter-spacing:.01em;min-height:44px;padding-right:4px}
+.kok .eyebrow{font:600 12.5px/1.35 var(--sans);letter-spacing:.07em;text-transform:uppercase;color:var(--ink2);margin:0 0 4px}
+.kok .dinle{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border:1.5px solid var(--edge);border-radius:var(--r);background:transparent;color:var(--ink);font:600 15px var(--sans)}
+.kok .dinle.playing{border-color:var(--ink)}
+.kok .signed{font:500 13.5px/1.35 var(--sans);color:var(--ok)}
+.kok .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 18px;border:1.5px solid var(--edge);border-radius:var(--r);background:transparent;color:var(--ink);font:600 17px/1.15 var(--serif);text-decoration:none;cursor:pointer;text-align:center}
+.kok .btn:hover{border-color:var(--ink)}
+.kok .btn-primary{background:var(--ember);border-color:var(--ember);color:var(--ember-on)}
+.kok .btn-primary:hover{background:var(--ember-h);border-color:var(--ember-h)}
+.kok .btn-quiet{border-color:transparent;color:var(--acc);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;padding:0 8px}
+.kok .btn-quiet:hover{border-color:transparent;text-decoration-thickness:2px}
+.kok .btn-lg{min-height:54px;padding:0 26px;font-size:19px}
+.kok .btn[disabled]{opacity:.55;cursor:not-allowed}
+.kok .btn-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.kok .linkbtn{background:none;border:0;padding:0 2px;min-height:44px;color:var(--acc);text-decoration:underline;text-underline-offset:3px;font:500 15px var(--sans);cursor:pointer}
+.kok .hm-results{background:var(--paper)}
+.kok .res-in{max-width:760px;margin:0 auto;padding:18px var(--pad) 40px}
+.kok .x{width:46px;height:46px;display:grid;place-items:center;border:1.5px solid var(--edge);border-radius:var(--r);background:transparent;color:var(--ink);padding:0}
+.kok .x:hover{border-color:var(--ink)}
+.kok .sig.big{width:56px;height:56px;margin-top:18px}
+.kok .linkbtn.tiny{font-size:13.5px;color:var(--ink2)}
+.kok-home{position:relative;display:flex;flex-direction:column;min-height:100vh;min-height:100svh;background:var(--soil)}
+.kok .stage{position:relative;flex:1 1 auto;min-height:470px;overflow:hidden;background:linear-gradient(var(--sky0),var(--sky1) 30%,var(--sky4) 78%,var(--soil) 80%);touch-action:manipulation}
+.kok .stage canvas{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.kok .hm-top{position:absolute;left:0;right:0;top:0;z-index:4;height:66px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 12px 0 14px}
+.kok .brand.on-sky{color:#f6f3ec;text-shadow:0 0 6px rgba(0,0,0,.35)}
+.kok .brand.on-sky .mark{filter:drop-shadow(0 0 2px rgba(0,0,0,.3))}
+.kok .gates{position:absolute;inset:0;z-index:3;pointer-events:none}
+.kok .gate{position:absolute;left:0;top:0;pointer-events:auto;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 12px;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-radius:3px;font:600 17.5px/1 var(--serif);letter-spacing:.01em;text-decoration:none;white-space:nowrap}
+.kok .gate .gl{width:24px;height:24px}
+.kok .gate:hover{border-color:var(--ink)}
+.kok .gate:hover span{text-decoration:underline;text-underline-offset:3px}
+.kok .gate:focus-visible{outline:3px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 7px var(--paper)}
+.kok .hm-list{display:none;background:var(--paper)}
+.kok .band{flex:none;background:var(--soil);color:var(--soil-ink);padding:14px var(--pad) calc(10px + env(safe-area-inset-bottom,0px));position:relative;z-index:2;
+  --ink:var(--soil-ink);--ink2:var(--soil-2);--focus:var(--soil-ink);--acc:var(--soil-ink)}
+.kok .band-in{max-width:760px;margin:0 auto}
+.kok .ask-row{display:flex;gap:8px;align-items:center}
+.kok .ask-box{position:relative;flex:1;display:flex;align-items:center}
+.kok .ask-box>.i{position:absolute;left:14px;color:var(--field-ph);pointer-events:none;width:22px;height:22px}
+.kok .ask-box input{min-height:54px;padding:0 50px 0 46px;border:1.5px solid var(--soil-rule);background:var(--field);color:var(--field-ink);font-size:18.5px}
+.kok .ask-box input::placeholder{color:var(--field-ph)}
+.kok .ask-box input::-webkit-search-cancel-button{display:none}
+.kok .ask-box input:focus-visible{outline:3px solid var(--soil-ink);outline-offset:2px}
+.kok .q-clear{position:absolute;right:4px;width:46px;height:46px;border:0;background:transparent;color:var(--field-ink);display:none;place-items:center;border-radius:3px}
+.kok .ask-box.has-q .q-clear{display:grid}
+.kok .ask-row .dinle{color:var(--soil-ink);border-color:var(--soil-rule)}
+.kok .res-status{font:500 14.5px var(--sans);color:var(--soil-2);margin-top:6px}
+.kok .res-status:empty{display:none}
+.kok .resume{display:flex;align-items:center;gap:14px;margin-top:14px}
+.kok .rs-t{flex:1;min-width:0}
+.kok .band .eyebrow{color:var(--soil-2);margin:0}
+.kok .rs-h{font:600 19px/1.25 var(--serif)}
+.kok .rs-s{color:var(--soil-2);font-size:15.5px;line-height:1.35;margin-top:2px}
+.kok .resume .btn-primary{flex:none;min-height:50px;padding:0 20px}
+.kok .band .btn-primary:focus-visible{outline-color:var(--soil-ink)}
+.kok .band-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 14px;margin-top:6px;font:400 13.5px var(--sans);color:var(--soil-2)}
+.kok .band-foot .linkbtn{color:var(--soil-ink)}
+.kok-home.searching,.kok-home.listview{background:var(--paper)}
+.kok-home.searching .stage,.kok-home.listview .stage{display:none}
+.kok-home.searching .band-rest{display:none}
+.kok-home.listview .hm-list{display:block}
+.kok-home.searching .hm-top,.kok-home.listview .hm-top{position:static;background:var(--paper)}
+.kok-home.searching .brand.on-sky,.kok-home.listview .brand.on-sky{color:var(--ink);text-shadow:none}
+.kok-home.searching .brand.on-sky .mark,.kok-home.listview .brand.on-sky .mark{filter:none}
+.kok-home.searching .hm-results{flex:1}
+.kok-home.listview .band{flex:none}
+.kok .hl-in{max-width:760px;margin:0 auto;padding:6px var(--pad) 18px}
+.kok .gate-list>li>a{display:grid;grid-template-columns:70px 1fr 22px;gap:12px;align-items:center;min-height:76px;padding:8px 0 6px;text-decoration:none;color:var(--ink)}
+.kok .gate-list .twig{width:64px;height:56px}
+.kok .gl-t{display:flex;flex-direction:column;gap:1px;min-width:0}
+.kok .gl-t b{font:600 22px/1.2 var(--serif)}
+.kok .gl-t span,.kok .gl-t small{color:var(--ink2);font-size:15.5px}
+.kok .gl-t small{font:500 13.5px var(--sans)}
+.kok .gate-list a:hover b{text-decoration:underline;text-underline-offset:3px}
+@media (min-width:900px){
+.kok .hm-top{height:72px;padding:0 24px 0 26px}
+.kok .band{padding-top:18px;padding-bottom:16px}
+.kok .band-rest{display:flex;align-items:flex-end;gap:24px}
+.kok .band-rest .resume{flex:1}
+.kok .band-foot{flex-direction:column;align-items:flex-end;margin:0 0 2px}
+}
+.kok .ask-row .dinle span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.kok .ask-row .dinle{min-width:54px;min-height:54px;justify-content:center}
+.kok .hm-right{display:inline-flex;align-items:center;gap:8px}
+/* A gate's own page: the verb's twig, its name, and the places behind it. */
+.kok-gate{background:transparent;padding:8px 0 32px}
+.kok .back{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--ink2);font:500 15.5px var(--sans);text-decoration:none}
+.kok .back:hover{text-decoration:underline}
+.kok .back .mark{width:20px;height:30px}
+.kok .sec-head{display:flex;align-items:center;gap:16px;margin:10px 0 18px}
+.kok .sec-head .twig{width:92px;height:80px;flex:none}
+.kok .sec-head h1{font-size:34px}
+.kok .sec-head .lead{color:var(--ink2);margin-top:4px}
+
+/* The ink engine's drawings: trunk ink for strokes, the verb's hue for its form. */
+.kok .st,.kok .vein,.kok .gr,.kok .ring path.ring,.kok .dtree-svg .ring{fill:var(--ink)}
+.kok .pool{opacity:.26}
+.kok .body{fill:currentColor;opacity:.86}
+.kok .blo,.kok .ol,.kok .rt{fill:currentColor}
+.kok .lf,.kok .lfo{fill:var(--v-make)}
+.kok .vein{fill:var(--paper);opacity:.75}
+.kok .gl{width:22px;height:22px;flex:none;display:inline-block;vertical-align:middle}
+.kok .gl-ogren,.kok .fv-ogren,.kok .sv-ogren{color:var(--v-learn)}
+.kok .gl-yap,.kok .fv-yap,.kok .sv-yap,.kok .grow .vy{color:var(--v-make)}
+.kok .gl-paylas,.kok .fv-paylas,.kok .sv-paylas{color:var(--v-share)}
+.kok .gl-ogret,.kok .fv-ogret,.kok .sv-ogret{color:var(--v-teach)}
+.kok .gl-gelistir,.kok .fv-gelistir,.kok .sv-gelistir{color:var(--v-develop)}
+.kok .gl-fruit{color:var(--v-fruit)}
+.kok .grow .vc{color:var(--acc-g)}
+.kok .grow .later{fill:var(--ink3);opacity:.7}
+.kok .gl .ol{opacity:.95}
+.kok .pic{width:64px;height:64px;flex:none}
+.kok .ask-box .i{position:absolute;left:14px;color:var(--field-ph);pointer-events:none;width:22px;height:22px}
+.kok .hm-right{display:inline-flex;align-items:center;gap:8px}
+
+/*
+ * One shell for every inner page (src/components/ui/app-shell.tsx), from the study's top bar,
+ * bottom bar and footer. The bars carry `.kok`, so the study's short colour names apply inside them;
+ * the page content keeps the school's own names, which app/globals.css maps onto the same tokens.
+ */
+.kok-skip{position:absolute;left:8px;top:8px;z-index:100;min-height:44px;display:inline-flex;align-items:center;background:var(--k-ink);color:var(--k-paper);border-radius:4px;padding:10px 16px;font:600 16px var(--font-kok-serif);transform:translateY(-200%)}
+.kok-skip:focus{transform:none}
+.kok.top{background:var(--paper);position:relative;z-index:30}
+.kok.top::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:12px;background:var(--rule);-webkit-mask:var(--ground) repeat-x -90px 50%/600px 12px;mask:var(--ground) repeat-x -90px 50%/600px 12px;pointer-events:none}
+.kok .top-in{max-width:1120px;margin:0 auto;height:60px;padding:0 var(--pad);display:flex;align-items:center;gap:16px;padding-top:env(safe-area-inset-top,0px);box-sizing:content-box}
+.kok.top .hm-right{margin-left:auto}
+[dir=rtl] .kok.top .hm-right{margin-left:0;margin-right:auto}
+.kok.top .brand{min-width:0}
+.kok.top .brand span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kok .nav-top{display:none}
+.kok .nv-i{display:grid;place-items:center;width:34px;height:30px}
+.kok .nv-i .gl{width:27px;height:27px;grid-area:1/1}
+.kok .nv .g-on{display:none}
+.kok .nv[aria-current] .g-on{display:inline-block}
+.kok .nv[aria-current] .g-off{display:none}
+.kok.nav-bottom{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--paper);display:flex;padding:4px 2px env(safe-area-inset-bottom,0px);height:calc(64px + env(safe-area-inset-bottom,0px))}
+.kok.nav-bottom::before{content:"";position:absolute;left:0;right:0;top:-6px;height:12px;background:var(--rule);-webkit-mask:var(--ground) repeat-x -300px 50%/600px 12px;mask:var(--ground) repeat-x -300px 50%/600px 12px;pointer-events:none}
+.kok.nav-bottom a{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-decoration:none;color:var(--ink2);font:500 13px/1.1 var(--sans);letter-spacing:.01em;border-radius:var(--r);min-height:44px}
+.kok.nav-bottom .nv-w{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 2px}
+.kok.nav-bottom a[aria-current]{color:var(--ink);font-weight:800}
+.kok.nav-bottom a[aria-current] .nv-w{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.kok.trail{background:var(--paper)}
+.kok .trail-in{max-width:1120px;margin:0 auto;padding:10px var(--pad) 0;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px}
+.kok .trail-sep{color:var(--ink3)}
+.kok .trail-gate .nv-i{width:26px;height:26px}
+.kok .trail-gate .nv-i .gl{width:22px;height:22px}
+.kok .trail-gate[aria-current]{color:var(--ink);font-weight:600}
+.kok.foot{padding:22px var(--pad) 26px;color:var(--ink2);font:400 14.5px/1.5 var(--sans);position:relative;background:var(--paper)}
+.kok.foot::before{content:"";position:absolute;left:0;right:0;top:0;height:12px;background:var(--hair);-webkit-mask:var(--ground) repeat-x -40px 50%/600px 12px;mask:var(--ground) repeat-x -40px 50%/600px 12px}
+.kok .foot-in{max-width:1040px;margin:0 auto;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;justify-content:space-between}
+.kok.foot nav{display:flex;flex-wrap:wrap;gap:0 16px}
+.kok.foot nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-weight:500}
+.kok .foot-credit{flex-basis:100%;font-size:13px;color:var(--ink3)}
+/* Phones: the bottom bar is fixed, so the page and the footer end above it. */
+@media (max-width:899.98px){
+  .kok-shell{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+  body:has(.kok-home) .kok-shell{padding-bottom:0}
+}
+@media (min-width:900px){
+  .kok .top-in{padding:0 28px}
+  .kok .trail-in{padding:12px 28px 0}
+  .kok .nav-top{display:flex;gap:4px;margin-left:24px}
+  [dir=rtl] .kok .nav-top{margin-left:0;margin-right:24px}
+  .kok .nav-top a{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 10px;text-decoration:none;color:var(--ink2);font:500 17px var(--serif);border-radius:var(--r)}
+  .kok .nav-top a:hover{color:var(--ink)}
+  .kok .nav-top .nv-i{width:26px;height:26px}
+  .kok .nav-top .nv-i .gl{width:24px;height:24px}
+  .kok .nav-top a[aria-current]{color:var(--ink);font-weight:700}
+  .kok .nav-top a[aria-current] .nv-w{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+  .kok.nav-bottom{display:none}
+}
+/* Page parts drawn in the study's hand: the ground line under list rows, section headings, empty states. */
+.kok .entries>li::after,.kok .gate-list>li::after{content:"";display:block;height:8px;background:var(--hair);-webkit-mask:var(--ground) repeat-x 0 50%/600px 12px;mask:var(--ground) repeat-x 0 50%/600px 12px}
+.kok li:nth-child(3n+1)::after{-webkit-mask-position:-211px 50%;mask-position:-211px 50%}
+.kok li:nth-child(3n+2)::after{-webkit-mask-position:-388px 50%;mask-position:-388px 50%}
+.kok .sec-h{font-size:21px;margin:30px 0 8px}
+.kok .lead{color:var(--ink2);margin-top:8px;max-width:34em}
+.kok .small{font:400 15px/1.4 var(--sans);color:var(--ink2)}
+.kok .note{margin-top:22px;padding-left:14px;border-left:2px solid var(--hair);color:var(--ink2);font-size:16.5px;max-width:36em}
+[dir=rtl] .kok .note{padding-left:0;padding-right:14px;border-left:0;border-right:2px solid var(--hair)}
+.kok .empty{text-align:center;padding:26px 8px}
+.kok .empty h2{font-size:24px}
+.kok .empty p{margin:8px auto 0;max-width:30em;color:var(--ink2)}
+.kok .empty .btn-row{justify-content:center}
+.kok .entries{margin-top:8px}
+.kok .entry{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;padding:12px 0 10px;color:var(--ink)}
+.kok .entry .en-g{width:28px;height:28px;color:var(--v-learn)}
+.kok .en-t{display:flex;flex-direction:column;gap:2px;min-width:0;min-height:44px;justify-content:center;text-decoration:none;color:var(--ink)}
+.kok .en-t:hover .et{text-decoration:underline;text-underline-offset:3px}
+.kok .et{font:600 18.5px/1.3 var(--serif);display:flex;flex-direction:column}
+.kok .et-orig{font:400 15px/1.3 var(--serif);color:var(--ink2)}
+.kok .en-s{display:flex;flex-wrap:wrap;gap:2px 12px;font:400 14px/1.35 var(--sans);color:var(--ink2)}
+.kok .row-end{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.kok .row-end .saved{color:var(--ok);display:inline-flex}
+.kok .lessons-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin:4px 0 0}
+.kok-lessons,.kok-learn,.kok-gate{max-width:760px;margin:0 auto}
+.kok-learn{padding:8px 0 32px}
+.kok .et{align-items:flex-start}
+
+/* The language sheet (the study's dialog.sheet): a bottom sheet on phones, a centred sheet from 600 px. */
+.lang-sheet{position:fixed;inset:auto 0 0 0;margin:0;width:100%;max-width:100%;max-height:88vh;overflow:auto;padding:16px 16px calc(24px + env(safe-area-inset-bottom,0px));border:0;border-radius:6px 6px 0 0;background:var(--k-paper);color:var(--k-ink);font:400 17px/1.5 var(--font-kok-serif);box-sizing:border-box}
+.lang-sheet:not([open]){display:none}
+.lang-sheet[open]{display:flex;flex-direction:column;gap:16px}
+.lang-sheet::backdrop{background:rgba(12,14,18,.5)}
+.lang-sheet-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lang-sheet-head h2{font:600 22px/1.2 var(--font-kok-serif);margin:0;color:var(--k-ink)}
+.lang-sheet-x{width:46px;height:46px;display:grid;place-items:center;border:1.5px solid var(--k-edge);border-radius:4px;background:transparent;color:var(--k-ink);padding:0}
+@media (min-width:600px){
+  .lang-sheet{inset:0;margin:auto;max-width:540px;max-height:86vh;height:fit-content;border-radius:6px;padding:20px 22px 24px}
+}
+.kok .gate-list .row-g{width:30px;height:30px;justify-self:center}
+.kok .gate-list>li>a:has(.row-g){grid-template-columns:48px 1fr 22px}
+/* The stage gives way on short windows (landscape phones, 600 px tall) so the search band stays reachable. */
+.kok .stage{min-height:max(230px,min(470px,calc(100svh - 236px)))}
+.kok-home.listview .band{flex:1 0 auto}
+.kok .gates:focus{outline:none}
+
+/*
+ * The language entrance under the ground (src/components/kok/kok-entrance.tsx): the study's ENT
+ * rules, carried over. The seven languages are real links over the roots; the list needs no canvas.
+ */
+html.ent-open,html.ent-open body{overflow:hidden}
+.ent{position:fixed;inset:0;z-index:80;background:var(--soil);color:var(--soil-ink);overflow:hidden;
+  --ink:var(--soil-ink);--ink2:var(--soil-2);--focus:var(--soil-ink);--acc:var(--soil-ink)}
+.ent-world{position:absolute;inset:0;will-change:transform}
+.ent canvas{position:absolute;left:0;top:0;display:block;pointer-events:none;max-width:none}
+.ent-mark{position:absolute;left:0;right:0;top:0;display:flex;align-items:center;justify-content:center;gap:10px;margin:0;font:500 19px/1 var(--serif);letter-spacing:.01em;color:var(--soil-ink);transition:opacity .3s}
+.ent-mark .mark{width:20px;height:30px;color:var(--soil-ink)}
+.ent-group{position:absolute;inset:0;pointer-events:none}
+.ent-group:focus{outline:none}
+.ln{position:absolute;left:0;top:0;transition:opacity .35s ease-out}
+.ln-b{pointer-events:auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:48px;min-width:48px;padding:0 13px;margin:0;background:transparent;border:0;border-radius:3px;color:var(--soil-ink);font:600 21px/1.1 var(--serif);letter-spacing:.005em;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.ln-b[dir=rtl],.ln-note[dir=rtl]{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Geeza Pro","Segoe UI",Tahoma,var(--serif)}
+.ln-b[dir=rtl]{font-size:23px}
+.ln-grow .ln-n{font-weight:500}
+.ln-b:hover .ln-n,.ln.on .ln-n{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.ln-b:focus-visible{outline:2px solid var(--soil-ink);outline-offset:1px}
+.ln-sp{display:inline-grid;color:var(--soil-2)}
+.ln-sp .i{width:17px;height:17px}
+.ent:not(.as-list) .ln-st{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* the note: one quiet strip at the foot of the screen, for the language under focus or the pointer */
+.ent:not(.as-list) .ln-note{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translate(-50%,4px);width:min(92vw,560px);margin:0;display:flex;flex-direction:column;align-items:center;gap:1px;text-align:center;font:500 15px/1.4 var(--sans);color:var(--soil-ink);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility 0s .2s;pointer-events:none}
+.ent:not(.as-list) .ln.on .ln-note{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .2s,transform .2s}
+.ln-note[dir=rtl]{font-size:17px}
+.ln-ni{display:inline-grid;color:var(--soil-2)}.ln-ni .i{width:18px;height:18px}
+.ln-l{display:block}
+/* the ground line we rise through */
+.ent{will-change:transform,opacity}
+.ent.rising{-webkit-mask-image:linear-gradient(transparent 0,#000 20px);mask-image:linear-gradient(transparent 0,#000 20px)}
+.ent.rising .ent-hz{opacity:1}
+.ent-hz{position:absolute;left:0;right:0;top:6px;z-index:1;height:12px;opacity:0;pointer-events:none;background:var(--soil-rule);-webkit-mask:var(--ground) repeat-x 0 50%/600px 12px;mask:var(--ground) repeat-x 0 50%/600px 12px}
+.ent-listbtn{position:absolute;top:8px;right:8px;z-index:2;display:inline-flex;align-items:center;gap:7px;min-height:48px;padding:0 12px;background:transparent;border:0;border-radius:3px;color:var(--soil-ink);font:500 15px var(--sans);transition:opacity .25s}
+.ent-listbtn .i{width:20px;height:20px}
+.ent-listbtn:hover span{text-decoration:underline;text-underline-offset:3px}
+/* choosing: the chosen root brightens, everything else steps back */
+.ent.choosing .ln:not(.chosen){opacity:0}
+.ent.choosing .ln-b{pointer-events:none}
+/* the plain list: the same buttons, the same three states, in words */
+.ent.as-list{overflow-y:auto;-webkit-overflow-scrolling:touch}
+.ent.as-list canvas{display:none}
+.ent.as-list .ent-world{position:relative;inset:auto;min-height:100%;padding:76px var(--pad) 40px}
+.ent.as-list .ent-mark{position:static;margin:0 auto 14px;max-width:560px;justify-content:flex-start}
+.ent.as-list .ent-group{position:static;pointer-events:auto;max-width:560px;margin:0 auto}
+.ent.as-list .ln{position:static;padding:4px 0 6px}
+.ent.as-list .ln::before{content:"";display:block;height:8px;margin-bottom:2px;background:var(--soil-rule);-webkit-mask:var(--ground) repeat-x -150px 50%/600px 12px;mask:var(--ground) repeat-x -150px 50%/600px 12px}
+.ent.as-list .ln-b{display:flex;flex-wrap:wrap;width:100%;justify-content:flex-start;align-items:baseline;column-gap:10px;row-gap:0;min-height:56px;padding:6px 4px;text-align:start;white-space:normal}
+.ent.as-list .ln-sp{align-self:center}
+/* one reading edge for the whole list; each name keeps its own direction inside */
+.ent.as-list .ln-b[dir=rtl]{direction:ltr}.ent.as-list .ln-b[dir=rtl] .ln-n{direction:rtl;unicode-bidi:isolate}
+.ent.as-list .ln-note[dir=rtl]{text-align:left}
+.ent.as-list .ln-grow .ln-st{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.ent.as-list .ln-st{flex-basis:100%;font:500 14.5px/1.35 var(--sans);color:var(--soil-2)}
+.ent.as-list .ln-note{margin:0 4px 4px;display:flex;flex-direction:column;align-items:flex-start;font:500 14.5px/1.4 var(--sans);color:var(--soil-ink)}
+.ent.as-list .ln-note[dir=rtl]{font-size:16.5px}
+.ent.as-list .ln-ni{display:none}
+@media (min-width:700px){
+  .ln-b{font-size:24px;padding:0 15px}.ln-b[dir=rtl]{font-size:26px}
+  .ent-mark{font-size:21px}
+  .ent:not(.as-list) .ln-note{font-size:16px}
+}
+html.ent-open .kok-home{visibility:hidden}
+.ent-langs{list-style:none;margin:0;padding:0}
+.ent-mark .kok-mark,.ent-mark svg{width:20px;height:30px;color:var(--soil-ink)}
+@media (prefers-reduced-motion:reduce){.ln,.ent-mark,.ent-listbtn,.ent:not(.as-list) .ln-note{transition:none}}
+.kok-home.at-door{visibility:hidden}
+.ent .ln-b{text-decoration:none}
+/* The profile sheet (the study's dProfil) and the study's row links, used in it and in the learning record. */
+.profile-sheet .profile-head{display:flex;gap:14px;align-items:flex-start;margin:4px 0 4px}
+.profile-sheet .sig-big .sig{width:56px;height:56px;color:var(--k-ink)}
+.profile-sheet .field{flex:1;display:flex;flex-direction:column;gap:6px}
+.profile-sheet .field label{font:600 15px/1.3 var(--font-kok-serif);color:var(--k-ink)}
+.profile-sheet .field input{min-height:48px;padding:0 12px;border:1.5px solid var(--k-edge);border-radius:4px;background:var(--k-field);color:var(--k-field-ink);font:400 18px var(--font-kok-serif)}
+.profile-sheet .field input:focus-visible{outline:3px solid var(--k-ink);outline-offset:2px}
+.profile-sheet .help{font:400 14px/1.4 var(--font-kok-serif);color:var(--k-ink2)}
+.rowlink{display:grid;grid-template-columns:1fr 22px;align-items:center;gap:12px;width:100%;min-height:60px;padding:10px 0;background:none;border:0;border-top:1px solid var(--k-hair);text-decoration:none;color:var(--k-ink);text-align:start;font:600 18px/1.3 var(--font-kok-serif)}
+.rowlink small{display:block;font:400 14.5px/1.35 var(--font-kok-serif);color:var(--k-ink2);margin-top:2px}
+.rowlink:hover span{text-decoration:underline;text-underline-offset:3px}
+.rowlink .chev{width:20px;height:20px;color:var(--k-ink3)}
+[dir=rtl] .rowlink .chev{transform:scaleX(-1)}
+/*
+ * Kök rows on paper (the study's .rows / .pcard / .sec-head): the index lists of the library, TV,
+ * radio, garden and Academy. Thin ground lines between rows, serif titles, the verb colour only as
+ * a small accent (the meta line and the mark beside it), never a filled block.
+ */
+.kok-sec-h{font:600 22px/1.25 var(--font-kok-serif);color:var(--k-ink);margin:0 0 4px}
+.kok-rows{list-style:none;margin:0;padding:0;--row-v:var(--k-v-learn-t)}
+.kok-rows>li::after{content:"";display:block;height:8px;background:var(--k-hair);-webkit-mask:var(--ground) repeat-x 0 50%/600px 12px;mask:var(--ground) repeat-x 0 50%/600px 12px}
+.kok-rows>li:nth-child(3n+1)::after{-webkit-mask-position:-211px 50%;mask-position:-211px 50%}
+.kok-rows>li:nth-child(3n+2)::after{-webkit-mask-position:-388px 50%;mask-position:-388px 50%}
+.kok-row{display:grid;grid-template-columns:64px 1fr 22px;gap:14px;align-items:center;padding:14px 0 12px;text-decoration:none;color:var(--k-ink);background:none;border:0;border-radius:0}
+.kok-row:hover .kok-row-h{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.kok-row:focus-visible{outline:2px solid var(--k-ink);outline-offset:2px}
+.kok-row-pic{position:relative;width:64px;height:64px;display:grid;place-items:center;font-size:44px;line-height:1}
+.kok-row-pic .kok-row-time{position:absolute;bottom:0;inset-inline-end:-4px;padding:0 4px;border-radius:3px;background:var(--k-paper);color:var(--k-ink2);border:1px solid var(--k-hair);font:400 12px/1.4 ui-monospace,monospace}
+.kok-row-t{min-width:0;display:flex;flex-direction:column;gap:2px}
+.kok-row-h{font:600 19px/1.3 var(--font-kok-serif);color:var(--k-ink)}
+.kok-row-sub{color:var(--k-ink2);font-size:15.5px;line-height:1.4}
+.kok-row-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:14.5px;color:var(--row-v)}
+.kok-row-meta::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--row-v);flex:none}
+.kok-row-note{width:fit-content;margin-top:2px;padding:0 6px;border:1px dashed var(--k-edge);border-radius:3px;font-size:13px;color:var(--k-ink2)}
+.kok-row-chev{width:20px;height:20px;color:var(--k-ink3)}
+[dir=rtl] .kok-row-chev{transform:scaleX(-1)}
+.kok-row.kok-row-plain{grid-template-columns:1fr 22px}
+.kok-action{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;border:1.5px solid var(--k-edge);border-radius:4px;background:transparent;color:var(--k-ink);font:600 17px var(--font-kok-serif);text-decoration:none}
+.kok-action:hover{border-color:var(--k-ink)}
+@media (min-width:760px){.kok-rows.two{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}}
+.kok-row.kok-row-radio{grid-template-columns:44px 1fr;min-height:56px;cursor:pointer}
+.kok-row.kok-row-radio[aria-current=true] .kok-row-h{color:var(--k-v-learn-t);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+/*
+ * Kök sections on paper: the settings and the learning record. Inside `.kok-panels` a card is no
+ * longer a bordered box; it is a section that ends on the same ground line as a Kök row.
+ */
+.kok-panels .cira-card{background:none;border:0;border-radius:0;padding:14px 0 0}
+.kok-panels .cira-card::after,.kok-panel-link::after{content:"";display:block;height:8px;margin-top:14px;background:var(--k-hair);-webkit-mask:var(--ground) repeat-x 0 50%/600px 12px;mask:var(--ground) repeat-x 0 50%/600px 12px}
+.kok-panels .cira-card:nth-child(3n+1)::after{-webkit-mask-position:-211px 50%;mask-position:-211px 50%}
+.kok-panels .cira-card:nth-child(3n+2)::after{-webkit-mask-position:-388px 50%;mask-position:-388px 50%}
+.kok-panels .cira-card h2{font:600 19px/1.3 var(--font-kok-serif)}
+.rowlink.kok-panel-link{border-top:0;padding:14px 0 0;row-gap:0}
+.kok-panel-link::after{grid-column:1/-1}
+.kok-inset{padding-inline-start:14px;border-inline-start:2px solid var(--k-hair)}
+
+/*
+ * The learning path (docs/DECISIONS.md #70): the adult's builder and the learner's screen. Only
+ * the Kök tokens and rows above are used; these rules add the few shapes a path needs.
+ */
+.kok-path-h1{display:flex;align-items:center;gap:10px;font:600 30px/1.2 var(--font-kok-serif);color:var(--k-ink);margin:6px 0 0;text-wrap:balance}
+.kok-path-back{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--k-ink2);font:500 15.5px var(--font-kok-serif);text-decoration:none}
+.kok-path-back:hover{text-decoration:underline;text-underline-offset:3px}
+.kok-path-form{display:flex;flex-direction:column;gap:14px}
+.kok-path-field{display:flex;flex-direction:column;gap:6px;font:600 16px/1.3 var(--font-kok-serif);color:var(--k-ink)}
+.kok-path-field small{font:400 14px/1.4 var(--font-kok-serif);color:var(--k-ink2)}
+.kok-path-item{display:flex;flex-direction:column;gap:10px;padding:14px 0 12px}
+.kok-path-actions{display:flex;flex-wrap:wrap;gap:10px}
+.kok-path-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.kok-tab{min-height:44px;padding:0 14px;border:1.5px solid var(--k-edge);border-radius:4px;background:transparent;color:var(--k-ink);font:600 16px var(--font-kok-serif)}
+.kok-tab[aria-pressed=true]{border-color:var(--k-ink);background:var(--k-wash);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.kok-step-row{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;padding:12px 0 10px}
+.kok-step-pic{display:grid;place-items:center;width:44px;height:44px;color:var(--k-ink2)}
+.kok-step-tools{display:flex;gap:2px}
+.kok-icon-btn{display:grid;place-items:center;width:44px;height:44px;border:1.5px solid transparent;border-radius:4px;background:transparent;color:var(--k-ink)}
+.kok-icon-btn:hover:not(:disabled){border-color:var(--k-ink)}
+.kok-icon-btn:disabled{opacity:.35;cursor:not-allowed}
+.kok-action:disabled{opacity:.55;cursor:not-allowed}
+.kok-step-mark{display:grid;place-items:center;width:30px;height:30px;margin-inline:7px;border:2px solid var(--k-edge);border-radius:50%;color:var(--k-paper)}
+.kok-step-mark.is-done{background:var(--k-ink);border-color:var(--k-ink)}
+.kok-row-h.is-now{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.kok-plain-link{color:inherit;text-decoration:none}
+.kok-plain-link:hover{text-decoration:underline;text-underline-offset:3px}
+.kok-follow-for{color:var(--k-ink2);font:500 16px var(--font-kok-serif);margin-top:8px}
+.kok-follow-count{font:400 15px var(--font-kok-serif);color:var(--k-ink2);margin-inline-start:8px}
+.kok-follow-card{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:18px;padding:26px 18px 24px;border:1.5px solid var(--k-edge);border-radius:6px;background:var(--k-surf);text-align:center}
+.kok-follow-kind{font:600 13px/1.35 var(--font-kok-serif);letter-spacing:.07em;text-transform:uppercase;color:var(--k-ink2)}
+.kok-follow-pic{display:grid;place-items:center;min-height:84px;color:var(--k-ink)}
+.kok-follow-title{font:600 30px/1.25 var(--font-kok-serif);color:var(--k-ink);text-wrap:balance;overflow-wrap:anywhere}
+.kok-follow-title:focus{outline:none}
+.kok-follow-title:focus-visible{outline:3px solid var(--k-focus);outline-offset:4px}
+.kok-follow-controls{display:flex;flex-direction:column;gap:12px;width:100%;margin-top:6px}
+.kok-big{display:inline-flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:64px;padding:0 20px;border:1.5px solid var(--k-edge);border-radius:6px;background:transparent;color:var(--k-ink);font:600 22px/1.15 var(--font-kok-serif);text-decoration:none;cursor:pointer}
+.kok-big:hover{border-color:var(--k-ink)}
+.kok-big-primary{background:var(--k-ember);border-color:var(--k-ember);color:var(--k-ember-on)}
+.kok-big-primary:hover{background:var(--k-ember-h);border-color:var(--k-ember-h)}
+.kok-big:focus-visible{outline:3px solid var(--k-focus);outline-offset:3px}
+.path-entry{margin-top:6px}
+.path-entry a{display:inline-block;padding:12px 0;min-height:44px;color:var(--soil-ink);font-size:15.5px;text-decoration:underline;text-underline-offset:3px}
+@media (prefers-reduced-motion:reduce){.kok-big,.kok-tab{transition:none}}
+.kok-path .kok-sec-h{margin:32px 0 6px}
+.kok-path .kok-follow-card+.sr-only+.kok-sec-h,.kok-follow .kok-follow-card~.kok-sec-h{margin-top:36px}
+
+/*
+ * The one Menu button of the shell and the panel behind it (src/components/ui/shell-menu.tsx). The panel is the
+ * language sheet's dialog; its content sits in .menu-in so a tap between two parts never counts as a tap outside.
+ */
+.kok .menu-btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;min-width:46px;padding:0 14px;border-radius:var(--r);border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:600 16px var(--serif);cursor:pointer}
+.kok .menu-btn:hover{border-color:var(--ink)}
+.menu-sheet{padding:0}
+.menu-sheet[open]{display:block}
+.menu-in{display:flex;flex-direction:column;gap:18px;padding:16px 16px calc(24px + env(safe-area-inset-bottom,0px))}
+@media (min-width:600px){.menu-in{padding:20px 22px 24px}}
+.menu-sheet nav{display:flex;flex-direction:column}
+.menu-credit{font:400 13.5px/1.45 var(--font-kok-serif);color:var(--k-ink3);border-top:1px solid var(--k-hair);padding-top:12px}
+.kok-select{display:flex;flex-direction:column;gap:6px}
+.kok-select label{font:600 15px/1.3 var(--font-kok-serif);color:var(--k-ink)}
+.kok-select select{min-height:48px;width:100%;padding:0 12px;border:1.5px solid var(--k-edge);border-radius:4px;background:var(--k-field);color:var(--k-field-ink);font:400 18px var(--font-kok-serif)}
+.kok-select select:focus-visible{outline:3px solid var(--k-ink);outline-offset:2px}
+.kok-select .help{display:flex;align-items:center;gap:6px;font:400 14px/1.4 var(--font-kok-serif);color:var(--k-ink2)}
+.kok-sprout{flex:none;color:var(--k-ink2)}
+.kok .grow-note{display:inline-flex;align-items:flex-start;gap:6px;margin-top:2px;font:500 13.5px/1.35 var(--sans);color:var(--ink2)}
+.kok .grow-note .kok-sprout{margin-top:1px;color:var(--ink2)}
+.kok .row-end .unsaved{display:inline-block;width:14px;height:14px;border:1.5px dashed var(--ink3);border-radius:50%}
+.kok .level-save{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:12px 0 10px;color:var(--ink)}
+.kok .level-save .ls-h{font:600 18.5px/1.3 var(--serif)}
+.kok .level-save .ls-s{display:block;font:400 14.5px/1.35 var(--sans);color:var(--ink2)}
+.kok .level-save .btn{min-height:48px;padding:6px 16px;font-size:16.5px}
+.kok .level-save .saved{display:inline-flex;align-items:center;gap:6px;color:var(--ok)}
+@media (min-width:600px){.kok .level-save{flex-direction:row;align-items:center;justify-content:space-between}}
+.menu-sheet .profile-head{min-width:0}
+.menu-sheet .field{min-width:0}
+.menu-sheet .field input{width:100%;min-width:0}

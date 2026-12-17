@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "1.0",
+  "id": "sewe-sur",
+  "language": "ku-sorani",
+  "level": 2,
+  "type": "story",
+  "title": "سێوە سوورەکە",
+  "description": "چیرۆکێکی کورت و دوو پرسیار.",
+  "cefrLevel": "A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "سێوە سوورەکە",
+        "emoji": "🍎",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "ئەمە سێوە. سێوەکە سوورە.",
+          "emoji": "🍎",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "سێوە سوورەکە",
+        "emoji": "👦",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "ئازاد سێوەکە دەبینێت. دەڵێت: «من سێوم دەوێت.»",
+          "emoji": "👦",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "سێوە سوورەکە",
+        "emoji": "😋",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "ئازاد سێوەکە دەخوات. سێوەکە خۆشە!",
+          "emoji": "😋",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "سێوەکە چ ڕەنگێکە؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "سوور",
+          "emoji": "🔴",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "سەوز",
+          "emoji": "🟢",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "شین",
+          "emoji": "🔵",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "کێ سێوەکە دەخوات؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "پشیلە",
+          "emoji": "🐱",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "ئازاد",
+          "emoji": "👦",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "سەگ",
+          "emoji": "🐶",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2"
+    }
+  ]
+}

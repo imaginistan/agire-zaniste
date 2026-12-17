@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "1.0",
+  "id": "makineyi-ardim-kene",
+  "language": "ku-zazaki",
+  "level": 1,
+  "type": "story",
+  "subject": "ai",
+  "title": "Makîneyî ma rê ardim kenê",
+  "description": "Yew hîkaye: makîneyê dorûverê ma, û çîyê ke tena merdimî şenê bikerê.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "Makîneyî ma rê ardim kenê",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Ampûl odaya Rojda roşn keno.",
+          "emoji": "💡",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "Makîneyî ma rê ardim kenê",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Erebe Rojda bena mekteb.",
+          "emoji": "🚗",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "Makîneyî ma rê ardim kenê",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Robot kargeh de karkeran rê ardim keno.",
+          "emoji": "🤖",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": {
+        "text": "Makîneyî ma rê ardim kenê",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Komputer persanê Rojda cewab dano, labelê tayê reyan xelet keno.",
+          "emoji": "💻",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": {
+        "text": "Makîneyî ma rê ardim kenê",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Makîneyî nêşenê hes bikerê yan pêşmelê kerê. Maya Rojda şena!",
+          "emoji": "👩",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "Kam odaya roşn keno?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Ampûl",
+          "emoji": "💡",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Dar",
+          "emoji": "🌳",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Pisîng",
+          "emoji": "🐱",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "Kam şeno to pêşmelê kero?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Maye",
+          "emoji": "👩",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Robot",
+          "emoji": "🤖",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Erebe",
+          "emoji": "🚗",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Makîneyî ardim kenê, labelê heskerdiş û pêşmelê merdiman ra yenê."
+    },
+    {
+      "id": "q3",
+      "prompt": {
+        "text": "Yew makîne nameyê to û adresê to perseno. Ti se kenî?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Yew pîlî ra persena",
+          "emoji": "👩",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Vana",
+          "emoji": "✏️",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Şona",
+          "emoji": "🚗",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Verê ke ti xo ser o çîyêk vajî, maye, pî yan malimê xo ra bipers."
+    }
+  ]
+}

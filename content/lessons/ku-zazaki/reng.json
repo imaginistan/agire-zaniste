@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "1.0",
+  "id": "reng",
+  "language": "ku-zazaki",
+  "level": 1,
+  "type": "vocabulary",
+  "title": "Rengî",
+  "description": "Rengê bingeyênî: wêneyê raştî ser o bitikne.",
+  "cefrLevel": "pre-A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "c1",
+      "prompt": {
+        "text": "sûr",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🔴",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🟢",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🟡",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "🔴 sûr"
+    },
+    {
+      "id": "c2",
+      "prompt": {
+        "text": "kesk",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🔵",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "⚫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🟢",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "🟢 kesk"
+    },
+    {
+      "id": "c3",
+      "prompt": {
+        "text": "kewe",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "⚪",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🔵",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🟡",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "🔵 kewe"
+    },
+    {
+      "id": "c4",
+      "prompt": {
+        "text": "zerd",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🟡",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "⚫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🔴",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "🟡 zerd"
+    },
+    {
+      "id": "c5",
+      "prompt": {
+        "text": "sîya",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "⚪",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🟢",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "⚫",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "⚫ sîya"
+    },
+    {
+      "id": "c6",
+      "prompt": {
+        "text": "sipî",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🔵",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "⚪",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🔴",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "⚪ sipî"
+    }
+  ],
+  "translations": {
+    "ku-kurmanji": {
+      "items": {
+        "c2": {
+          "prompt": "kesk",
+          "hint": "🟢 kesk"
+        },
+        "c4": {
+          "prompt": "zer",
+          "hint": "🟡 zer"
+        },
+        "c5": {
+          "prompt": "reş",
+          "hint": "⚫ reş"
+        },
+        "c6": {
+          "prompt": "spî",
+          "hint": "⚪ spî"
+        }
+      }
+    }
+  }
+}

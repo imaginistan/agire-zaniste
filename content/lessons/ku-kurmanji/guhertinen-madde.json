@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.0",
+  "id": "guhertinen-madde",
+  "language": "ku-kurmanji",
+  "level": 3,
+  "type": "logic",
+  "subject": "chemistry",
+  "title": "Guhertinên maddeyê",
+  "description": "Guhertina fîzîkî an kîmyayî? Bifikire û bibersivîne.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "Kîjan guhertin maddeyeke nû çêdike (guhertina kîmyayî)?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Şewitandina daran",
+          "emoji": "🔥",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Helandina qeşayê",
+          "emoji": "🧊",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Şikandina camê",
+          "emoji": "🪟",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Dema dar dişewite, xwelî û dûman çêdibin: madde guheriye. Qeşa û cam tenê teşe an rewşa xwe diguherînin."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "Xwê di avê de heliya. Em dikarin wê dîsa bistînin?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Erê, dema av hilm bibe xwê dimîne",
+          "emoji": "🧂",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Na, xwê winda bû",
+          "emoji": "❌",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Tenê bi mexnatîsê",
+          "emoji": "🧲",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Helandin guhertineke fîzîkî ye: xwê hîn jî li wir e."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "Hesin demeke dirêj li ber baran û hewayê dimîne. Çi dibe?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Zeng digire",
+          "emoji": "🟤",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Dibe zêr",
+          "emoji": "🟡",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Dibe av",
+          "emoji": "💧",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Hesin bi oksîjen û avê re dibe zeng: guhertineke kîmyayî."
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "Ji bo agir çi lazim e?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Sotemenî, oksîjen û germahî",
+          "emoji": "🔥",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Tenê av",
+          "emoji": "💧",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Tenê ronahî",
+          "emoji": "💡",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Ev sê tişt bi hev re agir dikin. Yek ji wan kêm bibe, agir vedimire."
+    }
+  ]
+}

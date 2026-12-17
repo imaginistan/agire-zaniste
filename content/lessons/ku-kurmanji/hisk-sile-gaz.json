@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "1.0",
+  "id": "hisk-sile-gaz",
+  "language": "ku-kurmanji",
+  "level": 1,
+  "type": "sort",
+  "subject": "chemistry",
+  "title": "Hişk, şile an gaz?",
+  "description": "Madde sê rewşan digire. Her tiştî bixe selika wê.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "groups": [
+    {
+      "id": "hisk",
+      "label": "Hişk",
+      "emoji": "🪨"
+    },
+    {
+      "id": "sile",
+      "label": "Şile",
+      "emoji": "💧"
+    },
+    {
+      "id": "gaz",
+      "label": "Gaz",
+      "emoji": "🎈"
+    }
+  ],
+  "items": [
+    {
+      "id": "kevir",
+      "prompt": {
+        "text": "kevir",
+        "emoji": "🪨",
+        "audioUrl": null
+      },
+      "group": "hisk"
+    },
+    {
+      "id": "qesa",
+      "prompt": {
+        "text": "qeşa",
+        "emoji": "🧊",
+        "audioUrl": null
+      },
+      "group": "hisk"
+    },
+    {
+      "id": "kilil",
+      "prompt": {
+        "text": "kilîl",
+        "emoji": "🔑",
+        "audioUrl": null
+      },
+      "group": "hisk"
+    },
+    {
+      "id": "av",
+      "prompt": {
+        "text": "av",
+        "emoji": "💧",
+        "audioUrl": null
+      },
+      "group": "sile"
+    },
+    {
+      "id": "sir",
+      "prompt": {
+        "text": "şîr",
+        "emoji": "🥛",
+        "audioUrl": null
+      },
+      "group": "sile"
+    },
+    {
+      "id": "hilm",
+      "prompt": {
+        "text": "hilm",
+        "emoji": "♨️",
+        "audioUrl": null
+      },
+      "group": "gaz"
+    },
+    {
+      "id": "hewa",
+      "prompt": {
+        "text": "hewaya di balonê de",
+        "emoji": "🎈",
+        "audioUrl": null
+      },
+      "group": "gaz"
+    }
+  ]
+}

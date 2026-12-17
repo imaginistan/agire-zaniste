@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0",
+  "id": "strana-rengan",
+  "language": "ku-kurmanji",
+  "level": 1,
+  "type": "song",
+  "subject": "music",
+  "title": "Strana rengan",
+  "description": "Rengan bi stranê hîn bibe.",
+  "cefrLevel": "pre-A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "l1",
+      "prompt": {
+        "text": "Sêv sor e",
+        "emoji": "🍎",
+        "audioUrl": null
+      }
+    },
+    {
+      "id": "l2",
+      "prompt": {
+        "text": "Dar kesk e",
+        "emoji": "🌳",
+        "audioUrl": null
+      }
+    },
+    {
+      "id": "l3",
+      "prompt": {
+        "text": "Ezman şîn e",
+        "emoji": "🌌",
+        "audioUrl": null
+      }
+    },
+    {
+      "id": "l4",
+      "prompt": {
+        "text": "Roj zer e",
+        "emoji": "🌞",
+        "audioUrl": null
+      }
+    }
+  ]
+}

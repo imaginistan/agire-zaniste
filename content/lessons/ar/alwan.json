@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "1.0",
+  "id": "alwan",
+  "language": "ar",
+  "level": 1,
+  "type": "vocabulary",
+  "title": "الألوان",
+  "description": "الألوان الأساسية: اضغط على الصورة الصحيحة.",
+  "cefrLevel": "pre-A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "c1",
+      "prompt": {
+        "text": "أحمر",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🔴",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🟢",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🟡",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "🔴 أحمر"
+    },
+    {
+      "id": "c2",
+      "prompt": {
+        "text": "أخضر",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🔵",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "⚫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🟢",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "🟢 أخضر"
+    },
+    {
+      "id": "c3",
+      "prompt": {
+        "text": "أزرق",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "⚪",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🔵",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🟡",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "🔵 أزرق"
+    },
+    {
+      "id": "c4",
+      "prompt": {
+        "text": "أصفر",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🟡",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "⚫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🔴",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "🟡 أصفر"
+    },
+    {
+      "id": "c5",
+      "prompt": {
+        "text": "أسود",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "⚪",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🟢",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "⚫",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "⚫ أسود"
+    },
+    {
+      "id": "c6",
+      "prompt": {
+        "text": "أبيض",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🔵",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "⚪",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🔴",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "⚪ أبيض"
+    }
+  ]
+}

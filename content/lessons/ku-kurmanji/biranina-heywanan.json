@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0",
+  "id": "biranina-heywanan",
+  "language": "ku-kurmanji",
+  "level": 1,
+  "type": "memory",
+  "subject": "nature",
+  "title": "Bîranîna heywanan",
+  "description": "Navê heywanan û wêneyên wan cot bike.",
+  "cefrLevel": "pre-A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "pisik",
+      "prompt": {
+        "text": "pisîk",
+        "audioUrl": null
+      },
+      "match": {
+        "emoji": "🐱",
+        "audioUrl": null
+      }
+    },
+    {
+      "id": "kucik",
+      "prompt": {
+        "text": "kûçik",
+        "audioUrl": null
+      },
+      "match": {
+        "emoji": "🐶",
+        "audioUrl": null
+      }
+    },
+    {
+      "id": "hesp",
+      "prompt": {
+        "text": "hesp",
+        "audioUrl": null
+      },
+      "match": {
+        "emoji": "🐴",
+        "audioUrl": null
+      }
+    },
+    {
+      "id": "cuk",
+      "prompt": {
+        "text": "çûk",
+        "audioUrl": null
+      },
+      "match": {
+        "emoji": "🐦",
+        "audioUrl": null
+      }
+    },
+    {
+      "id": "masi",
+      "prompt": {
+        "text": "masî",
+        "audioUrl": null
+      },
+      "match": {
+        "emoji": "🐟",
+        "audioUrl": null
+      }
+    }
+  ]
+}

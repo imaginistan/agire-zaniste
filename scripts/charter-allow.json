@@ -1,0 +1,150 @@
+{
+  "_about": "Every place the code can talk to a network, and every place it touches a cookie (npm run check:charter, commitment 3). A new call site that is not listed here fails the build; so does a different number of call sites in a listed file. Adding a line is a change a reviewer must read: say where the data goes and why a child's data cannot be in it.",
+  "kinds": {
+    "same-origin-content": "A GET to this school's own files (lessons, books, videos, pages) to read or to save them for offline use. Nothing about the learner is sent.",
+    "studio-routes": "The teachers' workshop talking to this school's own /api/studio routes. Lesson drafts written by teachers; never a learner's progress or name.",
+    "credentials-sign": "POST /api/credentials/sign. Only the language, the age group and a salted hash of the name: the request schema is snapshot-tested.",
+    "teacher-own-ai": "The teacher's own AI endpoint, on their computer or network, or a model downloaded into their browser. Lesson text only, chosen by the teacher.",
+    "tv-video-hosts": "Agirê TV media files from this school or the hosts named in config/project.ts (mediaHosts). Plain downloads: no cookies, no referrer.",
+    "issuer-key-lookup": "Reading a public issuer key (GET .well-known/issuer.json) so a diploma can be verified. Sends nothing about the diploma.",
+    "server-publish": "Server-side code that opens a pull request or a Zenodo deposit for a lesson a teacher chose to publish. Runs on the server, never in a child's browser.",
+    "service-worker": "The service worker's own cache logic on this school's own origin; the transparent wall refuses everything else on a child's device.",
+    "access-gate": "The private-test access code form (POST /api/unlock). Sets one gate cookie; contains no learner data."
+  },
+  "networkCalls": [
+    {
+      "file": "src/components/diploma/diploma-builder.tsx",
+      "kind": "credentials-sign",
+      "calls": 1,
+      "bodyMayContain": "language, age group and the salted fingerprint of the name (subjectId); the salt, the name and the scores stay on the device",
+      "why": "Asks the school to sign a diploma for a finished module; the request carries a hash only."
+    },
+    {
+      "file": "src/components/verify/verify-view.tsx",
+      "kind": "issuer-key-lookup",
+      "calls": 1,
+      "why": "Reads the issuer's public key to check a diploma link; sends no body."
+    },
+    {
+      "file": "src/components/studio/publish-section.tsx",
+      "kind": "studio-routes",
+      "calls": 1,
+      "bodyMayContain": "the teacher's lesson draft, the two confirmations and an empty honeypot; never learner data",
+      "why": "A teacher publishes a lesson they wrote, after confirming it is permanent."
+    },
+    {
+      "file": "src/components/studio/studio-panel.tsx",
+      "kind": "studio-routes",
+      "calls": 1,
+      "why": "Asks the school whether publishing and the AI helper are available; no body."
+    },
+    {
+      "file": "src/lib/llm/providers.ts",
+      "kind": "teacher-own-ai",
+      "calls": 2,
+      "bodyMayContain": "the teacher's chat messages for the lesson helper, sent to the AI service the teacher configured",
+      "why": "The teacher's own AI provider (OpenAI-compatible or Anthropic-style) for lesson drafting."
+    },
+    {
+      "file": "src/lib/llm/fallback-chain.ts",
+      "kind": "studio-routes",
+      "calls": 1,
+      "bodyMayContain": "the teacher's chat messages and lesson request for POST /api/studio/generate",
+      "why": "Falls back to this school's own /api/studio/generate route when no endpoint of the teacher's is set."
+    },
+    {
+      "file": "src/lib/llm/local-ai.ts",
+      "kind": "teacher-own-ai",
+      "calls": 3,
+      "bodyMayContain": "the teacher's chat messages, sent to the endpoint the teacher typed in; two sites are the endpoint call and its default fetch; the third is the in-browser model download",
+      "why": "A model on the teacher's own machine or one loaded into their browser (WebLLM)."
+    },
+    {
+      "file": "src/lib/storage/video-store.ts",
+      "kind": "tv-video-hosts",
+      "calls": 2,
+      "why": "Saves an Agirê TV video for offline use; plain GET and HEAD without cookies or referrer."
+    },
+    {
+      "file": "src/lib/storage/offline-store.ts",
+      "kind": "same-origin-content",
+      "calls": 4,
+      "why": "Saves a lesson page and its files for offline use; same-origin GETs."
+    },
+    {
+      "file": "src/lib/agir/hearth-store.ts",
+      "kind": "same-origin-content",
+      "calls": 1,
+      "why": "Reads a lesson file from the cache or the school, to put it into a Çira package; GET only."
+    },
+    {
+      "file": "src/lib/zenodo/deposit.ts",
+      "kind": "server-publish",
+      "calls": 1,
+      "bodyMayContain": "an already published lesson file and its record, deposited by the server operator",
+      "why": "Archives published lessons on Zenodo; run by a maintainer, never from a child's browser."
+    },
+    {
+      "file": "src/lib/github/publish-lesson.ts",
+      "kind": "server-publish",
+      "calls": 1,
+      "why": "Opens a pull request with a lesson a teacher published; server only."
+    },
+    {
+      "file": "src/components/pwa/unlock-view.tsx",
+      "kind": "access-gate",
+      "calls": 1,
+      "why": "The private-test access code form; it holds no learner data."
+    },
+    {
+      "file": "public/sw.js",
+      "kind": "service-worker",
+      "calls": 6,
+      "why": "The service worker's cache-first and network-first logic on this school's own origin."
+    },
+    {
+      "file": "src/components/studio/contrib/my-changes.tsx",
+      "kind": "studio-routes",
+      "calls": 1,
+      "bodyMayContain": "the contributions the teacher selected (lesson changes, new lessons, word proposals, wishes in the teacher's words), the two confirmations and an empty honeypot; never learner data",
+      "why": "A teacher sends the changes they made by chatting to the school, after confirming it is permanent."
+    },
+    {
+      "file": "src/components/studio/contrib/use-school.ts",
+      "kind": "same-origin-content",
+      "calls": 2,
+      "why": "Reads a published lesson and a curriculum file from this school's own content folder so a change can be shown against it; sends no body."
+    },
+    {
+      "file": "src/lib/contrib/publish.ts",
+      "kind": "server-publish",
+      "calls": 1,
+      "why": "Server only: opens the pull request that carries a teacher's contributions. It receives what the teacher sent and nothing from a learner's device."
+    },
+    {
+      "file": "src/lib/llm/contribution-chain.ts",
+      "kind": "studio-routes",
+      "calls": 1,
+      "bodyMayContain": "the teacher's chat message and the lesson being changed, with the teacher's own words only; never learner names, progress or recordings",
+      "why": "Asks the school's own model route to turn a teacher's sentence into one typed contribution, when the teacher has no model of their own."
+    }
+  ],
+  "cookies": [
+    {
+      "file": "proxy.ts",
+      "why": "Reads the private-test access cookie to let a visitor through the gate."
+    },
+    {
+      "file": "app/api/unlock/route.ts",
+      "why": "The only place a cookie is set: the access-gate cookie, HttpOnly, no learner data."
+    },
+    {
+      "file": "src/lib/access/access-code.ts",
+      "why": "Names and checks the access-gate cookie."
+    },
+    {
+      "file": "src/lib/studio/access.ts",
+      "why": "Reads the same gate cookie for the teachers' routes."
+    }
+  ]
+}

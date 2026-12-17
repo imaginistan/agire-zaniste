@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0",
+  "id": "nepeni-u-ewlehi",
+  "language": "ku-kurmanji",
+  "level": 3,
+  "type": "logic",
+  "subject": "ai",
+  "title": "Nepenî û ewlehî",
+  "description": "Daneyên taybet, vîdyoyên sexte û destûrên sepanan: çawa em xwe diparêzin?",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "Vîdyoyek nîşan dide ku kesekî navdar tiştekî ecêb dibêje. Dibe ku bi zekaya çêkirî hatibe çêkirin (sexte). Tu çi dikî?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Ji çavkaniyên din kontrol dikim",
+          "emoji": "🔍",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Yekser parve dikim",
+          "emoji": "📤",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Bê pirs bawer dikim",
+          "emoji": "✅",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Zekaya çêkirî dikare wêne, deng û vîdyoyên sexte çêbike. Berî parvekirinê kontrol bike."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "Kîjan agahî divê nepenî bimîne?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Şîfreya min",
+          "emoji": "🔒",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Rengê min ê hezkirî",
+          "emoji": "🎨",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Navê fêkiyekê",
+          "emoji": "🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "Sepanek dixwaze mîkrofona te her tim vekirî be. Çi baş e?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Destûrê tenê dema hewce be didim",
+          "emoji": "🎙️",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Her tim destûr didim",
+          "emoji": "🔓",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Telefonê davêjim",
+          "emoji": "🗑️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Destûr tenê ji bo karê ku tu dixwazî bide, û paşê dîsa bigire."
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "Agirê Zanistê daneyên zarokan li ku dihêle?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Tenê li ser cîhaza wan",
+          "emoji": "📱",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Li ser înternetê",
+          "emoji": "🌐",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Li cem şirketan",
+          "emoji": "🏢",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Ev yek ji bingehên Destûra projeyê ye: daneyên zarokan ji cîhazê dernakevin."
+    }
+  ]
+}

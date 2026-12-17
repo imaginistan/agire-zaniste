@@ -1,0 +1,36 @@
+{
+  "language": "ku-zazaki",
+  "levels": {
+    "1": {
+      "title": "Destpêk",
+      "lessonIds": [
+        "reng",
+        "humar"
+      ],
+      "cefr": {
+        "targetCode": "pre-A1",
+        "provisional": true
+      }
+    },
+    "2": {
+      "title": "Hîkaye",
+      "lessonIds": [
+        "saya-sure"
+      ],
+      "cefr": {
+        "targetCode": "A1",
+        "provisional": true
+      }
+    },
+    "3": {
+      "title": "Mentiq",
+      "lessonIds": [
+        "reza-humaran"
+      ],
+      "cefr": {
+        "targetCode": "A2",
+        "provisional": true
+      }
+    }
+  }
+}

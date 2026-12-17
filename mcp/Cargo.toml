@@ -1,0 +1,54 @@
+[package]
+name = "agir-mcp"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Read-only MCP server for the public content of Agirê Zanistê: search lessons, books and films and prepare a learning path that opens in the app"
+license = "AGPL-3.0-or-later"
+authors = ["Esat Kaya", "Ahmet Argiş"]
+repository = "https://github.com/kayaesatt-byte/agire-zaniste"
+readme = "README.md"
+publish = false
+
+[lib]
+name = "agir_mcp"
+path = "src/lib.rs"
+
+[[bin]]
+name = "agir-mcp"
+path = "src/main.rs"
+
+[dependencies]
+async-trait = "0.1"
+axum = { version = "0.8", default-features = false, features = ["http1", "tokio"] }
+base64 = "0.22"
+reqwest = { version = "0.13", default-features = false, features = ["rustls"] }
+rmcp = { version = "3.12", default-features = false, features = ["server", "macros", "base64", "transport-io", "transport-streamable-http-server"] }
+schemars = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "time", "fs", "signal", "io-std", "sync"] }
+tokio-util = "0.7"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", default-features = false, features = ["fmt", "std"] }
+unicode-normalization = "0.1"
+
+[dev-dependencies]
+reqwest = { version = "0.13", default-features = false, features = ["rustls", "json"] }
+rmcp = { version = "3.12", default-features = false, features = ["server", "macros", "base64", "transport-io", "transport-streamable-http-server", "client"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+
+[profile.dev]
+debug = "line-tables-only"

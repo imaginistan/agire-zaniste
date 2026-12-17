@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agirê Zanistê prototipi</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&family=Manrope:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@500;600;700&family=Rubik:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root {
+  /* One world, single theme by choice: a twilight sky lit by ember and signal light. */
+  /* Layout: a sky canvas behind everything; a tier switcher on top; one phone-sized stage. */
+  --sky: #16203A;
+  --panel: #1E2A4A;
+  --line: #3A4C7A;
+  --text: #EEF3FF;
+  --muted: #B4C2DD;
+  --ember: #FF9A52;
+  --signal: #7DDCFF;
+  --leaf: #5BF0B0;
+  --sun: #FFD25A;
+  --rose: #FF8A7A;
+  --ink: #1B1206;
+  --on-signal: #0C1830;
+  --e-rgb: 255,154,82; --s-rgb: 125,220,255; --l-rgb: 91,240,176;
+  --panel-a: rgba(30,42,74,.9); --bar: rgba(22,32,58,.72); --phone: rgba(22,32,58,.55);
+  --kid: "Nunito", ui-rounded, system-ui, sans-serif;
+  --ui: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --read: "Source Serif 4", Georgia, serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { background: var(--sky); color: var(--text); font-family: var(--ui); overflow: hidden; }
+canvas#sky { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+.app { position: relative; height: 100%; display: flex; flex-direction: column; }
+.top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 10px 16px; background: var(--bar); border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; margin-right: auto; }
+.brand svg { color: var(--ember); filter: drop-shadow(0 0 6px rgba(var(--e-rgb),.8)); }
+.tiers { display: flex; gap: 6px; flex-wrap: wrap; }
+.tiers button, .snd { min-height: 44px; padding: 0 14px; border-radius: 22px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font: 600 14px var(--ui); cursor: pointer; }
+.tiers button[aria-pressed="true"] { border-color: var(--ember); color: var(--ember); box-shadow: 0 0 14px rgba(var(--e-rgb),.45); }
+.snd { display: inline-flex; align-items: center; gap: 8px; }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; }
+.stage { flex: 1; min-height: 0; display: flex; gap: 28px; justify-content: center; align-items: stretch; padding: 16px; }
+.phone { width: 100%; max-width: 400px; min-height: 0; border: 1px solid var(--line); border-radius: 30px; background: var(--phone); backdrop-filter: blur(2px); overflow: auto; display: flex; flex-direction: column; }
+.notes { width: 300px; align-self: center; background: var(--panel-a); border: 1px solid var(--line); border-radius: 18px; padding: 18px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.notes h2 { margin: 0 0 8px; font-size: 15px; color: var(--text); }
+.notes ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+@media (max-width: 760px) { .notes { display: none; } .stage { padding: 8px; } .phone { border-radius: 22px; } }
+.view { flex: 1; display: flex; flex-direction: column; gap: 16px; padding: 18px; min-height: 0; }
+.row { display: flex; align-items: center; gap: 12px; }
+.card { background: var(--panel-a); border: 1px solid var(--line); border-radius: 18px; }
+.glow-e { filter: drop-shadow(0 0 8px rgba(var(--e-rgb),.8)); }
+.glow-s { filter: drop-shadow(0 0 8px rgba(var(--s-rgb),.8)); }
+.pic { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 5; }
+.ib { display: inline-flex; align-items: center; justify-content: center; border: 2px solid var(--line); background: var(--panel); color: var(--text); cursor: pointer; }
+.primary { border: 0; background: var(--ember); color: var(--ink); font-weight: 800; cursor: pointer; box-shadow: 0 0 18px rgba(var(--e-rgb),.55); }
+.shake { animation: shake .35s; }
+@keyframes shake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+.pop { animation: pop .45s; }
+@keyframes pop { 40% { transform: scale(1.12); } }
+/* 3–6 */
+.k { font-family: var(--kid); }
+.sparks { flex: 1; display: flex; justify-content: space-between; }
+.spark { width: 36px; height: 36px; border-radius: 50%; border: 3px solid var(--line); transition: all .3s; }
+.spark.on { background: var(--ember); border-color: var(--ember); box-shadow: 0 0 16px rgba(var(--e-rgb),.85); }
+.bigpic { flex: 1; min-height: 200px; border-radius: 36px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
+.listen { width: 84px; height: 84px; border-radius: 50%; border: 0; background: var(--signal); color: var(--on-signal); cursor: pointer; box-shadow: 0 0 22px rgba(var(--s-rgb),.6); display: flex; align-items: center; justify-content: center; }
+.choices { display: flex; gap: 14px; }
+.choice { flex: 1; height: 150px; border-radius: 32px; border: 4px solid var(--line); background: var(--panel-a); cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.choice.ok { border-color: var(--leaf); box-shadow: 0 0 22px rgba(var(--l-rgb),.6); }
+/* 7–11 */
+.path { position: relative; height: 330px; }
+.node { position: absolute; width: 54px; height: 54px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 3px solid var(--line); background: var(--panel); color: var(--muted); }
+.node.done { background: var(--ember); border-color: var(--ember); color: var(--ink); box-shadow: 0 0 18px rgba(var(--e-rgb),.8); }
+.node.now { width: 80px; height: 80px; border: 5px solid var(--ember); background: var(--sky); color: var(--ember); box-shadow: 0 0 0 8px rgba(var(--e-rgb),.18), 0 0 28px rgba(var(--e-rgb),.7); cursor: pointer; }
+.nl { position: absolute; font: 700 15px var(--kid); color: var(--muted); }
+.word { font: 800 56px var(--kid); text-align: center; text-shadow: 0 0 18px rgba(var(--s-rgb),.6); }
+.swatches { display: flex; gap: 12px; }
+.sw { flex: 1; height: 96px; border-radius: 24px; border: 4px solid var(--line); cursor: pointer; }
+/* 12–15 */
+.h2 { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.bar { height: 6px; border-radius: 3px; background: var(--line); }
+.bar i { display: block; height: 6px; border-radius: 3px; background: var(--ember); box-shadow: 0 0 10px rgba(var(--e-rgb),.8); transition: width .4s; }
+.flat { min-height: 46px; border-radius: 12px; padding: 0 16px; font: 700 15px var(--ui); }
+.ghost { border: 1px solid var(--line); background: var(--panel); color: var(--text); cursor: pointer; }
+.proj { width: 100%; display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: none; border: 0; border-bottom: 1px solid var(--line); color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+.proj:last-child { border-bottom: 0; }
+.proj small { display: block; color: var(--muted); font-size: 13px; }
+.flash { min-height: 190px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 20px; cursor: pointer; color: var(--text); font: inherit; width: 100%; }
+.flash b { font-size: 40px; }
+.sig { display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; width: 132px; }
+.sig i { aspect-ratio: 1; border-radius: 50%; background: var(--line); }
+.sig i.a { background: var(--ember); box-shadow: 0 0 6px rgba(var(--e-rgb),.9); }
+.sig i.b { background: var(--signal); box-shadow: 0 0 6px rgba(var(--s-rgb),.9); }
+.hex { font: 400 12px var(--mono); color: var(--muted); word-break: break-all; }
+/* Akademi */
+.read { font: 400 17px/1.55 var(--read); color: var(--text); margin: 0; }
+.paper { background: #F7F5EF; color: #1B2030; }
+.paper .read { color: #1B2030; }
+.chip { font-size: 13px; font-weight: 600; border: 1px solid var(--line); border-radius: 8px; padding: 5px 10px; color: var(--muted); }
+.req { width: 100%; display: flex; align-items: center; gap: 12px; padding: 13px 14px; background: none; border: 0; border-bottom: 1px solid var(--line); color: inherit; font: 500 15px var(--ui); text-align: left; cursor: pointer; }
+.req:last-child { border-bottom: 0; }
+.req span { flex: 1; }
+.req small { color: var(--muted); font-size: 13px; }
+.tick { width: 22px; height: 22px; border-radius: 6px; border: 2px solid var(--line); display: inline-flex; align-items: center; justify-content: center; color: var(--ink); }
+.req[aria-pressed="true"] .tick { background: var(--leaf); border-color: var(--leaf); }
+@media (prefers-reduced-motion: reduce) { .shake, .pop { animation: none; } }
+
+/* Design B · Şafak: a light morning sky, ink-drawn science, soft round shapes. */
+:root[data-design="b"] { --sky: #F1EFFA; --panel: #FFFFFF; --line: #C5CCE6; --text: #1A2147; --muted: #4D567F; --ember: #C2410C; --signal: #1D5FD1; --leaf: #0F7A55; --sun: #A86A00; --rose: #C2255C; --ink: #FFFFFF; --on-signal: #FFFFFF; --e-rgb: 194,65,12; --s-rgb: 29,95,209; --l-rgb: 15,122,85; --panel-a: rgba(255,255,255,.9); --bar: rgba(255,255,255,.78); --phone: rgba(255,255,255,.5); --ui: "Plus Jakarta Sans", system-ui, sans-serif; color-scheme: light; }
+:root[data-design="b"] .primary, :root[data-design="b"] .listen, :root[data-design="b"] .spark.on, :root[data-design="b"] .node.done { box-shadow: 0 6px 16px rgba(var(--e-rgb),.25); }
+:root[data-design="b"] .listen { box-shadow: 0 6px 16px rgba(var(--s-rgb),.3); }
+:root[data-design="b"] .glow-e, :root[data-design="b"] .glow-s { filter: none; }
+:root[data-design="b"] .word { text-shadow: none; }
+:root[data-design="b"] .node.now { background: #FFFFFF; }
+/* Design C · Neon: deep violet night, magenta and lime, square edges, a terminal voice. */
+:root[data-design="c"] { --sky: #120B26; --panel: #1D1238; --line: #5A3AA6; --text: #F4EEFF; --muted: #C3B6E6; --ember: #FF5CDB; --signal: #B6FF3C; --leaf: #3CFFD0; --sun: #FFE14F; --rose: #FF8AA8; --ink: #23062A; --on-signal: #102000; --e-rgb: 255,92,219; --s-rgb: 182,255,60; --l-rgb: 60,255,208; --panel-a: rgba(29,18,56,.9); --bar: rgba(18,11,38,.78); --phone: rgba(18,11,38,.5); --ui: "JetBrains Mono", ui-monospace, monospace; --kid: "Rubik", system-ui, sans-serif; }
+:root[data-design="c"] .card, :root[data-design="c"] .choice, :root[data-design="c"] .bigpic, :root[data-design="c"] .phone, :root[data-design="c"] .notes, :root[data-design="c"] .flat, :root[data-design="c"] .sw, :root[data-design="c"] .chip, :root[data-design="c"] .tiers button, :root[data-design="c"] .snd, :root[data-design="c"] .primary, :root[data-design="c"] .ib { border-radius: 6px !important; }
+:root[data-design="c"] .card, :root[data-design="c"] .choice { box-shadow: inset 0 0 0 1px rgba(var(--s-rgb),.12), 0 0 18px -8px rgba(var(--e-rgb),.7); }
+:root[data-design="c"] h1 { text-transform: uppercase; letter-spacing: .04em; }
+/* Design D · Rasathane: a star chart on blueprint paper, chalk lines, gold marks, a scholar's serif. */
+:root[data-design="d"] { --sky: #0E2A36; --panel: #12343F; --line: #4A7A86; --text: #F1F6F4; --muted: #B3CCCD; --ember: #F2C063; --signal: #9FE3F0; --leaf: #9BE5B4; --sun: #F2C063; --rose: #F2A08B; --ink: #1A1404; --on-signal: #072028; --e-rgb: 242,192,99; --s-rgb: 159,227,240; --l-rgb: 155,229,180; --panel-a: rgba(18,52,63,.92); --bar: rgba(14,42,54,.8); --phone: rgba(14,42,54,.5); --ui: "IBM Plex Sans", system-ui, sans-serif; }
+:root[data-design="d"] .card, :root[data-design="d"] .choice, :root[data-design="d"] .bigpic, :root[data-design="d"] .notes, :root[data-design="d"] .flat, :root[data-design="d"] .chip { border-radius: 3px !important; }
+:root[data-design="d"] .phone { border-radius: 10px; border-style: double; border-width: 4px; }
+:root[data-design="d"] .card, :root[data-design="d"] .choice { border-style: dashed; }
+:root[data-design="d"] h1 { font-family: var(--read); font-weight: 600; }
+:root[data-design="d"] .primary, :root[data-design="d"] .listen, :root[data-design="d"] .spark.on, :root[data-design="d"] .node.done { box-shadow: none; }
+:root[data-design="d"] .glow-e, :root[data-design="d"] .glow-s { filter: drop-shadow(0 0 3px rgba(var(--s-rgb),.5)); }
+.pick { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.pick span { font-size: 13px; color: var(--muted); font-weight: 600; }
+.pick button { min-height: 44px; padding: 0 12px; border-radius: 22px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font: 600 13px var(--ui); cursor: pointer; }
+.pick button[aria-pressed="true"] { border-color: var(--signal); color: var(--signal); }
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="p-apple" viewBox="0 0 120 120"><path class="pic" style="stroke:var(--rose)" d="M60 40c-10-10-34-6-34 22 0 24 16 42 26 42 4 0 5-2 8-2s4 2 8 2c10 0 26-18 26-42 0-28-24-32-34-22z"/><path class="pic" style="stroke:var(--sun)" d="M60 40c0-10 4-17 10-21"/><path class="pic" style="stroke:var(--leaf)" d="M68 28c8-9 20-9 26-5-4 9-16 12-26 5z"/></symbol>
+  <symbol id="p-fish" viewBox="0 0 120 120"><path class="pic" style="stroke:var(--signal)" d="M14 60c14-24 44-30 66-14l22-16v60L80 74C58 90 28 84 14 60z"/><circle class="pic" style="stroke:var(--sun)" cx="38" cy="55" r="3.5"/><path class="pic" style="stroke:var(--signal)" d="M58 48c5 7 5 17 0 24"/></symbol>
+  <symbol id="p-sun" viewBox="0 0 120 120"><circle class="pic" style="stroke:var(--sun)" cx="60" cy="60" r="24"/><path class="pic" style="stroke:var(--ember)" d="M60 14v12M60 94v12M14 60h12M94 60h12M27 27l9 9M84 84l9 9M93 27l-9 9M36 84l-9 9"/></symbol>
+  <symbol id="p-star" viewBox="0 0 120 120"><path class="pic" style="stroke:var(--signal)" d="M60 14l13 30 33 4-25 22 8 32-29-17-29 17 8-32-25-22 33-4z"/><circle class="pic" style="stroke:var(--sun)" cx="60" cy="62" r="5"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3c1 4 5.5 6 5.5 11.500a5.500 5.500 0 01-11 0c0-2 1-3.800 2.400-4.800.3 1.900 1.300 2.800 2.400 2.800 0-3.500-1-5.500.7-9.500z"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 9.500v5h3.500L13 19V5L7.500 9.500z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16.500 8.500a5 5 0 010 7M19 6a8.500 8.500 0 010 12"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M5 12.500l4.500 4.500L19 7.500"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2.500"/><path d="M8 11V8a4 4 0 018 0v3"/></g></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-again" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4 12a8 8 0 108-8H7M7 4l3-3M7 4l3 3"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></g></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.500 5l-3 14"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9.500 3h5M10.500 3v6L5 18.500A1.700 1.700 0 006.500 21h11a1.700 1.700 0 001.500-2.500L13.500 9V3M8 15h8"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2.500"/><path d="M16 10.500l5-3v9l-5-3"/></g></symbol>
+</svg>
+<div class="app">
+  <header class="top">
+    <div class="brand"><svg width="22" height="22"><use href="#i-flame"/></svg>Agirê Zanistê · prototip</div>
+    <div class="tiers" role="group" aria-label="Yaş basamağı">
+      <button type="button" data-tier="0">3–6</button>
+      <button type="button" data-tier="1">7–11</button>
+      <button type="button" data-tier="2">12–15</button>
+      <button type="button" data-tier="3">Akademi</button>
+    </div>
+    <div class="pick" role="group" aria-label="Tasarım"><span>Tasarım</span>
+      <button type="button" data-design="a">A · Alacakaranlık</button>
+      <button type="button" data-design="b">B · Şafak</button>
+      <button type="button" data-design="c">C · Neon</button>
+      <button type="button" data-design="d">D · Rasathane</button>
+    </div>
+    <button type="button" class="snd" id="snd" aria-pressed="true"><svg width="18" height="18"><use href="#i-sound"/></svg><span>Ses açık</span></button>
+  </header>
+  <main class="stage">
+    <section class="phone" id="phone" aria-live="polite"></section>
+    <aside class="notes" id="notes"></aside>
+  </main>
+</div>
+<script>
+"use strict";
+const $ = (s, r = document) => r.querySelector(s);
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let tier = 0, design = "a";
+
+/* ---------- sound: every age has its own voice of the interface ---------- */
+let ctx = null, soundOn = true;
+function tone(freq, at, len, type, gain) {
+  const o = ctx.createOscillator(), g = ctx.createGain();
+  o.type = type; o.frequency.value = freq;
+  g.gain.setValueAtTime(0.0001, ctx.currentTime + at);
+  g.gain.exponentialRampToValueAtTime(gain, ctx.currentTime + at + 0.02);
+  g.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + at + len);
+  o.connect(g).connect(ctx.destination);
+  o.start(ctx.currentTime + at); o.stop(ctx.currentTime + at + len + 0.05);
+}
+const VOICES = [
+  { type: "sine", gain: 0.22, len: 0.45, tap: [523], good: [523, 659, 784, 1047], bad: [330, 294], scale: [523, 587, 659, 784, 880] },
+  { type: "triangle", gain: 0.18, len: 0.28, tap: [660], good: [660, 880, 1320], bad: [300, 250], scale: [440, 494, 554, 659, 740] },
+  { type: "square", gain: 0.05, len: 0.09, tap: [880], good: [880, 1175], bad: [220], scale: [392, 440, 494, 587, 659] },
+  { type: "sine", gain: 0.06, len: 0.07, tap: [1200], good: [900, 1350], bad: [260], scale: [392, 440, 494, 587, 659] },
+];
+function play(kind, extra) {
+  if (!soundOn) return;
+  try {
+    ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+    if (ctx.state === "suspended") ctx.resume();
+    const v = VOICES[tier];
+    const notes = kind === "motif" ? extra.map((i) => v.scale[i]) : v[kind];
+    notes.forEach((f, i) => tone(f, i * (kind === "tap" ? 0 : v.len * 0.55), v.len, v.type, v.gain));
+  } catch (e) { /* no audio on this device: the screen still works */ }
+}
+
+/* ---------- the sky: planets, formulas and the signs of science, in four characters ---------- */
+const sky = $("#sky"), c = sky.getContext("2d");
+let W = 0, H = 0, stars = [], drift = [];
+const FORMULAS = ["E = mc²", "a² + b² = c²", "F = m · a", "e^(iπ) + 1 = 0", "π ≈ 3,14159", "sin²θ + cos²θ = 1", "Δx · Δp ≥ ħ/2", "∑ 1/n² = π²/6", "∫ f(x) dx", "H₂O", "A–T · G–C", "c = 299 792 458 m/s", "x = (−b ± √Δ) / 2a", "PV = nRT", "1 + 1 = 2", "△ = ½ · a · h"];
+const SKIES = {
+  a: { bg: ["#1B2748", "#141C33"], grid: "rgba(125,220,255,0.05)", beams: ["255,154,82", "125,220,255"], p: ["#FF9A52", "#7DDCFF", "#FFD25A"], atom: "#7DDCFF", core: "#FF9A52", helix: ["#5BF0B0", "#7DDCFF"], rung: "#B4C2DD", hex: "#FFD25A", text: "#CFE9FF", star: "#EEF3FF", glow: 1, mode: "drift" },
+  b: { bg: ["#EAEAFB", "#FCE9DC"], grid: "rgba(40,60,140,0.07)", beams: ["255,170,110", "120,150,255"], p: ["#C2410C", "#1D5FD1", "#A86A00"], atom: "#1D5FD1", core: "#C2410C", helix: ["#0F7A55", "#1D5FD1"], rung: "#7C86B5", hex: "#A86A00", text: "#3B4A8C", star: "#8B95C9", glow: 0, mode: "drift" },
+  c: { bg: ["#1A0E36", "#0C0619"], grid: "", beams: ["255,92,219", "182,255,60"], p: ["#FF5CDB", "#B6FF3C", "#FFE14F"], atom: "#3CFFD0", core: "#FF5CDB", helix: ["#B6FF3C", "#FF5CDB"], rung: "#C3B6E6", hex: "#FFE14F", text: "#B6FF3C", star: "#F4EEFF", glow: 1.5, mode: "rain" },
+  d: { bg: ["#103240", "#0B232D"], grid: "rgba(159,227,240,0.09)", beams: [], p: ["#F2C063", "#9FE3F0", "#F1F6F4"], atom: "#9FE3F0", core: "#F2C063", helix: ["#F1F6F4", "#9FE3F0"], rung: "#B3CCCD", hex: "#F2C063", text: "#F1F6F4", star: "#F1F6F4", glow: 0.3, mode: "chart" },
+};
+let S = SKIES.a;
+function resize() {
+  const r = devicePixelRatio || 1;
+  W = innerWidth; H = innerHeight; sky.width = W * r; sky.height = H * r; c.setTransform(r, 0, 0, r, 0, 0);
+  stars = Array.from({ length: Math.round(W * H / 5200) }, () => ({ x: Math.random() * W, y: Math.random() * H, s: Math.random() * 1.4 + 0.3, p: Math.random() * 6 }));
+  drift = Array.from({ length: Math.max(8, Math.round(W / 120)) }, (_, i) => ({ t: FORMULAS[i % FORMULAS.length], x: Math.random() * W, y: Math.random() * H, v: 6 + Math.random() * 10, a: 0.16 + Math.random() * 0.2, z: 13 + Math.random() * 9, p: Math.random() * 6 }));
+}
+function glowLine(color, width, blur) { c.strokeStyle = color; c.lineWidth = width; c.shadowColor = color; c.shadowBlur = blur * S.glow; }
+function planet(x, y, r, color, ring, t) {
+  glowLine(color, 2, 14); c.beginPath(); c.arc(x, y, r, 0, 7); c.stroke();
+  c.globalAlpha *= 0.5; c.beginPath(); c.arc(x, y, r, -0.9, 0.5); c.arc(x - r * 0.35, y - r * 0.1, r * 1.05, 0.35, -0.75, true); c.stroke(); c.globalAlpha /= 0.5;
+  if (ring) { c.beginPath(); c.ellipse(x, y, r * 1.8, r * 0.5, -0.4, 0, 7); c.stroke(); }
+  c.beginPath(); c.arc(x + Math.cos(t) * r * 2.3, y + Math.sin(t) * r * 0.9, Math.max(2, r * 0.12), 0, 7); c.stroke();
+}
+function atom(x, y, r, t) {
+  glowLine(S.atom, 1.5, 10);
+  for (let k = 0; k < 3; k++) { c.beginPath(); c.ellipse(x, y, r, r * 0.38, k * Math.PI / 3 + t * 0.2, 0, 7); c.stroke(); }
+  glowLine(S.core, 2, 12); c.beginPath(); c.arc(x, y, r * 0.12, 0, 7); c.stroke();
+  for (let k = 0; k < 3; k++) { const a = t * (1.2 + k * 0.3) + k * 2, rot = k * Math.PI / 3 + t * 0.2, ex = Math.cos(a) * r, ey = Math.sin(a) * r * 0.38; c.beginPath(); c.arc(x + ex * Math.cos(rot) - ey * Math.sin(rot), y + ex * Math.sin(rot) + ey * Math.cos(rot), 2.5, 0, 7); c.stroke(); }
+}
+function helix(x, y, h, t) {
+  S.helix.forEach((col, n) => { glowLine(col, 1.6, 10); c.beginPath(); for (let i = 0; i <= h; i += 6) { const px = x + Math.sin(i / 22 + t + n * Math.PI) * 18; i ? c.lineTo(px, y + i) : c.moveTo(px, y + i); } c.stroke(); });
+  glowLine(S.rung, 1, 4); for (let i = 8; i < h; i += 22) { c.beginPath(); c.moveTo(x + Math.sin(i / 22 + t) * 18, y + i); c.lineTo(x + Math.sin(i / 22 + t + Math.PI) * 18, y + i); c.stroke(); }
+}
+function hexagon(x, y, r, t) { glowLine(S.hex, 1.5, 10); c.beginPath(); for (let k = 0; k < 7; k++) { const a = k * Math.PI / 3 + t * 0.1; k ? c.lineTo(x + Math.cos(a) * r, y + Math.sin(a) * r) : c.moveTo(x + Math.cos(a) * r, y + Math.sin(a) * r); } c.stroke(); c.beginPath(); c.arc(x, y, r * 0.55, 0, 7); c.stroke(); }
+function horizon(t) { // Neon: a floor of light running to the horizon
+  const y0 = H * 0.66; glowLine("#FF5CDB", 1, 8); c.globalAlpha = 0.5;
+  c.beginPath(); for (let k = 0; k < 12; k++) { const f = ((k + (t * 0.25) % 1) / 12) ** 2.2; c.moveTo(0, y0 + f * (H - y0)); c.lineTo(W, y0 + f * (H - y0)); }
+  for (let k = -12; k <= 12; k++) { c.moveTo(W / 2 + k * 14, y0); c.lineTo(W / 2 + k * W * 0.16, H); } c.stroke();
+  glowLine("#B6FF3C", 1.5, 12); c.beginPath(); c.moveTo(0, y0); c.lineTo(W, y0); c.stroke();
+}
+function chart(t) { // Rasathane: orbits, axes and ticks, as on a star chart
+  const cx = W * 0.5, cy = H * 0.52, u = Math.min(W, H) * 0.11; c.globalAlpha = 0.55;
+  glowLine("#9FE3F0", 1, 2); c.setLineDash([4, 6]);
+  for (let k = 1; k <= 4; k++) { c.beginPath(); c.ellipse(cx, cy, u * k * 1.25, u * k * 0.72, -0.2, 0, 7); c.stroke(); }
+  c.setLineDash([]); c.beginPath(); c.moveTo(cx - u * 5.6, cy); c.lineTo(cx + u * 5.6, cy); c.moveTo(cx, cy - u * 3.4); c.lineTo(cx, cy + u * 3.4);
+  for (let k = -5; k <= 5; k++) { c.moveTo(cx + k * u, cy - 4); c.lineTo(cx + k * u, cy + 4); } c.stroke();
+  glowLine("#F2C063", 2, 4); c.beginPath(); c.arc(cx, cy, 5, 0, 7); c.stroke();
+  for (let k = 1; k <= 4; k++) { const a = t * (0.3 / k) + k * 1.7, ex = Math.cos(a) * u * k * 1.25, ey = Math.sin(a) * u * k * 0.72; c.beginPath(); c.arc(cx + ex * Math.cos(-0.2) - ey * Math.sin(-0.2), cy + ex * Math.sin(-0.2) + ey * Math.cos(-0.2), 2 + k, 0, 7); c.stroke(); }
+}
+function frame(ms) {
+  const t = ms / 1000, calm = [0.9, 1, 0.8, 0.5][tier], light = design === "b";
+  c.shadowBlur = 0; c.globalAlpha = 1; c.setLineDash([]);
+  const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, S.bg[0]); g.addColorStop(1, S.bg[1]); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  if (S.grid) { c.strokeStyle = S.grid; c.lineWidth = 1; c.beginPath(); for (let x = 0; x < W; x += 32) { c.moveTo(x, 0); c.lineTo(x, H); } for (let y = 0; y < H; y += 32) { c.moveTo(0, y); c.lineTo(W, y); } c.stroke(); }
+  [[W * 0.5, H * 1.05, 0.07], [W * 0.9, -H * 0.05, -0.05]].forEach(([bx, by, sp], n) => {
+    const col = S.beams[n]; if (!col) return;
+    c.save(); c.translate(bx, by); c.rotate(Math.sin(t * sp) * 0.25); const dir = by > H / 2 ? -1 : 1;
+    for (let k = -2; k <= 2; k++) { const beam = c.createLinearGradient(0, 0, 0, dir * H * 0.9); beam.addColorStop(0, `rgba(${col},${light ? 0.3 : 0.16})`); beam.addColorStop(1, `rgba(${col},0)`); c.fillStyle = beam; c.beginPath(); c.moveTo(0, 0); c.lineTo((k - 0.28) * W * 0.28, dir * H * 0.9); c.lineTo((k + 0.28) * W * 0.28, dir * H * 0.9); c.fill(); }
+    c.restore();
+  });
+  c.fillStyle = S.star; for (const s of stars) { c.globalAlpha = 0.35 + 0.35 * Math.sin(t * 0.8 + s.p); c.fillRect(s.x, s.y, s.s, s.s); }
+  if (S.mode === "rain") horizon(t);
+  if (S.mode === "chart") chart(t);
+  c.globalAlpha = 0.5 * calm; glowLine(S.atom, 1, 6);
+  { const u = Math.min(W, H) * 0.045, ox = W * 0.36, oy = H * 0.1, pts = [[0, 0], [1.6, 0.5], [2.9, 0.1], [4.1, 1], [3.7, 2.4], [5.3, 2.9]]; c.beginPath(); pts.forEach(([px, py], i) => (i ? c.lineTo(ox + px * u, oy + py * u) : c.moveTo(ox + px * u, oy + py * u))); c.stroke(); for (const [px, py] of pts) { c.beginPath(); c.arc(ox + px * u, oy + py * u, 2.2, 0, 7); c.stroke(); } }
+  c.globalAlpha = 0.85 * calm;
+  planet(W * 0.14 + Math.cos(t * 0.05) * 20, H * 0.26 + Math.sin(t * 0.07) * 14, Math.min(W, H) * 0.075, S.p[0], true, t * 0.5);
+  planet(W * 0.86 + Math.cos(t * 0.04) * 16, H * 0.7 + Math.sin(t * 0.06) * 18, Math.min(W, H) * 0.05, S.p[1], false, -t * 0.7);
+  planet(W * 0.7, H * 0.16 + Math.sin(t * 0.05) * 10, Math.min(W, H) * 0.028, S.p[2], false, t);
+  atom(W * 0.1, H * 0.76, Math.min(W, H) * 0.07, t);
+  helix(W * 0.93, H * 0.12, H * 0.3, t * 0.8);
+  hexagon(W * 0.3, H * 0.9, 26, t);
+  c.shadowBlur = 8 * S.glow; c.shadowColor = S.text; c.fillStyle = S.text;
+  for (const f of drift) {
+    c.font = `${tier === 0 ? 600 : 400} ${f.z}px "JetBrains Mono", monospace`;
+    if (S.mode === "rain") { f.y += f.v / 22; if (f.y > H + 20) { f.y = -20; f.x = Math.random() * W; } for (let k = 0; k < 4; k++) { c.globalAlpha = f.a * calm * (1.6 - k * 0.4); c.fillText(f.t, f.x, f.y - k * f.z * 1.5); } }
+    else if (S.mode === "chart") { c.globalAlpha = (f.a + 0.12 + 0.08 * Math.sin(t * 0.5 + f.p)) * calm; c.fillText(f.t, f.x, f.y); c.fillRect(f.x, f.y + 5, c.measureText(f.t).width, 1); }
+    else { f.y -= f.v / 60; if (f.y < -20) { f.y = H + 20; f.x = Math.random() * W; } c.globalAlpha = (light ? f.a + 0.2 : f.a) * calm; c.fillText(f.t, f.x, f.y); }
+  }
+  c.globalAlpha = 1; c.shadowBlur = 0;
+  if (!reduced) requestAnimationFrame(frame);
+}
+addEventListener("resize", () => { resize(); if (reduced) frame(0); });
+resize(); requestAnimationFrame(frame);
+
+/* ---------- light signature: a real SHA-256, shown as a grid of lights ---------- */
+async function sha256(text) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+function sigGrid(hex) {
+  let cells = "";
+  for (let i = 0; i < 64; i++) { const v = parseInt(hex[i], 16); cells += `<i class="${v > 10 ? "a" : v > 5 ? "b" : ""}"></i>`; }
+  return `<div class="sig" role="img" aria-label="Işık imzası">${cells}</div>`;
+}
+const pic = (id, size, cls = "") => `<svg width="${size}" height="${size}" class="${cls}" aria-hidden="true"><use href="#${id}"/></svg>`;
+const ico = (id, size = 22, cls = "") => `<svg width="${size}" height="${size}" class="${cls}" aria-hidden="true"><use href="#${id}"/></svg>`;
+
+/* ---------- 3–6: no text; listen, then touch the picture ---------- */
+const THINGS = [["p-apple", "Elma", [0, 2, 4]], ["p-fish", "Balık", [4, 2, 0]], ["p-sun", "Güneş", [0, 4, 3]], ["p-star", "Yıldız", [2, 3, 4]]];
+const kid = { round: 0, lit: 0, target: 0, other: 1, swap: false };
+function kidNext() { kid.target = kid.round % 4; kid.other = (kid.target + 1 + (kid.round % 3)) % 4; if (kid.other === kid.target) kid.other = (kid.target + 1) % 4; kid.swap = kid.round % 2 === 1; }
+function viewKid() {
+  if (kid.lit >= 5) return `<div class="view k" style="align-items:center;justify-content:center;gap:28px">
+    <div class="sparks" style="flex:none;gap:10px">${'<div class="spark on pop"></div>'.repeat(5)}</div>
+    ${pic("p-star", 180, "glow-s pop")}
+    <button type="button" class="ib" data-act="kid-again" aria-label="Yeniden oyna" style="width:88px;height:88px;border-radius:50%;color:var(--ember);border-color:var(--ember)">${ico("i-again", 40)}</button></div>`;
+  const [tid, tname] = THINGS[kid.target], [oid, oname] = THINGS[kid.other];
+  const a = `<button type="button" class="choice" data-act="kid-pick" data-ok="1" aria-label="${tname}">${pic(tid, 104)}</button>`;
+  const b = `<button type="button" class="choice" data-act="kid-pick" aria-label="${oname}">${pic(oid, 104)}</button>`;
+  return `<div class="view k">
+    <div class="row"><div class="sparks" role="img" aria-label="Beş kıvılcımdan ${kid.lit} tanesi yandı">${[0, 1, 2, 3, 4].map((i) => `<div class="spark${i < kid.lit ? " on" : ""}"></div>`).join("")}</div></div>
+    <div class="card bigpic"><div role="img" aria-label="${tname}">${pic(tid, 150, "glow-e")}</div>
+      <button type="button" class="listen" data-act="kid-listen" aria-label="Dinle">${ico("i-sound", 40)}</button></div>
+    <div class="choices">${kid.swap ? b + a : a + b}</div></div>`;
+}
+
+/* ---------- 7–11: the path of light and a short lesson ---------- */
+const COLORS = [["sor", "kırmızı", "#FF5A5A"], ["şîn", "mavi", "#4B8DFF"], ["zer", "sarı", "#FFD25A"]];
+const road = { lit: 2, lesson: false, q: 0, hint: false };
+const STOPS = [["Selamlar", 70, 8], ["Sayılar", 230, 70], ["Renkler", 60, 140], ["Aile", 236, 220], ["Hayvanlar", 84, 276]];
+function viewRoad() {
+  if (road.lesson) {
+    const [w, tr] = COLORS[road.q];
+    return `<div class="view k">
+      <div class="row"><button type="button" class="ib" data-act="road-back" aria-label="Yola dön" style="width:48px;height:48px;border-radius:50%">${ico("i-back")}</button>
+        <div class="bar" style="flex:1" role="img" aria-label="${road.q} / 3"><i style="width:${road.q / 3 * 100}%"></i></div></div>
+      <p style="margin:0;text-align:center;color:var(--muted);font-weight:700">Bu hangi renk?</p>
+      <div class="word" lang="kmr">${w}</div>
+      <div class="row" style="justify-content:center">
+        <button type="button" class="listen" data-act="road-listen" aria-label="Dinle" style="width:64px;height:64px">${ico("i-sound", 30)}</button>
+        <button type="button" class="ib" data-act="road-hint" aria-pressed="${road.hint}" style="min-height:48px;border-radius:24px;padding:0 16px;font:700 15px var(--kid)">Kendi dilimde</button></div>
+      <p style="margin:0;min-height:24px;text-align:center;font-weight:800;color:var(--signal)">${road.hint ? tr : ""}</p>
+      <div class="swatches">${COLORS.map(([, name, hex], i) => `<button type="button" class="sw" data-act="road-pick" data-i="${i}" aria-label="${name}" style="background:${hex}"></button>`).join("")}</div></div>`;
+  }
+  const nodes = STOPS.map(([name, x, y], i) => {
+    const state = i < road.lit ? "done" : i === road.lit ? "now" : "";
+    const inner = state === "done" ? ico("i-check", 24) : state === "now" ? ico("i-flame", 36, "glow-e") : ico("i-lock", 20);
+    const el = state === "now" ? `<button type="button" class="node now" data-act="road-start" aria-label="${name} dersine başla" style="left:${x - 13}px;top:${y - 13}px">${inner}</button>` : `<div class="node ${state}" style="left:${x}px;top:${y}px">${inner}</div>`;
+    return el + `<span class="nl" style="left:${x < 150 ? x + 78 : x - 86}px;top:${y + 16}px;${state === "now" ? "color:var(--text);font-size:18px" : ""}">${name}</span>`;
+  }).join("");
+  const next = STOPS[Math.min(road.lit, 4)][0];
+  return `<div class="view k">
+    <div class="row" style="justify-content:space-between">
+      <div class="row" style="gap:8px;height:44px;padding:0 14px;border-radius:22px;border:2px solid var(--ember);color:var(--ember);font-weight:800">${ico("i-flame", 20)}<span>${road.lit} ışık</span></div>
+      <span class="chip" lang="kmr" style="font-family:var(--kid);font-size:15px">Kurmancî</span></div>
+    <div><h1 style="margin:0;font-size:26px">Işığın yolu</h1><p style="margin:2px 0 0;color:var(--muted);font-weight:600">Her ders bir ışık yakar.</p></div>
+    <div class="path">${nodes}</div>
+    <div class="card row" style="padding:14px;margin-top:auto"><div style="flex:1"><b style="font-size:18px">${road.lit >= 5 ? "Yol tamamlandı" : next}</b><br><span style="color:var(--muted);font-weight:700;font-size:14px">${road.lit === 2 ? "3 kelime · 1 dakika" : "Bu örnekte yalnızca Renkler açık"}</span></div>
+      ${road.lit === 2 ? `<button type="button" class="primary" data-act="road-start" style="height:52px;padding:0 26px;border-radius:26px;font:800 17px var(--kid)">Başla</button>` : `<button type="button" class="ib" data-act="road-reset" aria-label="Baştan dene" style="width:52px;height:52px;border-radius:50%">${ico("i-again")}</button>`}</div></div>`;
+}
+
+/* ---------- 12–15: the workshop ---------- */
+const DECK = [["sêv", "elma"], ["av", "su"], ["stêrk", "yıldız"], ["roj", "güneş"]];
+const shop = { review: false, i: 0, flip: false, known: 0, open: -1, sig: "" };
+const PROJECTS = [["i-code", "var(--signal)", "Elma toplayan robot", "Oyun · blok kodu · taslak", "12 blok, 2 karakter. Son değişiklik: robot duvara çarpınca duruyor."], ["i-flask", "var(--leaf)", "Sarkaç ve yerçekimi", "Deney · fizik laboratuvarı", "İp uzunluğunu değiştir, salınım süresini ölç, tabloya yaz."], ["i-film", "var(--sun)", "Köyümün sesi", "Kısa film · medya stüdyosu", "3 sahne, 1 ses kaydı. Altyazı bekliyor."]];
+function viewShop() {
+  if (shop.review) {
+    if (shop.i >= DECK.length) return `<div class="view" style="justify-content:center;align-items:center;text-align:center">
+      ${ico("i-flame", 64, "glow-e")}<h1 style="margin:0;font-size:24px;color:var(--text)">${shop.known} kelime kora döndü</h1>
+      <p style="margin:0;color:var(--muted)">${DECK.length - shop.known} kelime yarın yeniden sorulacak.</p>
+      <button type="button" class="flat ghost" data-act="shop-home">Atölyeye dön</button></div>`;
+    const [w, tr] = DECK[shop.i];
+    return `<div class="view">
+      <div class="row"><button type="button" class="flat ghost" data-act="shop-home" aria-label="Atölyeye dön" style="padding:0 12px">${ico("i-back", 20)}</button><div class="bar" style="flex:1" role="img" aria-label="${shop.i} / ${DECK.length}"><i style="width:${shop.i / DECK.length * 100}%"></i></div><span class="hex">${shop.i + 1}/${DECK.length}</span></div>
+      <button type="button" class="card flash" data-act="shop-flip" aria-label="Kartı çevir">
+        <span class="h2">${shop.flip ? "Türkçe" : "Kurmancî"}</span><b ${shop.flip ? "" : 'lang="kmr"'}>${shop.flip ? tr : w}</b><span style="color:var(--muted);font-size:13px">${shop.flip ? "" : "Anlamını düşün, sonra dokun"}</span></button>
+      <div class="row" style="margin-top:auto"><button type="button" class="flat ghost" data-act="shop-miss" style="flex:1" ${shop.flip ? "" : "disabled"}>Tekrar sor</button><button type="button" class="flat primary" data-act="shop-hit" style="flex:1" ${shop.flip ? "" : "disabled"}>Bildim</button></div></div>`;
+  }
+  return `<div class="view">
+    <div class="row" style="justify-content:space-between"><h1 style="margin:0;font-size:26px;letter-spacing:-.4px">Atölye</h1><span class="chip">KMR</span></div>
+    <h2 class="h2">Bugün</h2>
+    <div class="card" style="padding:16px;display:grid;gap:12px"><div class="row">${ico("i-flame", 28, "glow-e")}<div><b>${DECK.length} kelime sönmek üzere</b><br><span style="color:var(--muted);font-size:13px">Tekrar edersen kora döner, kalıcı olur.</span></div></div>
+      <button type="button" class="flat primary" data-act="shop-review">Tekrara başla · 1 dk</button></div>
+    <h2 class="h2">Projelerin</h2>
+    <div class="card">${PROJECTS.map(([i, col, t, s, d], k) => `<button type="button" class="proj" data-act="shop-open" data-i="${k}" aria-expanded="${shop.open === k}"><span style="color:${col}">${ico(i)}</span><span style="flex:1"><b style="font-weight:600">${t}</b><small>${s}</small>${shop.open === k ? `<small style="margin-top:6px;color:var(--text)">${d}</small>` : ""}</span></button>`).join("")}</div>
+    <h2 class="h2">Çira</h2>
+    <div class="card" style="padding:16px;display:grid;gap:12px"><div class="row"><span style="color:var(--ember)">${ico("i-key")}</span><div><b style="font-weight:600">Projeni imzala, Çira'nla paylaş</b><br><span style="color:var(--muted);font-size:13px">İnternetsiz, telefondan telefona</span></div></div>
+      ${shop.sig ? `<div class="row" style="align-items:flex-start">${sigGrid(shop.sig)}<div><b style="font-size:13px">"Elma toplayan robot" için ışık imzası</b><div class="hex">${shop.sig.slice(0, 32)}…</div></div></div>` : `<button type="button" class="flat ghost" data-act="shop-sign">İmzayı üret</button>`}</div></div>`;
+}
+
+/* ---------- Akademi: a module, its evidence and its reviewers ---------- */
+const MODULE_TEXT = "Ders metni burada yer alır. Bu ekran örnektir: içeriği akademisyenler yazar, en az iki hakem imzalar ve her değişiklik açık deftere işlenir.";
+const acad = { done: [false, false, false], paper: false, sig: "", checked: false };
+function viewAcad() {
+  const reqs = [["Okuma", "3 açık kaynak"], ["Saha ödevi", "Bir büyüğün sesini yazıya dök"], ["Değerlendirme", "İki hakem, açık ölçüt"]];
+  const all = acad.done.every(Boolean);
+  return `<div class="view${acad.paper ? " paper" : ""}" style="transition:background .3s">
+    <div class="row" style="justify-content:space-between"><span class="h2" style="${acad.paper ? "color:#4A5270" : ""}">Ön lisans · Dilbilim · Modül 3 / 12</span>
+      <button type="button" class="flat ghost" data-act="acad-paper" aria-pressed="${acad.paper}" style="min-height:44px;font-size:13px">${acad.paper ? "Gece modu" : "Kâğıt modu"}</button></div>
+    <h1 style="margin:0;font:600 28px/1.2 var(--read)">Kurmancîde ses sistemi</h1>
+    <div class="row" style="flex-wrap:wrap;gap:8px"><span class="chip" style="color:var(--signal);border-color:var(--signal)">[5 kredi · örnek]</span><span class="chip" style="color:var(--leaf);border-color:var(--leaf)">Hakem imzası 2 / 3</span><span class="chip">CC BY-SA</span></div>
+    <p class="read">[${MODULE_TEXT}]</p>
+    <div class="card" style="${acad.paper ? "background:#FFFFFF;border-color:#D9D5C8" : ""}">${reqs.map(([t, s], i) => `<button type="button" class="req" data-act="acad-req" data-i="${i}" aria-pressed="${acad.done[i]}"><i class="tick">${acad.done[i] ? ico("i-check", 16) : ""}</i><span>${t}</span><small>${s}</small></button>`).join("")}</div>
+    <div class="card" style="padding:16px;display:grid;gap:12px;${acad.paper ? "background:#FFFFFF;border-color:#D9D5C8" : ""}">
+      ${acad.sig ? `<div class="row" style="align-items:flex-start">${sigGrid(acad.sig)}<div><b style="font-size:14px;color:var(--leaf)">Metin değişmemiş</b><div class="hex">SHA-256: ${acad.sig.slice(0, 24)}…</div><div class="hex">Bu özet tarayıcında, hiçbir sunucuya sorulmadan hesaplandı.</div></div></div>` : `<button type="button" class="flat ghost" data-act="acad-verify">Metnin imzasını doğrula</button>`}
+      <button type="button" class="flat primary" data-act="acad-finish" ${all ? "" : "disabled"} style="${all ? "" : "opacity:.45;box-shadow:none"}">${acad.checked ? "Mikro yeterlilik hazır" : all ? "Mikro yeterliliği al" : "Üç adımı tamamla"}</button></div></div>`;
+}
+
+/* ---------- shell ---------- */
+const VIEWS = [viewKid, viewRoad, viewShop, viewAcad];
+const NOTES = [
+  ["3–6 yaş · Kıvılcım", ["Ekranda hiç yazı yok.", "Dinle düğmesi şimdilik bir ezgi çalıyor; gerçek sürümde kelimenin insan sesi çalar.", "Doğru resme dokun: bir kıvılcım yanar. Beş kıvılcımda yıldız doğar."]],
+  ["7–11 yaş · Işığın yolu", ["Parlayan düğüme ya da Başla'ya dokun.", "\"Kendi dilimde\" düğmesi anlamı arayüz dilinde gösterir.", "Dersi bitirince yolda yeni bir ışık yanar."]],
+  ["12–15 yaş · Atölye", ["Tekrar kartları: dokun, çevir, bildiysen işaretle.", "Projeler dokununca açılır.", "\"İmzayı üret\" gerçek bir SHA-256 özeti hesaplar ve ışık imzası olarak çizer."]],
+  ["Akademi", ["Üç adımı işaretle, mikro yeterlilik düğmesi açılır.", "\"Kâğıt modu\" uzun okuma için açık zemine geçer.", "İmza doğrulama tarayıcıda gerçekten hesaplanır."]],
+];
+function render() {
+  $("#phone").innerHTML = VIEWS[tier]();
+  const [title, items] = NOTES[tier];
+  $("#notes").innerHTML = `<h2>${title}</h2><ul>${items.map((i) => `<li>${i}</li>`).join("")}</ul><p style="margin:12px 0 0;color:var(--text)">${DESIGNS[design]}</p>`;
+  document.querySelectorAll(".tiers button").forEach((b) => b.setAttribute("aria-pressed", String(Number(b.dataset.tier) === tier)));
+}
+document.querySelector(".tiers").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; tier = Number(b.dataset.tier); play("tap"); render(); if (reduced) frame(0); });
+const DESIGNS = { a: "A · Alacakaranlık: gece mavisi, kor ve ışık hüzmeleri, yumuşak köşeler.", b: "B · Şafak: açık ve ferah, mürekkeple çizilmiş bilim, gündüz kullanımı kolay.", c: "C · Neon: derin mor gece, macenta ve yeşil ışık, keskin köşeler, yağan formüller.", d: "D · Rasathane: yıldız haritası, tebeşir çizgileri, altın işaretler, akademik hava." };
+function setDesign(d) { design = d; S = SKIES[d]; document.documentElement.dataset.design = d; document.querySelectorAll(".pick button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.design === d))); render(); if (reduced) frame(0); }
+document.querySelector(".pick").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; setDesign(b.dataset.design); play("tap"); });
+$("#snd").addEventListener("click", () => { soundOn = !soundOn; $("#snd").setAttribute("aria-pressed", String(soundOn)); $("#snd span").textContent = soundOn ? "Ses açık" : "Ses kapalı"; play("tap"); });
+$("#phone").addEventListener("click", async (e) => {
+  const b = e.target.closest("[data-act]"); if (!b || b.disabled) return;
+  const act = b.dataset.act, i = Number(b.dataset.i);
+  switch (act) {
+    case "kid-listen": play("motif", THINGS[kid.target][2]); b.classList.add("pop"); setTimeout(() => b.classList.remove("pop"), 450); return;
+    case "kid-pick": if (b.dataset.ok) { play("good"); b.classList.add("ok", "pop"); kid.lit++; kid.round++; kidNext(); setTimeout(render, 650); } else { play("bad"); b.classList.add("shake"); setTimeout(() => b.classList.remove("shake"), 360); } return;
+    case "kid-again": kid.lit = 0; kid.round = 0; kidNext(); play("tap"); break;
+    case "road-start": if (road.lit !== 2) return; road.lesson = true; road.q = 0; road.hint = false; play("tap"); break;
+    case "road-back": road.lesson = false; play("tap"); break;
+    case "road-listen": play("motif", [[0, 2], [2, 4], [4, 1]][road.q]); return;
+    case "road-hint": road.hint = !road.hint; play("tap"); break;
+    case "road-pick": if (i === road.q) { play("good"); road.q++; road.hint = false; if (road.q >= 3) { road.lesson = false; road.lit = 3; } } else { play("bad"); b.classList.add("shake"); setTimeout(() => b.classList.remove("shake"), 360); return; } break;
+    case "road-reset": road.lit = 2; play("tap"); break;
+    case "shop-review": shop.review = true; shop.i = 0; shop.known = 0; shop.flip = false; play("tap"); break;
+    case "shop-home": shop.review = false; play("tap"); break;
+    case "shop-flip": shop.flip = !shop.flip; play("tap"); break;
+    case "shop-hit": shop.known++; shop.i++; shop.flip = false; play("good"); break;
+    case "shop-miss": shop.i++; shop.flip = false; play("tap"); break;
+    case "shop-open": shop.open = shop.open === i ? -1 : i; play("tap"); break;
+    case "shop-sign": shop.sig = await sha256("Elma toplayan robot"); play("good"); break;
+    case "acad-req": acad.done[i] = !acad.done[i]; play("tap"); break;
+    case "acad-paper": acad.paper = !acad.paper; play("tap"); break;
+    case "acad-verify": acad.sig = await sha256(MODULE_TEXT); play("good"); break;
+    case "acad-finish": acad.checked = true; play("good"); break;
+  }
+  render();
+});
+kidNext(); setDesign("a");
+</script>
+</body>
+</html>

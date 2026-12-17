@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "1.0",
+  "id": "makineye-hin-bike",
+  "language": "ku-kurmanji",
+  "level": 2,
+  "type": "sort",
+  "subject": "ai",
+  "title": "Makîneyê hîn bike",
+  "description": "Tu mamosteyê robotê yî: her wêneyî bixe koma rast. Robot ji koman hîn dibe.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "groups": [
+    {
+      "id": "feki",
+      "label": "Fêkî",
+      "emoji": "🍎"
+    },
+    {
+      "id": "heywan",
+      "label": "Heywan",
+      "emoji": "🐾"
+    }
+  ],
+  "items": [
+    {
+      "id": "sev",
+      "prompt": {
+        "text": "sêv",
+        "emoji": "🍎",
+        "audioUrl": null
+      },
+      "group": "feki"
+    },
+    {
+      "id": "muz",
+      "prompt": {
+        "text": "mûz",
+        "emoji": "🍌",
+        "audioUrl": null
+      },
+      "group": "feki"
+    },
+    {
+      "id": "tiri",
+      "prompt": {
+        "text": "tirî",
+        "emoji": "🍇",
+        "audioUrl": null
+      },
+      "group": "feki"
+    },
+    {
+      "id": "hirmi",
+      "prompt": {
+        "text": "hirmî",
+        "emoji": "🍐",
+        "audioUrl": null
+      },
+      "group": "feki"
+    },
+    {
+      "id": "pisik",
+      "prompt": {
+        "text": "pisîk",
+        "emoji": "🐱",
+        "audioUrl": null
+      },
+      "group": "heywan"
+    },
+    {
+      "id": "hesp",
+      "prompt": {
+        "text": "hesp",
+        "emoji": "🐴",
+        "audioUrl": null
+      },
+      "group": "heywan"
+    },
+    {
+      "id": "masi",
+      "prompt": {
+        "text": "masî",
+        "emoji": "🐟",
+        "audioUrl": null
+      },
+      "group": "heywan"
+    },
+    {
+      "id": "cuk",
+      "prompt": {
+        "text": "çûk",
+        "emoji": "🐦",
+        "audioUrl": null
+      },
+      "group": "heywan"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "1.0",
+  "id": "rangha",
+  "language": "fa",
+  "level": 1,
+  "type": "vocabulary",
+  "title": "رنگ‌ها",
+  "description": "رنگ‌های اصلی: روی تصویر درست بزن.",
+  "cefrLevel": "pre-A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "c1",
+      "prompt": {
+        "text": "قرمز",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🔴",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🟢",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🟡",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "🔴 قرمز"
+    },
+    {
+      "id": "c2",
+      "prompt": {
+        "text": "سبز",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🔵",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "⚫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🟢",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "🟢 سبز"
+    },
+    {
+      "id": "c3",
+      "prompt": {
+        "text": "آبی",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "⚪",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🔵",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🟡",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "🔵 آبی"
+    },
+    {
+      "id": "c4",
+      "prompt": {
+        "text": "زرد",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🟡",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "⚫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🔴",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "🟡 زرد"
+    },
+    {
+      "id": "c5",
+      "prompt": {
+        "text": "سیاه",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "⚪",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🟢",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "⚫",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "⚫ سیاه"
+    },
+    {
+      "id": "c6",
+      "prompt": {
+        "text": "سفید",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🔵",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "⚪",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🔴",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "⚪ سفید"
+    }
+  ]
+}

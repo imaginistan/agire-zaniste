@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0",
+  "id": "dane-bijmere",
+  "language": "ku-kurmanji",
+  "level": 2,
+  "type": "logic",
+  "subject": "ai",
+  "title": "Dane çi ye?",
+  "description": "Dane agahiyên ku em berhev dikin, dijmêrin û rêz dikin. Makîne ji daneyan hîn dibin.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "🍎🍎🍎 🍌🍌 — kîjan zêdetir in?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Sêv",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Mûz",
+          "emoji": "🍌",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Wekhev in",
+          "emoji": "⚖️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "Me ji 10 zarokan pirsî: 6 kes kûçikan, 4 kes pisîkan hez dikin. Kîjan bêtir tê hezkirin?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Kûçik",
+          "emoji": "🐶",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Pisîk",
+          "emoji": "🐱",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Wekhev in",
+          "emoji": "⚖️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "6 ji 4 mezintir e. Ev dane ye: me pirsî, me hejmart, me berhev kir."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "Dane çi ye?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Agahiyên ku em berhev dikin û dijmêrin",
+          "emoji": "📊",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Cureyek fêkî",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Navê robotekî",
+          "emoji": "🤖",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "Ji bo ku makîne pisîkan nas bike, çi lazim e?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Gelek wêneyên cuda yên pisîkan",
+          "emoji": "🐱",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Tenê yek wêne",
+          "emoji": "1️⃣",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Tu tişt",
+          "emoji": "❌",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Makîne ji gelek mînakên cuda hîn dibe. Daneyên kêm şaşiyan çêdikin."
+    }
+  ]
+}

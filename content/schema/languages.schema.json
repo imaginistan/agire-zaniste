@@ -1,0 +1,107 @@
+{
+  "title": "Agirê Zanistê language registry",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "minItems": 1,
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "code": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]*$"
+      },
+      "bcp47": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 12
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "englishName": {
+        "type": "string",
+        "minLength": 1
+      },
+      "script": {
+        "type": "string",
+        "enum": [
+          "Latn",
+          "Arab",
+          "Cyrl",
+          "Other"
+        ]
+      },
+      "dir": {
+        "type": "string",
+        "enum": [
+          "ltr",
+          "rtl"
+        ]
+      },
+      "stewards": {
+        "default": [],
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "speechLang": {
+        "type": "string"
+      },
+      "numerals": {
+        "default": "latn",
+        "type": "string",
+        "enum": [
+          "latn",
+          "arab",
+          "arabext"
+        ]
+      },
+      "altScript": {
+        "type": "object",
+        "properties": {
+          "script": {
+            "type": "string",
+            "enum": [
+              "Latn",
+              "Arab"
+            ]
+          },
+          "transliterator": {
+            "type": "string",
+            "enum": [
+              "kmr-latn-arab",
+              "ckb-arab-latn"
+            ]
+          },
+          "numerals": {
+            "type": "string",
+            "enum": [
+              "latn",
+              "arab",
+              "arabext"
+            ]
+          }
+        },
+        "required": [
+          "script",
+          "transliterator",
+          "numerals"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "required": [
+      "code",
+      "bcp47",
+      "name",
+      "englishName",
+      "script",
+      "dir",
+      "stewards",
+      "numerals"
+    ],
+    "additionalProperties": false
+  }
+}

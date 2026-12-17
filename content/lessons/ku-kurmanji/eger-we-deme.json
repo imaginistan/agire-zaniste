@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0",
+  "id": "eger-we-deme",
+  "language": "ku-kurmanji",
+  "level": 2,
+  "type": "logic",
+  "subject": "ai",
+  "title": "Eger… wê demê…",
+  "description": "Makîne û lîstik bi rêzikên 'eger… wê demê…' biryar didin. Tu jî biryar bide.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "Eger baran bibare, wê demê…",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "sîwanê digirim",
+          "emoji": "☂️",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "diçim deryayê",
+          "emoji": "🌊",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "berf dibare",
+          "emoji": "❄️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Rêzik: EGER şert rast be, WÊ DEMÊ kar tê kirin."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "Robot: EGER rê vala be, bimeşe. Li pêşiya wî dîwarek heye. Robot çi dike?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Disekine",
+          "emoji": "✋",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Dimeşe",
+          "emoji": "🚶",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Difire",
+          "emoji": "🕊️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Şert ne rast e (rê ne vala ye), loma robot namêşe."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "Lîstik: DEMA pisîk dest dide sêvê, +1 xal. Pisîk du sêvan digire. Çend xal?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "2",
+          "emoji": "2️⃣",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "1",
+          "emoji": "1️⃣",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "3",
+          "emoji": "3️⃣",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Her carê ku şert rast dibe, kar dîsa tê kirin: 1 + 1 = 2."
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "Kîjan rêzikeke 'eger… wê demê…' ye?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Eger roj hebe, ronahî heye",
+          "emoji": "🌞",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Sêv sor e",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Ez diçim",
+          "emoji": "🚶",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tuffaha-hamra",
+  "language": "ar",
+  "level": 2,
+  "type": "story",
+  "title": "التفاحة الحمراء",
+  "description": "قصة قصيرة وسؤالان.",
+  "cefrLevel": "A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "التفاحة الحمراء",
+        "emoji": "🍎",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "هذه تفاحة. التفاحة حمراء.",
+          "emoji": "🍎",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "التفاحة الحمراء",
+        "emoji": "👦",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "آزاد يرى التفاحة. يقول: «أريد التفاحة».",
+          "emoji": "👦",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "التفاحة الحمراء",
+        "emoji": "😋",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "آزاد يأكل التفاحة. التفاحة لذيذة!",
+          "emoji": "😋",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "ما لون التفاحة؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "أحمر",
+          "emoji": "🔴",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "أخضر",
+          "emoji": "🟢",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "أزرق",
+          "emoji": "🔵",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "من يأكل التفاحة؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "قطة",
+          "emoji": "🐱",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "آزاد",
+          "emoji": "👦",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "كلب",
+          "emoji": "🐶",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2"
+    }
+  ]
+}

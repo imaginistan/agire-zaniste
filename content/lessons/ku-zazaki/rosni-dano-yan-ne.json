@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0",
+  "id": "rosni-dano-yan-ne",
+  "language": "ku-zazaki",
+  "level": 1,
+  "type": "sort",
+  "subject": "physics",
+  "title": "Roşnî dano yan ne?",
+  "description": "Tayê çîyî roşnî danê, tayê nêdanê. Her çîyî bierze selika ci.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "groups": [
+    {
+      "id": "dano",
+      "label": "Roşnî dano",
+      "emoji": "💡"
+    },
+    {
+      "id": "nedano",
+      "label": "Roşnî nêdano",
+      "emoji": "🌑"
+    }
+  ],
+  "items": [
+    {
+      "id": "roj",
+      "prompt": {
+        "text": "roj",
+        "emoji": "🌞",
+        "audioUrl": null
+      },
+      "group": "dano"
+    },
+    {
+      "id": "adir",
+      "prompt": {
+        "text": "adir",
+        "emoji": "🔥",
+        "audioUrl": null
+      },
+      "group": "dano"
+    },
+    {
+      "id": "estare",
+      "prompt": {
+        "text": "estare",
+        "emoji": "⭐",
+        "audioUrl": null
+      },
+      "group": "dano"
+    },
+    {
+      "id": "kitab",
+      "prompt": {
+        "text": "kitab",
+        "emoji": "📖",
+        "audioUrl": null
+      },
+      "group": "nedano"
+    },
+    {
+      "id": "dar",
+      "prompt": {
+        "text": "dar",
+        "emoji": "🌳",
+        "audioUrl": null
+      },
+      "group": "nedano"
+    },
+    {
+      "id": "top",
+      "prompt": {
+        "text": "top",
+        "emoji": "⚽",
+        "audioUrl": null
+      },
+      "group": "nedano"
+    },
+    {
+      "id": "kemer",
+      "prompt": {
+        "text": "kemer",
+        "emoji": "🪨",
+        "audioUrl": null
+      },
+      "group": "nedano"
+    }
+  ]
+}

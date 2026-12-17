@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "1.0",
+  "id": "zindi-an-makine",
+  "language": "ku-kurmanji",
+  "level": 1,
+  "type": "sort",
+  "subject": "ai",
+  "title": "Wek makîneyê polîn bike",
+  "description": "Makîne bi dîtina nimûneyan hîn dibe. Tu jî bike: zindî an makîne?",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "groups": [
+    {
+      "id": "zindi",
+      "label": "Zindî",
+      "emoji": "🌱"
+    },
+    {
+      "id": "makine",
+      "label": "Makîne",
+      "emoji": "🤖"
+    }
+  ],
+  "items": [
+    {
+      "id": "pisik",
+      "prompt": {
+        "text": "pisîk",
+        "emoji": "🐱",
+        "audioUrl": null
+      },
+      "group": "zindi"
+    },
+    {
+      "id": "dar",
+      "prompt": {
+        "text": "dar",
+        "emoji": "🌳",
+        "audioUrl": null
+      },
+      "group": "zindi"
+    },
+    {
+      "id": "cuk",
+      "prompt": {
+        "text": "çûk",
+        "emoji": "🐦",
+        "audioUrl": null
+      },
+      "group": "zindi"
+    },
+    {
+      "id": "kulilk",
+      "prompt": {
+        "text": "kulîlk",
+        "emoji": "🌸",
+        "audioUrl": null
+      },
+      "group": "zindi"
+    },
+    {
+      "id": "robot",
+      "prompt": {
+        "text": "robot",
+        "emoji": "🤖",
+        "audioUrl": null
+      },
+      "group": "makine"
+    },
+    {
+      "id": "komputer",
+      "prompt": {
+        "text": "komputer",
+        "emoji": "💻",
+        "audioUrl": null
+      },
+      "group": "makine"
+    },
+    {
+      "id": "erebe",
+      "prompt": {
+        "text": "erebe",
+        "emoji": "🚗",
+        "audioUrl": null
+      },
+      "group": "makine"
+    },
+    {
+      "id": "ampul",
+      "prompt": {
+        "text": "ampûl",
+        "emoji": "💡",
+        "audioUrl": null
+      },
+      "group": "makine"
+    }
+  ]
+}

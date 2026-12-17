@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.0",
+  "id": "zekaya-cekiri-cawa-difikire",
+  "language": "ku-kurmanji",
+  "level": 3,
+  "type": "story",
+  "subject": "ai",
+  "title": "Zekaya çêkirî çawa difikire?",
+  "description": "Çîrokek li ser hînbûna makîneyan, şaşiyên wan û nepeniya daneyan.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "Zekaya çêkirî çawa difikire?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Zekaya çêkirî ne mêjiyek e. Ew bernameyeke komputerê ye ku ji gelek mînakan hîn dibe.",
+          "emoji": "🧠",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "Zekaya çêkirî çawa difikire?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Mînak: em hezar wêneyên pisîkan nîşanî wê didin. Ew nimûneyan dibîne: guh, çav, simbêl.",
+          "emoji": "🐱",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "Zekaya çêkirî çawa difikire?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Lê heke hemû wêne pisîkên spî bin, dibe ku ew pisîkeke reş nas neke. Daneyên kêm an yekalî dibin sedema şaşiyan.",
+          "emoji": "❌",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": {
+        "text": "Zekaya çêkirî çawa difikire?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Zekaya çêkirî carinan bi bawerî tiştên şaş dibêje. Ji ber vê yekê em her tim kontrol dikin û dipirsin.",
+          "emoji": "❓",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": {
+        "text": "Zekaya çêkirî çawa difikire?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Daneyên te yên taybet — nav, navnîşan, wêne, şîfre — nepenî ne. Wan nede bernameyan û kesên ku tu nas nakî.",
+          "emoji": "🔒",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "Zekaya çêkirî çawa hîn dibe?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Ji gelek mînakan (daneyan)",
+          "emoji": "📊",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Ew her tiştî ji xwe dizane",
+          "emoji": "🧠",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Ew xewnan dibîne",
+          "emoji": "🌙",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Ew nimûneyan di daneyan de dibîne. Bê mînak, nikare hîn bibe."
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "Çima zekaya çêkirî pisîka reş nas nekir?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Hemû mînak pisîkên spî bûn",
+          "emoji": "🐱",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Pisîkên reş tune ne",
+          "emoji": "⚫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Komputer westiyabû",
+          "emoji": "💻",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Daneyên yekalî encamên şaş didin. Mînakên zêde û cuda lazim in."
+    },
+    {
+      "id": "q3",
+      "prompt": {
+        "text": "Zekaya çêkirî bersivekê dide. Tu çi dikî?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Ji çavkaniyeke din kontrol dikim",
+          "emoji": "🔬",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Bê pirs bawer dikim",
+          "emoji": "✅",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Ji kesî re nabêjim",
+          "emoji": "🤐",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Zekaya çêkirî dikare şaş be. Kontrolkirin aqilmendî ye."
+    },
+    {
+      "id": "q4",
+      "prompt": {
+        "text": "Bernameyek navnîşana mala te dipirse. Tu çi dikî?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nadim û ji mezinekî dipirsim",
+          "emoji": "🔒",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Dinivîsim",
+          "emoji": "✏️",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Wêneyê malê jî dişînim",
+          "emoji": "🏠",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Daneyên taybet nepenî ne. Pêşî ji dayik, bav an mamosteyê xwe bipirse."
+    }
+  ]
+}

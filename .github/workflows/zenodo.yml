@@ -1,0 +1,85 @@
+# Archives reviewed lessons on Zenodo after they are merged, so each gets a DOI
+# under the teacher's chosen attribution (real name, pen name or collective).
+# Needs repository secrets ZENODO_TOKEN (scopes deposit:write, deposit:actions)
+# and optionally ZENODO_URL (defaults to the sandbox) and ZENODO_CORE_DOI.
+name: Zenodo
+
+on:
+  push:
+    branches: [main]
+    paths: ["content/lessons/**"]
+  workflow_dispatch:
+
+# Least privilege: nothing at the workflow level; the job may push only the DOI mapping.
+permissions: {}
+
+concurrency:
+  group: zenodo
+  cancel-in-progress: false
+
+jobs:
+  deposit:
+    runs-on: ubuntu-latest
+    if: ${{ github.repository_owner != '' }}
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # File names come from a merged commit and are untrusted: they are never pasted into a
+      # script. They travel through a file, each one is checked against the lesson path pattern,
+      # and they reach the deposit script as quoted arguments.
+      - name: Changed lessons
+        id: changed
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          LIST: ${{ runner.temp }}/changed-lessons.txt
+        run: |
+          : > "$LIST"
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            echo "mode=all" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # content/lessons/<language>/<id>.json (the older <language>/<folder>/<id>.json is still accepted, so the commit that moved the files can be read)
+          pattern='^content/lessons/[a-z][a-z0-9-]{1,31}/((3-6|7-10|11-15)/)?[a-z0-9][a-z0-9-]{0,63}\.json$'
+          count=0
+          while IFS= read -r -d '' name; do
+            if ! [[ "$name" =~ $pattern ]]; then
+              echo "::error::A changed lesson file name does not match the lesson path pattern; refusing to deposit."
+              exit 1
+            fi
+            printf '%s\n' "$name" >> "$LIST"
+            count=$((count + 1))
+          done < <(git diff --name-only -z HEAD~1 HEAD -- 'content/lessons/**/*.json')
+          echo "mode=files" >> "$GITHUB_OUTPUT"
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+      - name: Deposit on Zenodo
+        if: ${{ steps.changed.outputs.mode == 'all' || steps.changed.outputs.count != '0' }}
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+          ZENODO_URL: ${{ secrets.ZENODO_URL }}
+          ZENODO_CORE_DOI: ${{ secrets.ZENODO_CORE_DOI }}
+          MODE: ${{ steps.changed.outputs.mode }}
+          LIST: ${{ runner.temp }}/changed-lessons.txt
+        run: |
+          if [ -z "$ZENODO_TOKEN" ]; then echo "ZENODO_TOKEN not configured; skipping."; exit 0; fi
+          if [ "$MODE" = "all" ]; then
+            npx tsx scripts/zenodo-deposit.ts --all
+          else
+            mapfile -t files < "$LIST"
+            npx tsx scripts/zenodo-deposit.ts "${files[@]}"
+          fi
+      - name: Commit DOI mapping
+        run: |
+          if git diff --quiet -- content/zenodo-records.json; then exit 0; fi
+          git config user.name "agire-zaniste-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add content/zenodo-records.json
+          git commit -m "content: record Zenodo DOIs [skip ci]"
+          git push

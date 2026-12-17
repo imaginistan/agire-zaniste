@@ -1,0 +1,36 @@
+{
+  "language": "ku-sorani",
+  "levels": {
+    "1": {
+      "title": "دەستپێک",
+      "lessonIds": [
+        "reng",
+        "jimare"
+      ],
+      "cefr": {
+        "targetCode": "pre-A1",
+        "provisional": true
+      }
+    },
+    "2": {
+      "title": "چیرۆک",
+      "lessonIds": [
+        "sewe-sur"
+      ],
+      "cefr": {
+        "targetCode": "A1",
+        "provisional": true
+      }
+    },
+    "3": {
+      "title": "لۆژیک",
+      "lessonIds": [
+        "rizi-jimare"
+      ],
+      "cefr": {
+        "targetCode": "A2",
+        "provisional": true
+      }
+    }
+  }
+}

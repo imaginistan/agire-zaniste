@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "1.0",
+  "id": "seva-sor",
+  "language": "ku-kurmanji",
+  "level": 2,
+  "type": "story",
+  "title": "Sêva Sor",
+  "description": "Çîrokeke kurt û du pirs.",
+  "cefrLevel": "A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "Sêva Sor",
+        "emoji": "🍎",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Ev sêv e. Sêv sor e.",
+          "emoji": "🍎",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "Sêva Sor",
+        "emoji": "👦",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Azad sêvê dibîne. Ew dibêje: \"Ez sêvê dixwazim.\"",
+          "emoji": "👦",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "Sêva Sor",
+        "emoji": "😋",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Azad sêvê dixwe. Sêv xweş e!",
+          "emoji": "😋",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "Sêv çi reng e?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "sor",
+          "emoji": "🔴",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "kesk",
+          "emoji": "🟢",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "şîn",
+          "emoji": "🔵",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "Kî sêvê dixwe?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "pisîk",
+          "emoji": "🐱",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Azad",
+          "emoji": "👦",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "kûçik",
+          "emoji": "🐶",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0",
+  "id": "nheni-u-selameti",
+  "language": "ku-sorani",
+  "level": 3,
+  "type": "logic",
+  "subject": "ai",
+  "title": "نهێنی و سەلامەتی",
+  "description": "داتای تایبەت، ڤیدیۆی ساختە و مۆڵەتی بەرنامەکان: چۆن خۆمان دەپارێزین؟",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "ڤیدیۆیەک پیشانی دەدات کە کەسێکی بەناوبانگ شتێکی سەیر دەڵێت. لەوانەیە بە زیرەکیی دەستکرد دروست کرابێت (ساختە). چی دەکەیت؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "لە سەرچاوەی تر دەیپشکنم",
+          "emoji": "🔍",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "یەکسەر بڵاوی دەکەمەوە",
+          "emoji": "📤",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "بێ پرسیار باوەڕ دەکەم",
+          "emoji": "✅",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "زیرەکیی دەستکرد دەتوانێت وێنە، دەنگ و ڤیدیۆی ساختە دروست بکات. پێش بڵاوکردنەوە بیپشکنە."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "کام زانیاری دەبێت نهێنی بمێنێتەوە؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "وشەی نهێنیم",
+          "emoji": "🔒",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "ڕەنگە دڵخوازەکەم",
+          "emoji": "🎨",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "ناوی میوەیەک",
+          "emoji": "🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "بەرنامەیەک دەیەوێت مایکرۆفۆنەکەت هەمیشە کراوە بێت. چی باشە؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "تەنها کاتی پێویست مۆڵەت دەدەم",
+          "emoji": "🎙️",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "هەمیشە مۆڵەت دەدەم",
+          "emoji": "🔓",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "تەلەفۆنەکە فڕێ دەدەم",
+          "emoji": "🗑️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "مۆڵەت تەنها بۆ ئەو کارە بدە کە دەتەوێت، و دواتر دایبخەرەوە."
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "ئاگرێ زانستێ داتای منداڵان لە کوێ دادەنێت؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "تەنها لەسەر ئامێرەکەی خۆیان",
+          "emoji": "📱",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "لەسەر ئینتەرنێت",
+          "emoji": "🌐",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "لای کۆمپانیاکان",
+          "emoji": "🏢",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "ئەمە یەکێکە لە بنەماکانی دەستووری پڕۆژەکە: داتای منداڵان لە ئامێرەکە دەرناچێت."
+    }
+  ]
+}

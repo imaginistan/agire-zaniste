@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "1.0",
+  "id": "jimare",
+  "language": "ku-sorani",
+  "level": 1,
+  "type": "vocabulary",
+  "title": "ژمارە ١–٥",
+  "description": "ژمارەکان بژمێرە: چەند سێو هەیە؟",
+  "cefrLevel": "pre-A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "n1",
+      "prompt": {
+        "text": "یەک",
+        "emoji": "1️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "یەک"
+    },
+    {
+      "id": "n2",
+      "prompt": {
+        "text": "دوو",
+        "emoji": "2️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "دوو"
+    },
+    {
+      "id": "n3",
+      "prompt": {
+        "text": "سێ",
+        "emoji": "3️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "سێ"
+    },
+    {
+      "id": "n4",
+      "prompt": {
+        "text": "چوار",
+        "emoji": "4️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "چوار"
+    },
+    {
+      "id": "n5",
+      "prompt": {
+        "text": "پێنج",
+        "emoji": "5️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎🍎🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "پێنج"
+    }
+  ]
+}

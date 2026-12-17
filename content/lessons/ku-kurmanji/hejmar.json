@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "1.0",
+  "id": "hejmar",
+  "language": "ku-kurmanji",
+  "level": 1,
+  "type": "vocabulary",
+  "title": "Hejmar 1–5",
+  "description": "Hejmaran bihejmêre: çend sêv hene?",
+  "cefrLevel": "pre-A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "n1",
+      "prompt": {
+        "text": "yek",
+        "emoji": "1️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "yek"
+    },
+    {
+      "id": "n2",
+      "prompt": {
+        "text": "du",
+        "emoji": "2️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "du"
+    },
+    {
+      "id": "n3",
+      "prompt": {
+        "text": "sê",
+        "emoji": "3️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "sê"
+    },
+    {
+      "id": "n4",
+      "prompt": {
+        "text": "çar",
+        "emoji": "4️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "çar"
+    },
+    {
+      "id": "n5",
+      "prompt": {
+        "text": "pênc",
+        "emoji": "5️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎🍎🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "pênc"
+    }
+  ]
+}

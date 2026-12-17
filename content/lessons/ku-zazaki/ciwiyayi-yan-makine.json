@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0",
+  "id": "ciwiyayi-yan-makine",
+  "language": "ku-zazaki",
+  "level": 1,
+  "type": "sort",
+  "subject": "ai",
+  "title": "Sey makîneyî rêz ke",
+  "description": "Makîne bi dîyayîşê nimûneyan museno. Ti zî bike: ciwîyayî yan makîne?",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "groups": [
+    {
+      "id": "ciwiyayi",
+      "label": "Ciwîyayî",
+      "emoji": "🌱"
+    },
+    {
+      "id": "makine",
+      "label": "Makîne",
+      "emoji": "🤖"
+    }
+  ],
+  "items": [
+    {
+      "id": "pising",
+      "prompt": {
+        "text": "pisîng",
+        "emoji": "🐱",
+        "audioUrl": null
+      },
+      "group": "ciwiyayi"
+    },
+    {
+      "id": "dar",
+      "prompt": {
+        "text": "dar",
+        "emoji": "🌳",
+        "audioUrl": null
+      },
+      "group": "ciwiyayi"
+    },
+    {
+      "id": "masi",
+      "prompt": {
+        "text": "masî",
+        "emoji": "🐟",
+        "audioUrl": null
+      },
+      "group": "ciwiyayi"
+    },
+    {
+      "id": "kutik",
+      "prompt": {
+        "text": "kutik",
+        "emoji": "🐶",
+        "audioUrl": null
+      },
+      "group": "ciwiyayi"
+    },
+    {
+      "id": "robot",
+      "prompt": {
+        "text": "robot",
+        "emoji": "🤖",
+        "audioUrl": null
+      },
+      "group": "makine"
+    },
+    {
+      "id": "komputer",
+      "prompt": {
+        "text": "komputer",
+        "emoji": "💻",
+        "audioUrl": null
+      },
+      "group": "makine"
+    },
+    {
+      "id": "erebe",
+      "prompt": {
+        "text": "erebe",
+        "emoji": "🚗",
+        "audioUrl": null
+      },
+      "group": "makine"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "language": "fa",
+  "levels": {
+    "1": {
+      "title": "شروع",
+      "lessonIds": [
+        "rangha",
+        "adad"
+      ],
+      "cefr": {
+        "targetCode": "pre-A1",
+        "provisional": true
+      }
+    },
+    "2": {
+      "title": "داستان",
+      "lessonIds": [
+        "sib-ghermez"
+      ],
+      "cefr": {
+        "targetCode": "A1",
+        "provisional": true
+      }
+    },
+    "3": {
+      "title": "منطق",
+      "lessonIds": [
+        "donbale"
+      ],
+      "cefr": {
+        "targetCode": "A2",
+        "provisional": true
+      }
+    }
+  }
+}

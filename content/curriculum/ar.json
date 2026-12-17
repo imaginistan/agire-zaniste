@@ -1,0 +1,36 @@
+{
+  "language": "ar",
+  "levels": {
+    "1": {
+      "title": "البداية",
+      "lessonIds": [
+        "alwan",
+        "arqam"
+      ],
+      "cefr": {
+        "targetCode": "pre-A1",
+        "provisional": true
+      }
+    },
+    "2": {
+      "title": "القصص",
+      "lessonIds": [
+        "tuffaha-hamra"
+      ],
+      "cefr": {
+        "targetCode": "A1",
+        "provisional": true
+      }
+    },
+    "3": {
+      "title": "المنطق",
+      "lessonIds": [
+        "tasalsul"
+      ],
+      "cefr": {
+        "targetCode": "A2",
+        "provisional": true
+      }
+    }
+  }
+}

@@ -1,0 +1,1448 @@
+{
+  "locale": "ku-kurmanji",
+  "howTo": "Write each translation into \"translation\" (leave the ones you do not know empty), then run: npx tsx scripts/apply-translations.ts docs/translations/ku-kurmanji.json && npm run validate:content && npm run content:index",
+  "lessons": {
+    "ar/alwan": {
+      "language": "ar",
+      "file": "content/lessons/ar/alwan.json",
+      "fields": {
+        "title": {
+          "original": "الألوان",
+          "translation": ""
+        },
+        "description": {
+          "original": "الألوان الأساسية: اضغط على الصورة الصحيحة.",
+          "translation": ""
+        },
+        "items.c1.hint": {
+          "original": "🔴 أحمر",
+          "translation": ""
+        },
+        "items.c2.hint": {
+          "original": "🟢 أخضر",
+          "translation": ""
+        },
+        "items.c3.hint": {
+          "original": "🔵 أزرق",
+          "translation": ""
+        },
+        "items.c4.hint": {
+          "original": "🟡 أصفر",
+          "translation": ""
+        },
+        "items.c5.hint": {
+          "original": "⚫ أسود",
+          "translation": ""
+        },
+        "items.c6.hint": {
+          "original": "⚪ أبيض",
+          "translation": ""
+        }
+      }
+    },
+    "ar/arqam": {
+      "language": "ar",
+      "file": "content/lessons/ar/arqam.json",
+      "fields": {
+        "title": {
+          "original": "الأرقام ١–٥",
+          "translation": ""
+        },
+        "description": {
+          "original": "عُدّ: كم تفاحة هنا؟",
+          "translation": ""
+        },
+        "items.n1.hint": {
+          "original": "واحد",
+          "translation": ""
+        },
+        "items.n2.hint": {
+          "original": "اثنان",
+          "translation": ""
+        },
+        "items.n3.hint": {
+          "original": "ثلاثة",
+          "translation": ""
+        },
+        "items.n4.hint": {
+          "original": "أربعة",
+          "translation": ""
+        },
+        "items.n5.hint": {
+          "original": "خمسة",
+          "translation": ""
+        }
+      }
+    },
+    "ar/tasalsul": {
+      "language": "ar",
+      "file": "content/lessons/ar/tasalsul.json",
+      "fields": {
+        "title": {
+          "original": "تسلسل الأرقام",
+          "translation": ""
+        },
+        "description": {
+          "original": "ابحث عن الرقم التالي.",
+          "translation": ""
+        },
+        "items.s1.hint": {
+          "original": "ابحث عن الفرق بين الأرقام.",
+          "translation": ""
+        },
+        "items.s2.hint": {
+          "original": "ابحث عن الفرق بين الأرقام.",
+          "translation": ""
+        },
+        "items.s3.hint": {
+          "original": "ابحث عن الفرق بين الأرقام.",
+          "translation": ""
+        },
+        "items.s4.hint": {
+          "original": "ابحث عن الفرق بين الأرقام.",
+          "translation": ""
+        },
+        "items.s5.hint": {
+          "original": "ابحث عن الفرق بين الأرقام.",
+          "translation": ""
+        },
+        "items.s6.hint": {
+          "original": "ابحث عن الفرق بين الأرقام.",
+          "translation": ""
+        }
+      }
+    },
+    "ar/tuffaha-hamra": {
+      "language": "ar",
+      "file": "content/lessons/ar/tuffaha-hamra.json",
+      "fields": {
+        "title": {
+          "original": "التفاحة الحمراء",
+          "translation": ""
+        },
+        "description": {
+          "original": "قصة قصيرة وسؤالان.",
+          "translation": ""
+        }
+      }
+    },
+    "fa/adad": {
+      "language": "fa",
+      "file": "content/lessons/fa/adad.json",
+      "fields": {
+        "title": {
+          "original": "عددها ۱–۵",
+          "translation": ""
+        },
+        "description": {
+          "original": "بشمار: چند سیب هست؟",
+          "translation": ""
+        },
+        "items.n1.hint": {
+          "original": "یک",
+          "translation": ""
+        },
+        "items.n2.hint": {
+          "original": "دو",
+          "translation": ""
+        },
+        "items.n3.hint": {
+          "original": "سه",
+          "translation": ""
+        },
+        "items.n4.hint": {
+          "original": "چهار",
+          "translation": ""
+        },
+        "items.n5.hint": {
+          "original": "پنج",
+          "translation": ""
+        }
+      }
+    },
+    "fa/donbale": {
+      "language": "fa",
+      "file": "content/lessons/fa/donbale.json",
+      "fields": {
+        "title": {
+          "original": "دنبالهٔ اعداد",
+          "translation": ""
+        },
+        "description": {
+          "original": "عدد بعدی را پیدا کن.",
+          "translation": ""
+        },
+        "items.s1.hint": {
+          "original": "تفاوت بین عددها را پیدا کن.",
+          "translation": ""
+        },
+        "items.s2.hint": {
+          "original": "تفاوت بین عددها را پیدا کن.",
+          "translation": ""
+        },
+        "items.s3.hint": {
+          "original": "تفاوت بین عددها را پیدا کن.",
+          "translation": ""
+        },
+        "items.s4.hint": {
+          "original": "تفاوت بین عددها را پیدا کن.",
+          "translation": ""
+        },
+        "items.s5.hint": {
+          "original": "تفاوت بین عددها را پیدا کن.",
+          "translation": ""
+        },
+        "items.s6.hint": {
+          "original": "تفاوت بین عددها را پیدا کن.",
+          "translation": ""
+        }
+      }
+    },
+    "fa/rangha": {
+      "language": "fa",
+      "file": "content/lessons/fa/rangha.json",
+      "fields": {
+        "title": {
+          "original": "رنگ‌ها",
+          "translation": ""
+        },
+        "description": {
+          "original": "رنگ‌های اصلی: روی تصویر درست بزن.",
+          "translation": ""
+        },
+        "items.c1.hint": {
+          "original": "🔴 قرمز",
+          "translation": ""
+        },
+        "items.c2.hint": {
+          "original": "🟢 سبز",
+          "translation": ""
+        },
+        "items.c3.hint": {
+          "original": "🔵 آبی",
+          "translation": ""
+        },
+        "items.c4.hint": {
+          "original": "🟡 زرد",
+          "translation": ""
+        },
+        "items.c5.hint": {
+          "original": "⚫ سیاه",
+          "translation": ""
+        },
+        "items.c6.hint": {
+          "original": "⚪ سفید",
+          "translation": ""
+        }
+      }
+    },
+    "fa/sib-ghermez": {
+      "language": "fa",
+      "file": "content/lessons/fa/sib-ghermez.json",
+      "fields": {
+        "title": {
+          "original": "سیب قرمز",
+          "translation": ""
+        },
+        "description": {
+          "original": "یک داستان کوتاه و دو سؤال.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/algorithm-hengaw": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/algorithm-hengaw.json",
+      "fields": {
+        "title": {
+          "original": "ئەلگۆریتم: هەنگاو بە هەنگاو",
+          "translation": ""
+        },
+        "description": {
+          "original": "هەنگاوەکانی چاندنی تۆوێک بە ڕیز بە ڕۆبۆتەکە بڵێ.",
+          "translation": ""
+        },
+        "items.q1.explanation": {
+          "original": "بێ تۆو، ئاو هیچ ناڕوێنێت. ڕیزبەندیی هەنگاوەکان گرنگە.",
+          "translation": ""
+        },
+        "items.q2.explanation": {
+          "original": "ئەلگۆریتم دەبێت تەواو بێت: هەنگاوێکی کەم ئەنجامەکە دەگۆڕێت.",
+          "translation": ""
+        },
+        "items.q3.prompt": {
+          "original": "ئەلگۆریتم چییە؟",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/amer-fer-bike": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/amer-fer-bike.json",
+      "fields": {
+        "title": {
+          "original": "ئامێر فێر بکە",
+          "translation": ""
+        },
+        "description": {
+          "original": "تۆ مامۆستای ڕۆبۆتی: هەر وێنەیەک بخە کۆمەڵە ڕاستەکەی. ڕۆبۆت لە کۆمەڵەکان فێر دەبێت.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/amer-yarmeti-dedat": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/amer-yarmeti-dedat.json",
+      "fields": {
+        "title": {
+          "original": "ئامێرەکان یارمەتیمان دەدەن",
+          "translation": ""
+        },
+        "description": {
+          "original": "چیرۆکێک دەربارەی ئامێرەکانی دەوروبەرمان، و ئەو شتانەی تەنها مرۆڤ دەتوانێت بیکات.",
+          "translation": ""
+        },
+        "items.q2.explanation": {
+          "original": "ئامێرەکان یارمەتی دەدەن، بەڵام خۆشەویستی و باوەش لە مرۆڤەوە دێن.",
+          "translation": ""
+        },
+        "items.q3.explanation": {
+          "original": "پێش ئەوەی هیچ شتێک دەربارەی خۆت بڵێیت، لە دایک، باوک یان مامۆستاکەت بپرسە.",
+          "translation": ""
+        },
+        "items.q1.prompt": {
+          "original": "کێ ژوورەکە ڕووناک دەکاتەوە؟",
+          "translation": ""
+        },
+        "items.q2.prompt": {
+          "original": "کێ دەتوانێت باوەشت پێدا بکات؟",
+          "translation": ""
+        },
+        "items.q3.prompt": {
+          "original": "ئامێرێک ناو و ناونیشانت دەپرسێت. چی دەکەیت؟",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/data-bijmere": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/data-bijmere.json",
+      "fields": {
+        "title": {
+          "original": "داتا چییە؟",
+          "translation": ""
+        },
+        "description": {
+          "original": "داتا ئەو زانیارییانەن کە کۆیان دەکەینەوە، دەیانژمێرین و ڕێکیان دەخەین. ئامێرەکان لە داتا فێر دەبن.",
+          "translation": ""
+        },
+        "items.s2.explanation": {
+          "original": "٦ لە ٤ زیاترە. ئەمە داتایە: پرسیمان، ژماردمان، کۆمان کردەوە.",
+          "translation": ""
+        },
+        "items.s4.explanation": {
+          "original": "ئامێر لە زۆر نموونەی جیاواز فێر دەبێت. داتای کەم هەڵە دروست دەکات.",
+          "translation": ""
+        },
+        "items.s1.prompt": {
+          "original": "🍎🍎🍎 🍌🍌 — کامیان زیاترن؟",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/eger-ewa": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/eger-ewa.json",
+      "fields": {
+        "title": {
+          "original": "ئەگەر… ئەوا…",
+          "translation": ""
+        },
+        "description": {
+          "original": "ئامێر و یارییەکان بە یاسای «ئەگەر… ئەوا…» بڕیار دەدەن. تۆش بڕیار بدە.",
+          "translation": ""
+        },
+        "items.s1.explanation": {
+          "original": "یاسا: ئەگەر مەرج ڕاست بێت، ئەوا کارەکە دەکرێت.",
+          "translation": ""
+        },
+        "items.s2.explanation": {
+          "original": "مەرجەکە ڕاست نییە (ڕێگا چۆڵ نییە)، بۆیە ڕۆبۆت ناڕوات.",
+          "translation": ""
+        },
+        "items.s3.explanation": {
+          "original": "هەر جارێک مەرجەکە ڕاست بێت، کارەکە دووبارە دەکرێتەوە: ١ + ١ = ٢.",
+          "translation": ""
+        },
+        "items.s4.prompt": {
+          "original": "کامیان یاسایەکی «ئەگەر… ئەوا…»یە؟",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/gorankari-madde": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/gorankari-madde.json",
+      "fields": {
+        "title": {
+          "original": "گۆڕانکارییەکانی ماددە",
+          "translation": ""
+        },
+        "description": {
+          "original": "گۆڕانی فیزیکی یان کیمیایی؟ بیر بکەرەوە و وەڵام بدەرەوە.",
+          "translation": ""
+        },
+        "items.s1.explanation": {
+          "original": "کاتێک دار دەسووتێت، خۆڵەمێش و دووکەڵ دروست دەبن: ماددەکە گۆڕاوە. سەهۆڵ و شووشە تەنها شێوە یان دۆخیان دەگۆڕێت.",
+          "translation": ""
+        },
+        "items.s2.explanation": {
+          "original": "توانەوە گۆڕانێکی فیزیکییە: خوێکە هێشتا لەوێیە.",
+          "translation": ""
+        },
+        "items.s3.explanation": {
+          "original": "ئاسن لەگەڵ ئۆکسجین و ئاو دەبێتە ژەنگ: گۆڕانێکی کیمیایی.",
+          "translation": ""
+        },
+        "items.s4.explanation": {
+          "original": "ئەم سێ شتە پێکەوە ئاگر دروست دەکەن. یەکێکیان کەم بێت، ئاگرەکە دەکوژێتەوە.",
+          "translation": ""
+        },
+        "items.s1.prompt": {
+          "original": "کام گۆڕان ماددەیەکی نوێ دروست دەکات (گۆڕانی کیمیایی)؟",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/hez-deng-runaki": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/hez-deng-runaki.json",
+      "fields": {
+        "title": {
+          "original": "هێز، دەنگ و ڕووناکی",
+          "translation": ""
+        },
+        "description": {
+          "original": "پرسیاری لۆژیکی دەربارەی جووڵە، دەنگ و ڕووناکی.",
+          "translation": ""
+        },
+        "items.s1.explanation": {
+          "original": "ڕووناکی زۆر خێراترە لە دەنگ: نزیکەی ٣٠٠٠٠٠ کم لە چرکەیەکدا، دەنگ تەنها نزیکەی ٣٤٠ م لە چرکەیەکدا.",
+          "translation": ""
+        },
+        "items.s2.explanation": {
+          "original": "دەنگ بە لەرینەوەی ماددە دەڕوات. لە بۆشاییدا ماددە نییە، بۆیە دەنگ نابیسترێت.",
+          "translation": ""
+        },
+        "items.s3.explanation": {
+          "original": "هێزێکی دژ بە جووڵە لە زەوی و هەواوە خێرایی تۆپەکە کەم دەکاتەوە.",
+          "translation": ""
+        },
+        "items.s4.explanation": {
+          "original": "موگناتیس ئاسن و هەندێک کانزای تر ڕادەکێشێت، نەک کاغەز و تەختە.",
+          "translation": ""
+        },
+        "items.s1.prompt": {
+          "original": "بروسکە دەدات. یەکەم جار چی هەست پێ دەکەین؟",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/jimare": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/jimare.json",
+      "fields": {
+        "title": {
+          "original": "ژمارە ١–٥",
+          "translation": ""
+        },
+        "description": {
+          "original": "ژمارەکان بژمێرە: چەند سێو هەیە؟",
+          "translation": ""
+        },
+        "items.n1.hint": {
+          "original": "یەک",
+          "translation": ""
+        },
+        "items.n2.hint": {
+          "original": "دوو",
+          "translation": ""
+        },
+        "items.n3.hint": {
+          "original": "سێ",
+          "translation": ""
+        },
+        "items.n4.hint": {
+          "original": "چوار",
+          "translation": ""
+        },
+        "items.n5.hint": {
+          "original": "پێنج",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/layengiri-u-dadperweri": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/layengiri-u-dadperweri.json",
+      "fields": {
+        "title": {
+          "original": "لایەنگری و دادپەروەری",
+          "translation": ""
+        },
+        "description": {
+          "original": "زیرەکیی دەستکرد دەتوانێت دادپەروەر نەبێت ئەگەر داتاکەی کەم یان یەکلایەنە بێت. چۆن چاکی دەکەین؟",
+          "translation": ""
+        },
+        "items.s1.explanation": {
+          "original": "ئەوەی لە داتادا نەبێت، بەرنامە باش فێری نابێت.",
+          "translation": ""
+        },
+        "items.s2.explanation": {
+          "original": "بۆیە ئاگرێ زانستێ فەرهەنگ و دەنگی کوردی بە مۆڵەتی ئازاد کۆدەکاتەوە.",
+          "translation": ""
+        },
+        "items.s4.explanation": {
+          "original": "ئامێرەکان خۆیان بڕیار نادەن چی دادپەروەرە: مرۆڤەکان بڕیار دەدەن.",
+          "translation": ""
+        },
+        "items.s2.prompt": {
+          "original": "بەرنامەیەکی وەرگێڕان کوردی باش نازانێت. باشترین چارەسەر چییە؟",
+          "translation": ""
+        },
+        "items.s3.prompt": {
+          "original": "دادپەروەری لێرەدا واتای چییە؟",
+          "translation": ""
+        },
+        "items.s4.prompt": {
+          "original": "کێ بەرپرسیارە لەوەی زیرەکیی دەستکرد دادپەروەر بێت؟",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/nheni-u-selameti": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/nheni-u-selameti.json",
+      "fields": {
+        "title": {
+          "original": "نهێنی و سەلامەتی",
+          "translation": ""
+        },
+        "description": {
+          "original": "داتای تایبەت، ڤیدیۆی ساختە و مۆڵەتی بەرنامەکان: چۆن خۆمان دەپارێزین؟",
+          "translation": ""
+        },
+        "items.s1.explanation": {
+          "original": "زیرەکیی دەستکرد دەتوانێت وێنە، دەنگ و ڤیدیۆی ساختە دروست بکات. پێش بڵاوکردنەوە بیپشکنە.",
+          "translation": ""
+        },
+        "items.s3.explanation": {
+          "original": "مۆڵەت تەنها بۆ ئەو کارە بدە کە دەتەوێت، و دواتر دایبخەرەوە.",
+          "translation": ""
+        },
+        "items.s4.explanation": {
+          "original": "ئەمە یەکێکە لە بنەماکانی دەستووری پڕۆژەکە: داتای منداڵان لە ئامێرەکە دەرناچێت.",
+          "translation": ""
+        },
+        "items.s1.prompt": {
+          "original": "ڤیدیۆیەک پیشانی دەدات کە کەسێکی بەناوبانگ شتێکی سەیر دەڵێت. لەوانەیە بە زیرەکیی دەستکرد دروست کرابێت (ساختە). چی دەکەیت؟",
+          "translation": ""
+        },
+        "items.s3.prompt": {
+          "original": "بەرنامەیەک دەیەوێت مایکرۆفۆنەکەت هەمیشە کراوە بێت. چی باشە؟",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/reng": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/reng.json",
+      "fields": {
+        "title": {
+          "original": "ڕەنگەکان",
+          "translation": ""
+        },
+        "description": {
+          "original": "ڕەنگە سەرەکییەکان: کلیک لەسەر وێنەی ڕاست بکە.",
+          "translation": ""
+        },
+        "items.c1.hint": {
+          "original": "🔴 سوور",
+          "translation": ""
+        },
+        "items.c2.hint": {
+          "original": "🟢 سەوز",
+          "translation": ""
+        },
+        "items.c3.hint": {
+          "original": "🔵 شین",
+          "translation": ""
+        },
+        "items.c4.hint": {
+          "original": "🟡 زەرد",
+          "translation": ""
+        },
+        "items.c5.hint": {
+          "original": "⚫ ڕەش",
+          "translation": ""
+        },
+        "items.c6.hint": {
+          "original": "⚪ سپی",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/rengekan-kombikewe": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/rengekan-kombikewe.json",
+      "fields": {
+        "title": {
+          "original": "وەک ئامێرێک ڕەنگەکان کۆبکەوە",
+          "translation": ""
+        },
+        "description": {
+          "original": "ئامێر نموونەکان دەبینێت: ڕەنگ، شێوە، دەنگ. تۆش شتەکان بەپێی ڕەنگیان کۆبکەوە.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/req-shil-gaz": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/req-shil-gaz.json",
+      "fields": {
+        "title": {
+          "original": "ڕەق، شل یان گاز؟",
+          "translation": ""
+        },
+        "description": {
+          "original": "ماددە سێ دۆخی هەیە. هەر شتێک بخە سەبەتەکەی خۆی.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/rizi-jimare": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/rizi-jimare.json",
+      "fields": {
+        "title": {
+          "original": "ڕیزی ژمارەکان",
+          "translation": ""
+        },
+        "description": {
+          "original": "ژمارەی داهاتوو بدۆزەرەوە. ڕیزەکە بشوێنە.",
+          "translation": ""
+        },
+        "items.s1.hint": {
+          "original": "جیاوازی نێوان ژمارەکان بدۆزەرەوە.",
+          "translation": ""
+        },
+        "items.s2.hint": {
+          "original": "جیاوازی نێوان ژمارەکان بدۆزەرەوە.",
+          "translation": ""
+        },
+        "items.s3.hint": {
+          "original": "جیاوازی نێوان ژمارەکان بدۆزەرەوە.",
+          "translation": ""
+        },
+        "items.s4.hint": {
+          "original": "جیاوازی نێوان ژمارەکان بدۆزەرەوە.",
+          "translation": ""
+        },
+        "items.s5.hint": {
+          "original": "جیاوازی نێوان ژمارەکان بدۆزەرەوە.",
+          "translation": ""
+        },
+        "items.s6.hint": {
+          "original": "جیاوازی نێوان ژمارەکان بدۆزەرەوە.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/runaki-dedat-yan-na": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/runaki-dedat-yan-na.json",
+      "fields": {
+        "title": {
+          "original": "ڕووناکی دەدات یان نا؟",
+          "translation": ""
+        },
+        "description": {
+          "original": "هەندێک شت ڕووناکی دەدەن و هەندێکیان نا. هەر شتێک بخە سەبەتەکەی خۆی.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/ruwek-aw-dexwatewe": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/ruwek-aw-dexwatewe.json",
+      "fields": {
+        "title": {
+          "original": "ڕووەک ئاو دەخواتەوە",
+          "translation": ""
+        },
+        "description": {
+          "original": "تاقیکردنەوە: گوڵێکی سپی ڕەنگ دەگۆڕێت.",
+          "translation": ""
+        },
+        "items.q1.explanation": {
+          "original": "ڕووەک ئاو لە خوارەوە بۆ سەرەوە ڕادەکێشێت؛ ڕەنگەکەش لەگەڵ ئاوەکە دەڕوات.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/ruwek-u-zhyan": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/ruwek-u-zhyan.json",
+      "fields": {
+        "title": {
+          "original": "ڕووەک و ژیان",
+          "translation": ""
+        },
+        "description": {
+          "original": "وشەکان و وێنەکان جووت بکە.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/sebar-chon-drust-debet": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/sebar-chon-drust-debet.json",
+      "fields": {
+        "title": {
+          "original": "سێبەر چۆن دروست دەبێت؟",
+          "translation": ""
+        },
+        "description": {
+          "original": "تاقیکردنەوەیەک بە چرا و یاریەک: ڕووناکی و سێبەر.",
+          "translation": ""
+        },
+        "items.q1.explanation": {
+          "original": "ڕووناکی بە هێڵی ڕاست دەڕوات. ئەو شتەی لە ڕێگایدایە دەیگرێت و لە پشتیەوە سێبەر دروست دەکات.",
+          "translation": ""
+        },
+        "items.q1.prompt": {
+          "original": "بۆچی سێبەر دروست دەبێت؟",
+          "translation": ""
+        },
+        "items.q2.prompt": {
+          "original": "چراکە نزیکی یارییەکە کرایەوە. سێبەرەکە چی لێ دێت؟",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/sehol-detwetewe": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/sehol-detwetewe.json",
+      "fields": {
+        "title": {
+          "original": "سەهۆڵ دەتوێتەوە",
+          "translation": ""
+        },
+        "description": {
+          "original": "تاقیکردنەوە: سەهۆڵ دەبێتە ئاو، ئاو دەبێتە هەڵم.",
+          "translation": ""
+        },
+        "items.q1.explanation": {
+          "original": "گەرمی سەهۆڵ دەتوێنێتەوە: ماددە لە دۆخی ڕەقەوە دەچێتە دۆخی شل.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/sewe-sur": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/sewe-sur.json",
+      "fields": {
+        "title": {
+          "original": "سێوە سوورەکە",
+          "translation": ""
+        },
+        "description": {
+          "original": "چیرۆکێکی کورت و دوو پرسیار.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/xane-u-roshnepekhatin": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/xane-u-roshnepekhatin.json",
+      "fields": {
+        "title": {
+          "original": "خانە و ڕۆشنەپێکهاتن",
+          "translation": ""
+        },
+        "description": {
+          "original": "پرسیار دەربارەی یەکەی ژیان و خۆراکی ڕووەک.",
+          "translation": ""
+        },
+        "items.s1.explanation": {
+          "original": "هەموو زیندەوەران لە خانە پێکهاتوون؛ هەندێکیان تەنها یەک خانەن.",
+          "translation": ""
+        },
+        "items.s2.explanation": {
+          "original": "گەڵا سەوزەکان ڕووناکی وەردەگرن و ئاو و دووەم ئۆکسیدی کاربۆن دەکەن بە خۆراک.",
+          "translation": ""
+        },
+        "items.s3.explanation": {
+          "original": "ڕووەک شەکر بۆ خۆی دروست دەکات و ئۆکسجین بۆ هەوا بەردەداتەوە، کە ئێمە هەناسەی پێ دەدەین.",
+          "translation": ""
+        },
+        "items.s4.explanation": {
+          "original": "خانەکان زۆر بچووکن؛ مایکرۆسکۆپ گەورەیان پیشان دەدات.",
+          "translation": ""
+        },
+        "items.s1.prompt": {
+          "original": "بچووکترین یەکەی زیندەوەران چییە؟",
+          "translation": ""
+        },
+        "items.s3.prompt": {
+          "original": "ڕۆشنەپێکهاتن چی دروست دەکات؟",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/zindu-yan-amer": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/zindu-yan-amer.json",
+      "fields": {
+        "title": {
+          "original": "وەک ئامێرێک پۆلێن بکە",
+          "translation": ""
+        },
+        "description": {
+          "original": "ئامێر بە بینینی نموونەکان فێر دەبێت. تۆش بیکە: زیندوو یان ئامێر؟",
+          "translation": ""
+        }
+      }
+    },
+    "ku-sorani/ziriki-destkird-chon-debiret": {
+      "language": "ku-sorani",
+      "file": "content/lessons/ku-sorani/ziriki-destkird-chon-debiret.json",
+      "fields": {
+        "title": {
+          "original": "زیرەکیی دەستکرد چۆن بیر دەکاتەوە؟",
+          "translation": ""
+        },
+        "description": {
+          "original": "چیرۆکێک دەربارەی فێربوونی ئامێرەکان، هەڵەکانیان و نهێنیی داتا.",
+          "translation": ""
+        },
+        "items.q1.explanation": {
+          "original": "نموونەکان لە داتادا دەبینێت. بێ نموونە ناتوانێت فێر ببێت.",
+          "translation": ""
+        },
+        "items.q2.explanation": {
+          "original": "داتای یەکلایەنە ئەنجامی هەڵە دەدات. نموونەی زۆر و جیاواز پێویستە.",
+          "translation": ""
+        },
+        "items.q3.explanation": {
+          "original": "زیرەکیی دەستکرد دەتوانێت هەڵە بێت. پشکنین ژیرییە.",
+          "translation": ""
+        },
+        "items.q4.explanation": {
+          "original": "داتا تایبەتییەکان نهێنین. سەرەتا لە دایک، باوک یان مامۆستاکەت بپرسە.",
+          "translation": ""
+        },
+        "items.q1.prompt": {
+          "original": "زیرەکیی دەستکرد چۆن فێر دەبێت؟",
+          "translation": ""
+        },
+        "items.q3.prompt": {
+          "original": "زیرەکیی دەستکرد وەڵامێک دەداتەوە. تۆ چی دەکەیت؟",
+          "translation": ""
+        },
+        "items.q4.prompt": {
+          "original": "بەرنامەیەک ناونیشانی ماڵەکەت دەپرسێت. چی دەکەیت؟",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/algoritma-gam-bi-gam": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/algoritma-gam-bi-gam.json",
+      "fields": {
+        "title": {
+          "original": "Algorîtma: gam bi gam",
+          "translation": ""
+        },
+        "description": {
+          "original": "Robotî rê gamanê ronayîşê toximî rêz bi rêz vace.",
+          "translation": ""
+        },
+        "items.q1.explanation": {
+          "original": "Bê toxim, awe çîyêk nêvejeno. Rêza gaman muhîm a.",
+          "translation": ""
+        },
+        "items.q2.explanation": {
+          "original": "Algorîtma gereke temam bo: yew gama kêmî netîceyî vurneno.",
+          "translation": ""
+        },
+        "items.q3.prompt": {
+          "original": "Algorîtma çi ya?",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/aligiri-u-heqperweri": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/aligiri-u-heqperweri.json",
+      "fields": {
+        "title": {
+          "original": "Alîgirî û heqperwerî",
+          "translation": ""
+        },
+        "description": {
+          "original": "Zekaya viraşteyî şena heqperwer mebo eke daneyê aye kêm yan yewalî bê. Ma senî raşt kenê?",
+          "translation": ""
+        },
+        "items.s1.explanation": {
+          "original": "Çîyo ke daneyan de çin o, program rind nêmuseno.",
+          "translation": ""
+        },
+        "items.s2.explanation": {
+          "original": "Coka Agirê Zanistê ferheng û vengê Kurdkî bi lîsansa azade kom keno.",
+          "translation": ""
+        },
+        "items.s4.explanation": {
+          "original": "Makîneyî bi xo qerar nêdanê ke çi heqperwer o: merdimî danê.",
+          "translation": ""
+        },
+        "items.s3.prompt": {
+          "original": "Heqperwerî tîya çi mana dana?",
+          "translation": ""
+        },
+        "items.s4.prompt": {
+          "original": "Kam berpirsiyar o ke zekaya viraşteyî heqperwer bo?",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/cemed-beno-awe": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/cemed-beno-awe.json",
+      "fields": {
+        "title": {
+          "original": "Cemed beno awe",
+          "translation": ""
+        },
+        "description": {
+          "original": "Ceribnayîş: cemed beno awe, awe beno buxar.",
+          "translation": ""
+        },
+        "items.q1.explanation": {
+          "original": "Germîye cemedî kena awe: made halê huşkî ra derbasê halê şilî beno.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/ciwiyayi-yan-makine": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/ciwiyayi-yan-makine.json",
+      "fields": {
+        "title": {
+          "original": "Sey makîneyî rêz ke",
+          "translation": ""
+        },
+        "description": {
+          "original": "Makîne bi dîyayîşê nimûneyan museno. Ti zî bike: ciwîyayî yan makîne?",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/dane-bihumare": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/dane-bihumare.json",
+      "fields": {
+        "title": {
+          "original": "Dane çi ya?",
+          "translation": ""
+        },
+        "description": {
+          "original": "Dane agahîyê ke ma kom kenê, humarenê û rêz kenê. Makîneyî daneyan ra musenê.",
+          "translation": ""
+        },
+        "items.s2.explanation": {
+          "original": "6 4 ra girdêr o. No dane yo: ma pers kerd, ma humart, ma kom kerd.",
+          "translation": ""
+        },
+        "items.s4.explanation": {
+          "original": "Makîne zaf nimûneyanê cîyayan ra museno. Daneyê kêmî xeletî ardenê.",
+          "translation": ""
+        },
+        "items.s1.prompt": {
+          "original": "🍎🍎🍎 🍌🍌 — kamcî zafêr ê?",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/eke-o-wext": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/eke-o-wext.json",
+      "fields": {
+        "title": {
+          "original": "Eke… o wext…",
+          "translation": ""
+        },
+        "description": {
+          "original": "Makîne û kayî bi qaydeyanê 'eke… o wext…' qerar danê. Ti zî qerar bide.",
+          "translation": ""
+        },
+        "items.s1.explanation": {
+          "original": "Qayde: EKE şert raşt bo, O WEXT kar beno.",
+          "translation": ""
+        },
+        "items.s2.explanation": {
+          "original": "Şert raşt nîyo (ray veng nîyo), coka robot nêşono.",
+          "translation": ""
+        },
+        "items.s3.explanation": {
+          "original": "Her reya ke şert raşt beno, kar reyna beno: 1 + 1 = 2.",
+          "translation": ""
+        },
+        "items.s4.prompt": {
+          "original": "Kamcîn qaydeyêka 'eke… o wext…' a?",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/hucre-u-fotosentez": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/hucre-u-fotosentez.json",
+      "fields": {
+        "title": {
+          "original": "Hucre û fotosentez",
+          "translation": ""
+        },
+        "description": {
+          "original": "Persê yewîna ciwîyayîşî û werdê nebatan ser.",
+          "translation": ""
+        },
+        "items.s1.explanation": {
+          "original": "Heme ciwîyayî hucreyan ra virazîyayê; tayê tena yew hucre yê.",
+          "translation": ""
+        },
+        "items.s2.explanation": {
+          "original": "Pelgê keskî roşnî gênê û aweyî û karbondîoksîtî kenê werd.",
+          "translation": ""
+        },
+        "items.s3.explanation": {
+          "original": "Hucreyî zaf qij ê; mîkroskop înan gird musneno.",
+          "translation": ""
+        },
+        "items.s1.prompt": {
+          "original": "Yewîna ciwîyayîşî ya tewr qije çi ya?",
+          "translation": ""
+        },
+        "items.s2.prompt": {
+          "original": "Nebatî fotosentez de çi şuxulnenê?",
+          "translation": ""
+        },
+        "items.s3.prompt": {
+          "original": "Seba dîyayîşê hucreyan ma çi şuxulnenê?",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/humar": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/humar.json",
+      "fields": {
+        "title": {
+          "original": "Hûmarî 1–5",
+          "translation": ""
+        },
+        "description": {
+          "original": "Hûmaran bihûmarne: çend sayî estê?",
+          "translation": ""
+        },
+        "items.n1.hint": {
+          "original": "yew",
+          "translation": ""
+        },
+        "items.n2.hint": {
+          "original": "di",
+          "translation": ""
+        },
+        "items.n3.hint": {
+          "original": "hirê",
+          "translation": ""
+        },
+        "items.n4.hint": {
+          "original": "çar",
+          "translation": ""
+        },
+        "items.n5.hint": {
+          "original": "panc",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/husk-sil-gaz": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/husk-sil-gaz.json",
+      "fields": {
+        "title": {
+          "original": "Huşk, şil yan gaz?",
+          "translation": ""
+        },
+        "description": {
+          "original": "Made hîrê halan de beno. Her çîyî bierze selika ci.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/makineyi-ardim-kene": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/makineyi-ardim-kene.json",
+      "fields": {
+        "title": {
+          "original": "Makîneyî ma rê ardim kenê",
+          "translation": ""
+        },
+        "description": {
+          "original": "Yew hîkaye: makîneyê dorûverê ma, û çîyê ke tena merdimî şenê bikerê.",
+          "translation": ""
+        },
+        "items.q2.explanation": {
+          "original": "Makîneyî ardim kenê, labelê heskerdiş û pêşmelê merdiman ra yenê.",
+          "translation": ""
+        },
+        "items.q3.explanation": {
+          "original": "Verê ke ti xo ser o çîyêk vajî, maye, pî yan malimê xo ra bipers.",
+          "translation": ""
+        },
+        "items.q1.prompt": {
+          "original": "Kam odaya roşn keno?",
+          "translation": ""
+        },
+        "items.q2.prompt": {
+          "original": "Kam şeno to pêşmelê kero?",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/makineyi-bimusne": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/makineyi-bimusne.json",
+      "fields": {
+        "title": {
+          "original": "Makîneyî bimusne",
+          "translation": ""
+        },
+        "description": {
+          "original": "Ti malimê robotî yî: her resimî bierze koma raşte. Robot koman ra museno.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/nebat-awe-simeno": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/nebat-awe-simeno.json",
+      "fields": {
+        "title": {
+          "original": "Nebat awe şimeno",
+          "translation": ""
+        },
+        "description": {
+          "original": "Ceribnayîş: yew vilikêka sipîye rengê xo vurnena.",
+          "translation": ""
+        },
+        "items.q1.explanation": {
+          "original": "Nebat aweyî bin ra şono cor; reng zî aweyî de pîya şono.",
+          "translation": ""
+        },
+        "items.q1.prompt": {
+          "original": "Vilike çira kewe bîye?",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/nebat-u-ciwiyayis": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/nebat-u-ciwiyayis.json",
+      "fields": {
+        "title": {
+          "original": "Nebat û ciwîyayîş",
+          "translation": ""
+        },
+        "description": {
+          "original": "Çekuyan û resman çift ke.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/nimitiye-u-ewlehi": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/nimitiye-u-ewlehi.json",
+      "fields": {
+        "title": {
+          "original": "Nimitîye û ewlehî",
+          "translation": ""
+        },
+        "description": {
+          "original": "Daneyê xusûsî, vîdyoyê sexteyî û destûrê programan: ma senî xo pawenê?",
+          "translation": ""
+        },
+        "items.s1.explanation": {
+          "original": "Zekaya viraşteyî şena resim, veng û vîdyoyê sexteyî viraza. Verê parvekerdişî kontrol ke.",
+          "translation": ""
+        },
+        "items.s3.explanation": {
+          "original": "Destûr tena seba karo ke ti wazenî bide, dima reyna racne.",
+          "translation": ""
+        },
+        "items.s4.explanation": {
+          "original": "No yew esasê Destûra projeyî yo: daneyê domanan cîhazî ra nêvejîyenê.",
+          "translation": ""
+        },
+        "items.s2.prompt": {
+          "original": "Kamcîn agahî gereke nimite bimano?",
+          "translation": ""
+        },
+        "items.s4.prompt": {
+          "original": "Agirê Zanistê daneyê domanan kotî de verdano?",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/reng": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/reng.json",
+      "fields": {
+        "title": {
+          "original": "Rengî",
+          "translation": ""
+        },
+        "description": {
+          "original": "Rengê bingeyênî: wêneyê raştî ser o bitikne.",
+          "translation": ""
+        },
+        "items.c1.hint": {
+          "original": "🔴 sûr",
+          "translation": ""
+        },
+        "items.c3.hint": {
+          "original": "🔵 kewe",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/rengan-kom-ke": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/rengan-kom-ke.json",
+      "fields": {
+        "title": {
+          "original": "Sey makîneyî rengan kom ke",
+          "translation": ""
+        },
+        "description": {
+          "original": "Makîne nimûneyan vîneno: reng, teşe, veng. Ti zî çîyan goreyê rengê înan kom ke.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/reza-humaran": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/reza-humaran.json",
+      "fields": {
+        "title": {
+          "original": "Rêza hûmaran",
+          "translation": ""
+        },
+        "description": {
+          "original": "Hûmara ke yena bivîne. Rêze teqîb bike.",
+          "translation": ""
+        },
+        "items.s1.hint": {
+          "original": "Ferqê mabênê hûmaran bivîne.",
+          "translation": ""
+        },
+        "items.s2.hint": {
+          "original": "Ferqê mabênê hûmaran bivîne.",
+          "translation": ""
+        },
+        "items.s3.hint": {
+          "original": "Ferqê mabênê hûmaran bivîne.",
+          "translation": ""
+        },
+        "items.s4.hint": {
+          "original": "Ferqê mabênê hûmaran bivîne.",
+          "translation": ""
+        },
+        "items.s5.hint": {
+          "original": "Ferqê mabênê hûmaran bivîne.",
+          "translation": ""
+        },
+        "items.s6.hint": {
+          "original": "Ferqê mabênê hûmaran bivîne.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/rosni-dano-yan-ne": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/rosni-dano-yan-ne.json",
+      "fields": {
+        "title": {
+          "original": "Roşnî dano yan ne?",
+          "translation": ""
+        },
+        "description": {
+          "original": "Tayê çîyî roşnî danê, tayê nêdanê. Her çîyî bierze selika ci.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/saya-sure": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/saya-sure.json",
+      "fields": {
+        "title": {
+          "original": "Saya Sûre",
+          "translation": ""
+        },
+        "description": {
+          "original": "Yew hîkaya kilme û di persî.",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/siye-seni-virazina": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/siye-seni-virazina.json",
+      "fields": {
+        "title": {
+          "original": "Sîye senî virazîyena?",
+          "translation": ""
+        },
+        "description": {
+          "original": "Ceribnayîş bi fener û kayêk: roşnî û sîye.",
+          "translation": ""
+        },
+        "items.q1.explanation": {
+          "original": "Roşnî raşt şona. Çîyo ke verê ci de yo, ae gêno û peyê xo de sîye virazeno.",
+          "translation": ""
+        },
+        "items.q1.prompt": {
+          "original": "Sîye çira virazîyena?",
+          "translation": ""
+        },
+        "items.q2.prompt": {
+          "original": "Fener nizdîyê kay bi. Sîye se bena?",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/vurnayise-madeyi": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/vurnayise-madeyi.json",
+      "fields": {
+        "title": {
+          "original": "Vurnayîşê madeyî",
+          "translation": ""
+        },
+        "description": {
+          "original": "Vurnayîşo fizîkî yan kîmyayî? Bifikire û cewab bide.",
+          "translation": ""
+        },
+        "items.s1.explanation": {
+          "original": "Wexto ke dar vêşeno, wele û dû virazîyenê: made vurîyayo.",
+          "translation": ""
+        },
+        "items.s2.explanation": {
+          "original": "Ena vurnayîşêko fizîkî yo: sole hema uca de yo.",
+          "translation": ""
+        },
+        "items.s3.explanation": {
+          "original": "Nê hîrê çîyî pîya adir virazenê. Eke yew kêm bo, adir hewl beno.",
+          "translation": ""
+        },
+        "items.s1.prompt": {
+          "original": "Kamcîn vurnayîş madeyêka newîye virazeno?",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/zekaya-virasteyi-seni-fikiriyena": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/zekaya-virasteyi-seni-fikiriyena.json",
+      "fields": {
+        "title": {
+          "original": "Zekaya viraşteyî senî fikirîyena?",
+          "translation": ""
+        },
+        "description": {
+          "original": "Yew hîkaye: makîneyî senî musenê, çira xeletî kenê û çira daneyê ma nimite yê.",
+          "translation": ""
+        },
+        "items.q1.explanation": {
+          "original": "Nimûneyan daneyan de vînena. Bê nimûne, nêşena bimuso.",
+          "translation": ""
+        },
+        "items.q2.explanation": {
+          "original": "Daneyê yewalî netîceyê xeletî danê. Nimûneyê zafî û cîyayî lazim ê.",
+          "translation": ""
+        },
+        "items.q3.explanation": {
+          "original": "Zekaya viraşteyî şena xelet bo. Kontrolkerdiş aqil o.",
+          "translation": ""
+        },
+        "items.q4.explanation": {
+          "original": "Daneyê xusûsî nimite yê. Verê cû maye, pî yan malimê xo ra bipers.",
+          "translation": ""
+        },
+        "items.q1.prompt": {
+          "original": "Zekaya viraşteyî senî musena?",
+          "translation": ""
+        },
+        "items.q3.prompt": {
+          "original": "Zekaya viraşteyî cewabêk dana. Ti se kenî?",
+          "translation": ""
+        }
+      }
+    },
+    "ku-zazaki/zor-veng-u-rosni": {
+      "language": "ku-zazaki",
+      "file": "content/lessons/ku-zazaki/zor-veng-u-rosni.json",
+      "fields": {
+        "title": {
+          "original": "Zor, veng û roşnî",
+          "translation": ""
+        },
+        "description": {
+          "original": "Persê mantiqî: hereket, veng û roşnî.",
+          "translation": ""
+        },
+        "items.s1.explanation": {
+          "original": "Roşnî veng ra zaf lezabêrî ya: saniye de nizdîyê 300 000 km, veng tena nizdîyê 340 m.",
+          "translation": ""
+        },
+        "items.s2.explanation": {
+          "original": "Veng bi lerzayîşê madeyî şono. Veyveyîye de made çin o, coka veng nêaseno.",
+          "translation": ""
+        },
+        "items.s3.explanation": {
+          "original": "Yew zoro ke verê herekete de yo, leza topî kêm keno.",
+          "translation": ""
+        },
+        "items.s1.prompt": {
+          "original": "Vilçike yena. Ma verê cû çi hîs kenê?",
+          "translation": ""
+        }
+      }
+    },
+    "ku-kurmanji/reng": {
+      "language": "ku-kurmanji",
+      "file": "content/lessons/ku-kurmanji/reng.json",
+      "fields": {
+        "items.c1.prompt": {
+          "original": "sûr",
+          "translation": ""
+        },
+        "items.c3.prompt": {
+          "original": "kewe",
+          "translation": ""
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+KurdishHunspell: spelling dictionaries for Sorani (ckb) and Kurmanji (kmr)
+===========================================================================
+
+What this is
+  Hunspell spelling dictionaries (an affix file .aff and a word list .dic for each language)
+  made by volunteers. The translator's workbench uses them to point at words it does not
+  recognise. They can be wrong or incomplete; the translator decides.
+
+Source
+  https://github.com/sinaahmadi/KurdishHunspell
+  Commit 88131d6878ef7fa3ee114aa554adc385ff85b44c (5 January 2026, "update Readme"),
+  read on 22 November 2026.
+
+Authors and copyright (from the header of each file)
+  ckb/ckb-Arab.aff and .dic   Copyright 2020-2025 Sina Ahmadi
+  kmr/kmr-Latn.aff and .dic   Copyright 2022 Sina Ahmadi
+  (The Zazaki dictionary of the same repository, by Veysel Yildizhan and Sina Ahmadi, is not
+  part of this school: it was measured and not shipped; see docs/DECISIONS.md #66.)
+
+Licence
+  Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+  https://creativecommons.org/licenses/by-sa/4.0/
+  The licence text of the upstream repository is in LICENSE.txt, unchanged. Each .aff file also
+  states "This work is licensed under a Creative Commons Attribution-ShareAlike 4.0
+  International License." in its header.
+
+Changes
+  None. The four dictionary files and LICENSE.txt are byte-for-byte copies of the files at the
+  commit above. SHA-256:
+  c97a85221414ca3910607b3c0622ad2c3709a7fceee630abeb4f2320e98bf820  ckb/ckb-Arab.aff
+  7120832507bbf2730525348a331a3245bf867f5d3db5ecbdd430b4c1120d47be  ckb/ckb-Arab.dic
+  cbb36a8d58182c24114316cdb74014ce15610cda76bd64239486e41b822ae87c  kmr/kmr-Latn.aff
+  5ddce75891052a63885ebba3183756aece9835b18580bc1edcdfdb87d9192b5e  kmr/kmr-Latn.dic
+  e23fd65bf591c2b310047dd9f53ab44d9f833e50a8f68d43b2b876098277d82d  LICENSE.txt
+
+How the school uses them
+  The files are served from this school's own address and read only after a translator opens a
+  translation project whose target language has a dictionary here. Nothing is sent anywhere.
+  The reader is Hunspell, compiled to WebAssembly by the npm package hunspell-asm (MIT); see
+  docs/DECISIONS.md #66 for Hunspell's own licence and how it is used.
+
+Please cite, if you use these dictionaries in research
+  Ahmadi, S. (2021). Hunspell for Sorani Kurdish Spell Checking and Morphological Analysis.
+  arXiv:2109.06374. Ahmadi, S. (2021). A Formal Description of Sorani Kurdish Morphology.
+  arXiv:2109.03942.

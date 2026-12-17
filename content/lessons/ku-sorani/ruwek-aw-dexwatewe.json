@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "1.0",
+  "id": "ruwek-aw-dexwatewe",
+  "language": "ku-sorani",
+  "level": 2,
+  "type": "steps",
+  "subject": "biology",
+  "title": "ڕووەک ئاو دەخواتەوە",
+  "description": "تاقیکردنەوە: گوڵێکی سپی ڕەنگ دەگۆڕێت.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "ڕووەک ئاو دەخواتەوە",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "پەرداخێک پڕ بکە لە ئاو.",
+          "emoji": "🥛",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "ڕووەک ئاو دەخواتەوە",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "چەند دڵۆپێک ڕەنگی خواردنی شین تێبکە.",
+          "emoji": "💧",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "ڕووەک ئاو دەخواتەوە",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "گوڵێکی سپی بخە ناو ئاوەکە.",
+          "emoji": "🌸",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": {
+        "text": "ڕووەک ئاو دەخواتەوە",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "ڕۆژی دواتر: پەڕەکانی گوڵەکە شین بوون!",
+          "emoji": "🔵",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": {
+        "text": "ڕووەک ئاو دەخواتەوە",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "ڕووەک بە بۆرییە باریکەکانی ناو قەدەکەی ئاو دەخواتەوە.",
+          "emoji": "🌿",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "بۆچی گوڵەکە شین بوو؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "ئاوەکە لەگەڵ ڕەنگەکەی سەرکەوت",
+          "emoji": "💧",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "ئاسمان شینە",
+          "emoji": "🌌",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "گوڵەکە سارد بوو",
+          "emoji": "❄️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "ڕووەک ئاو لە خوارەوە بۆ سەرەوە ڕادەکێشێت؛ ڕەنگەکەش لەگەڵ ئاوەکە دەڕوات."
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "ڕووەک بە کام بەشەکانی ئاو وەردەگرێت؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "ڕەگ و قەد",
+          "emoji": "🌿",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "تەنها گوڵ",
+          "emoji": "🌸",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "تەنها گەڵا",
+          "emoji": "🍃",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    }
+  ]
+}

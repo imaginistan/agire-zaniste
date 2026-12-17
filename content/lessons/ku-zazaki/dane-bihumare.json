@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0",
+  "id": "dane-bihumare",
+  "language": "ku-zazaki",
+  "level": 2,
+  "type": "logic",
+  "subject": "ai",
+  "title": "Dane çi ya?",
+  "description": "Dane agahîyê ke ma kom kenê, humarenê û rêz kenê. Makîneyî daneyan ra musenê.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "🍎🍎🍎 🍌🍌 — kamcî zafêr ê?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Sa",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Mûz",
+          "emoji": "🍌",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Eynî yê",
+          "emoji": "⚖️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "Ma 10 domanan ra pers kerd: 6 kesî kutikan, 4 kesî pisîngan hes kenê. Kamcî zafêr yeno heskerdiş?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Kutik",
+          "emoji": "🐶",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Pisîng",
+          "emoji": "🐱",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Eynî yê",
+          "emoji": "⚖️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "6 4 ra girdêr o. No dane yo: ma pers kerd, ma humart, ma kom kerd."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "Dane çi ya?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Agahîyê ke ma kom kenê û humarenê",
+          "emoji": "📊",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Yew meywe",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Nameyê yew robotî",
+          "emoji": "🤖",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "Seba ke makîne pisîngan nas bikero, çi lazim o?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Zaf resmê cîyayî yê pisîngan",
+          "emoji": "🐱",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Tena yew resim",
+          "emoji": "1️⃣",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Çîyêk",
+          "emoji": "❌",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Makîne zaf nimûneyanê cîyayan ra museno. Daneyê kêmî xeletî ardenê."
+    }
+  ]
+}

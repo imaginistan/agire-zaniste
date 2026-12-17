@@ -1,0 +1,36 @@
+{
+  "language": "ku-kurmanji",
+  "levels": {
+    "1": {
+      "title": "Destpêk",
+      "lessonIds": [
+        "reng",
+        "hejmar"
+      ],
+      "cefr": {
+        "targetCode": "pre-A1",
+        "provisional": true
+      }
+    },
+    "2": {
+      "title": "Çîrok",
+      "lessonIds": [
+        "seva-sor"
+      ],
+      "cefr": {
+        "targetCode": "A1",
+        "provisional": true
+      }
+    },
+    "3": {
+      "title": "Mantiq",
+      "lessonIds": [
+        "reza-hejmaran"
+      ],
+      "cefr": {
+        "targetCode": "A2",
+        "provisional": true
+      }
+    }
+  }
+}

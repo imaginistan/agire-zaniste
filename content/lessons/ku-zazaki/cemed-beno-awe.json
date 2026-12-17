@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "1.0",
+  "id": "cemed-beno-awe",
+  "language": "ku-zazaki",
+  "level": 2,
+  "type": "steps",
+  "subject": "chemistry",
+  "title": "Cemed beno awe",
+  "description": "Ceribnayîş: cemed beno awe, awe beno buxar.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "Cemed beno awe",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Yew parçe cemed bierze qedeh.",
+          "emoji": "🧊",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "Cemed beno awe",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Qedehî bierze ver rojî.",
+          "emoji": "🌞",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "Cemed beno awe",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Cemed beno awe: huşk ra beno şil.",
+          "emoji": "💧",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": {
+        "text": "Cemed beno awe",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Yew pîl aweyî kelneno: awe beno buxar, şil ra beno gaz. Nizdî mebe!",
+          "emoji": "♨️",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": {
+        "text": "Cemed beno awe",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Buxar cam ser o serd beno û reyna beno çirike.",
+          "emoji": "💧",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "Cemed çira bi awe?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Germ bi",
+          "emoji": "🌞",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Serd bi",
+          "emoji": "❄️",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Tarî bi",
+          "emoji": "🌙",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Germîye cemedî kena awe: made halê huşkî ra derbasê halê şilî beno."
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "Awe kelena. Ci ra çi vejîyeno?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Buxar (gaz)",
+          "emoji": "♨️",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Kemer",
+          "emoji": "🪨",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Cemed",
+          "emoji": "🧊",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    }
+  ]
+}

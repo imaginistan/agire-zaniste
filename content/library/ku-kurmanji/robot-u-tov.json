@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0",
+  "id": "robot-u-tov",
+  "language": "ku-kurmanji",
+  "level": 2,
+  "kind": "comic",
+  "title": "Robot û tov",
+  "description": "Azad û robot bi algorîtmayekê tovekî diçînin.",
+  "cover": "🤖",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "pages": [
+    {
+      "panels": [
+        {
+          "scene": [
+            "👦",
+            "🤖"
+          ],
+          "speaker": "Azad",
+          "text": "Robot, em tovekî biçînin?"
+        },
+        {
+          "scene": [
+            "🤖"
+          ],
+          "speaker": "Robot",
+          "text": "Erê! Gavên xwe ji min re bibêje."
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "👦",
+            "🌰"
+          ],
+          "speaker": "Azad",
+          "text": "Gav 1: Tov bixe nav axê."
+        },
+        {
+          "scene": [
+            "🤖",
+            "🌰"
+          ],
+          "speaker": "Robot",
+          "text": "Kir! Tov di axê de ye."
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "👦",
+            "💧"
+          ],
+          "speaker": "Azad",
+          "text": "Gav 2: Avê bide. Gav 3: Bihêle roj lê bide."
+        },
+        {
+          "scene": [
+            "🤖",
+            "💧",
+            "🌞"
+          ],
+          "speaker": "Robot",
+          "text": "Av û roj… temam!"
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "🌱"
+          ],
+          "text": "Çend roj derbas dibin…"
+        },
+        {
+          "scene": [
+            "👦",
+            "🤖",
+            "🌱"
+          ],
+          "speaker": "Azad",
+          "text": "Binêre! Şitil şîn bû. Algorîtmaya me kar kir!"
+        }
+      ]
+    }
+  ]
+}

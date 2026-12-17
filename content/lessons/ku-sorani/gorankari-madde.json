@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.0",
+  "id": "gorankari-madde",
+  "language": "ku-sorani",
+  "level": 3,
+  "type": "logic",
+  "subject": "chemistry",
+  "title": "گۆڕانکارییەکانی ماددە",
+  "description": "گۆڕانی فیزیکی یان کیمیایی؟ بیر بکەرەوە و وەڵام بدەرەوە.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "کام گۆڕان ماددەیەکی نوێ دروست دەکات (گۆڕانی کیمیایی)؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "سووتانی دار",
+          "emoji": "🔥",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "توانەوەی سەهۆڵ",
+          "emoji": "🧊",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "شکانی شووشە",
+          "emoji": "🪟",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "کاتێک دار دەسووتێت، خۆڵەمێش و دووکەڵ دروست دەبن: ماددەکە گۆڕاوە. سەهۆڵ و شووشە تەنها شێوە یان دۆخیان دەگۆڕێت."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "خوێ لە ئاودا تواوە. دەتوانین دیسان بیگرینەوە؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "بەڵێ، کاتێک ئاوەکە دەبێتە هەڵم خوێکە دەمێنێتەوە",
+          "emoji": "🧂",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "نەخێر، خوێکە ون بوو",
+          "emoji": "❌",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "تەنها بە موگناتیس",
+          "emoji": "🧲",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "توانەوە گۆڕانێکی فیزیکییە: خوێکە هێشتا لەوێیە."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "ئاسن ماوەیەکی زۆر لەبەر باران و هەوادا دەمێنێتەوە. چی ڕوودەدات؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "ژەنگ دەگرێت",
+          "emoji": "🟤",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "دەبێتە ئاڵتوون",
+          "emoji": "🟡",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "دەبێتە ئاو",
+          "emoji": "💧",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "ئاسن لەگەڵ ئۆکسجین و ئاو دەبێتە ژەنگ: گۆڕانێکی کیمیایی."
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "ئاگر چی پێویستە؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "سووتەمەنی، ئۆکسجین و گەرمی",
+          "emoji": "🔥",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "تەنها ئاو",
+          "emoji": "💧",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "تەنها ڕووناکی",
+          "emoji": "💡",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "ئەم سێ شتە پێکەوە ئاگر دروست دەکەن. یەکێکیان کەم بێت، ئاگرەکە دەکوژێتەوە."
+    }
+  ]
+}

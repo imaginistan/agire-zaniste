@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.0",
+  "id": "hez-deng-u-ronahi",
+  "language": "ku-kurmanji",
+  "level": 3,
+  "type": "logic",
+  "subject": "physics",
+  "title": "Hêz, deng û ronahî",
+  "description": "Pirsên mantiqê li ser tevger, deng û ronahiyê.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "Birûsk dibiriqe. Em pêşî çi distînin?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Ronahiyê",
+          "emoji": "⚡",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Dengê",
+          "emoji": "🔊",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Herdu bi hev re",
+          "emoji": "🔁",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Ronahî ji deng gelek bileztir e: nêzîkî 300 000 km di saniyeyê de, deng tenê nêzîkî 340 m di saniyeyê de. $c \\approx 3 \\cdot 10^{8}\\ \\mathrm{m/s}$, $v \\approx 340\\ \\mathrm{m/s}$"
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "Deng li ku nikare biçe?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Valahiya fezayê",
+          "emoji": "🌌",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Hewa",
+          "emoji": "🎈",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Av",
+          "emoji": "💧",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Deng bi lerizîna maddeyê diçe. Li valahiyê madde tune, loma deng nayê bihîstin."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "Gog li ser erdê hêdî hêdî disekine. Çima?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Erd û hewa wê hêdî dikin",
+          "emoji": "⚽",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Gog diweste",
+          "emoji": "😴",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Gog ditirse",
+          "emoji": "😨",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Hêzeke li dijî tevgerê ya erd û hewayê leza gogê kêm dike. $$F = m \\cdot a$$"
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "Mexnatîs kîjan tiştî dikişîne?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Bizmarê hesin",
+          "emoji": "🔩",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Kaxez",
+          "emoji": "📄",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Dar",
+          "emoji": "🪵",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Mexnatîs hesin û hin metalên din dikişîne, ne kaxez û dar."
+    }
+  ]
+}

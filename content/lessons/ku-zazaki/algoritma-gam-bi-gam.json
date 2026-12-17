@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "1.0",
+  "id": "algoritma-gam-bi-gam",
+  "language": "ku-zazaki",
+  "level": 2,
+  "type": "steps",
+  "subject": "ai",
+  "title": "Algorîtma: gam bi gam",
+  "description": "Robotî rê gamanê ronayîşê toximî rêz bi rêz vace.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "Algorîtma: gam bi gam",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Algorîtma rêzêka gaman a. Robot tena çiyo ke ma vanê, ey keno.",
+          "emoji": "🤖",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "Algorîtma: gam bi gam",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Gama 1: Toximî bierze hard.",
+          "emoji": "🌰",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "Algorîtma: gam bi gam",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Gama 2: Awe bide.",
+          "emoji": "💧",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": {
+        "text": "Algorîtma: gam bi gam",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Gama 3: Bierze ver rojî.",
+          "emoji": "🌞",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": {
+        "text": "Algorîtma: gam bi gam",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Gama 4: Vinde. Şitil veciyeno!",
+          "emoji": "🌱",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "Kamcîn gam verê yeno?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Toximî bierze hard",
+          "emoji": "🌰",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Awe bide",
+          "emoji": "💧",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Vinde",
+          "emoji": "⏳",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Bê toxim, awe çîyêk nêvejeno. Rêza gaman muhîm a."
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "Robot gama «awe bide» xo vîr kerde. Se beno?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Şitil nêveciyeno",
+          "emoji": "🍂",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Şitil lez veciyeno",
+          "emoji": "🌱",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Robot firreno",
+          "emoji": "🕊️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Algorîtma gereke temam bo: yew gama kêmî netîceyî vurneno."
+    },
+    {
+      "id": "q3",
+      "prompt": {
+        "text": "Algorîtma çi ya?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Rêzêka gamanê raştan",
+          "emoji": "🪜",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Yew meywe",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Nameyê yew robotî",
+          "emoji": "🤖",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    }
+  ]
+}

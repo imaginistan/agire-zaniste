@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0",
+  "id": "aligiri-u-heqperweri",
+  "language": "ku-zazaki",
+  "level": 3,
+  "type": "logic",
+  "subject": "ai",
+  "title": "Alîgirî û heqperwerî",
+  "description": "Zekaya viraşteyî şena heqperwer mebo eke daneyê aye kêm yan yewalî bê. Ma senî raşt kenê?",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "Yew program tena bi vengê pîlan perwerde bîyo. Vengê domanan rind fam nêkeno. Çira?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nimûneyê vengê domanan çin bî",
+          "emoji": "📊",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Domanî lez qisey kenê",
+          "emoji": "🏃",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Komputer qefelîya",
+          "emoji": "💻",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Çîyo ke daneyan de çin o, program rind nêmuseno."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "Yew programê açarnayîşî Kirmanckî rind nêzano. Çareyo tewr rind çi yo?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Zaf nuşte û vengê Kirmanckî yê rindî dekerê",
+          "emoji": "📚",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Kirmanckî menusê",
+          "emoji": "❌",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Programî bişikne",
+          "emoji": "🔨",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Coka Agirê Zanistê ferheng û vengê Kurdkî bi lîsansa azade kom keno."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "Heqperwerî tîya çi mana dana?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Program her kesî de eynî tevgêreno",
+          "emoji": "⚖️",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Program her tim raşt o",
+          "emoji": "✅",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Tena pîlî ey şuxulnenê",
+          "emoji": "👨",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "Kam berpirsiyar o ke zekaya viraşteyî heqperwer bo?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Merdimê ke ae virazenê û şuxulnenê",
+          "emoji": "🧑‍🤝‍🧑",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Tena komputer",
+          "emoji": "💻",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Kes",
+          "emoji": "❌",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Makîneyî bi xo qerar nêdanê ke çi heqperwer o: merdimî danê."
+    }
+  ]
+}

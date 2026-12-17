@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "1.0",
+  "id": "rengekan-kombikewe",
+  "language": "ku-sorani",
+  "level": 1,
+  "type": "sort",
+  "subject": "ai",
+  "title": "وەک ئامێرێک ڕەنگەکان کۆبکەوە",
+  "description": "ئامێر نموونەکان دەبینێت: ڕەنگ، شێوە، دەنگ. تۆش شتەکان بەپێی ڕەنگیان کۆبکەوە.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "groups": [
+    {
+      "id": "sur",
+      "label": "سوور",
+      "emoji": "🔴"
+    },
+    {
+      "id": "sewz",
+      "label": "سەوز",
+      "emoji": "🟢"
+    }
+  ],
+  "items": [
+    {
+      "id": "sew",
+      "prompt": {
+        "text": "سێو",
+        "emoji": "🍎",
+        "audioUrl": null
+      },
+      "group": "sur"
+    },
+    {
+      "id": "temate",
+      "prompt": {
+        "text": "تەماتە",
+        "emoji": "🍅",
+        "audioUrl": null
+      },
+      "group": "sur"
+    },
+    {
+      "id": "agir",
+      "prompt": {
+        "text": "ئاگر",
+        "emoji": "🔥",
+        "audioUrl": null
+      },
+      "group": "sur"
+    },
+    {
+      "id": "dar",
+      "prompt": {
+        "text": "دار",
+        "emoji": "🌳",
+        "audioUrl": null
+      },
+      "group": "sewz"
+    },
+    {
+      "id": "gela",
+      "prompt": {
+        "text": "گەڵا",
+        "emoji": "🍃",
+        "audioUrl": null
+      },
+      "group": "sewz"
+    },
+    {
+      "id": "nemam",
+      "prompt": {
+        "text": "نەمام",
+        "emoji": "🌱",
+        "audioUrl": null
+      },
+      "group": "sewz"
+    }
+  ]
+}

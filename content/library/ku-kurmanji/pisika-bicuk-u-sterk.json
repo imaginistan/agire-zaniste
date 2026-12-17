@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0",
+  "id": "pisika-bicuk-u-sterk",
+  "language": "ku-kurmanji",
+  "level": 1,
+  "kind": "tale",
+  "title": "Pisîka biçûk û stêrk",
+  "description": "Pisîkeke biçûk dixwaze stêrkekê bigire.",
+  "cover": "🐱",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "pages": [
+    {
+      "panels": [
+        {
+          "scene": [
+            "🏠",
+            "🐱"
+          ],
+          "text": "Pisîkeke biçûk li xanî dijî. Navê wê Belek e."
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "🌙",
+            "⭐"
+          ],
+          "text": "Şev e. Heyv û stêrk di ezmên de dibiriqin."
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "🐱",
+            "⛰️",
+            "⭐"
+          ],
+          "text": "Pisîk hildikişe çiya. Ew dixwaze stêrkekê bigire."
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "🌧️",
+            "🐱"
+          ],
+          "text": "Baran dibare. Pisîk şil dibe û vedigere xanî."
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "👧",
+            "🐱",
+            "🥛"
+          ],
+          "text": "Keç şîr dide pisîkê. «Stêrk dûr in, lê tu li vir î.»"
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "🐱",
+            "⭐"
+          ],
+          "text": "Pisîk di xewê de stêrkan dibîne. Şev baş, Belek!"
+        }
+      ]
+    }
+  ]
+}

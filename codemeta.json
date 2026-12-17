@@ -1,0 +1,53 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Agirê Zanistê",
+  "description": "Open-source, decentralised digital school and gamified AI education platform, started for Kurdish children (ages 3–15) and open to every stateless or endangered language community.",
+  "codeRepository": "https://github.com/kayaesatt-byte/agire-zaniste",
+  "license": "https://spdx.org/licenses/AGPL-3.0-or-later",
+  "version": "0.1.0",
+  "dateCreated": "2026-11-01",
+  "programmingLanguage": [
+    "TypeScript",
+    "JavaScript"
+  ],
+  "runtimePlatform": "Node.js >= 20.9",
+  "applicationCategory": "Education",
+  "keywords": [
+    "education",
+    "endangered languages",
+    "Kurdish",
+    "Open Badges",
+    "PWA"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Esat",
+      "familyName": "Kaya",
+      "@id": "https://orcid.org/0009-0003-4224-7546"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Ahmet",
+      "familyName": "Argiş",
+      "@id": "https://orcid.org/0009-0000-3271-1382"
+    }
+  ],
+  "maintainer": [
+    {
+      "@type": "Person",
+      "givenName": "Esat",
+      "familyName": "Kaya",
+      "@id": "https://orcid.org/0009-0003-4224-7546"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Ahmet",
+      "familyName": "Argiş",
+      "@id": "https://orcid.org/0009-0000-3271-1382"
+    }
+  ],
+  "developmentStatus": "active",
+  "isAccessibleForFree": true
+}

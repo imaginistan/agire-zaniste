@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "1.0",
+  "id": "fixture-ewra-picuk",
+  "language": "ku-kurmanji",
+  "level": 1,
+  "kind": "tale",
+  "title": "Ewra piçûk (fixture)",
+  "description": "Pirtûkeke çêkirî, tenê ji bo ceribandinên navnîşan (fixture).",
+  "cover": "☁️",
+  "contributor": {
+    "name": "Berfin",
+    "attribution": "pseudonym",
+    "role": "Translation of a test fixture"
+  },
+  "provenance": {
+    "work": {
+      "title": "The Little Cloud (invented test fixture)",
+      "creators": [
+        {
+          "name": "Example Author",
+          "role": "author"
+        },
+        {
+          "name": "Example Illustrator",
+          "role": "illustrator"
+        },
+        {
+          "name": "Berfin",
+          "role": "translator",
+          "penName": true
+        }
+      ],
+      "source": {
+        "name": "Example Storybooks",
+        "url": "https://example.org/storybooks/little-cloud"
+      },
+      "licence": "CC-BY-4.0",
+      "retrieved": "2026-11-20",
+      "changes": [
+        "translated"
+      ],
+      "language": "en",
+      "notices": [
+        "This story was first published by Example Storybooks (test fixture credit line, kept word for word)."
+      ]
+    },
+    "parts": [
+      {
+        "kind": "text",
+        "ref": "pages.2",
+        "title": "Four lines of an invented old poem",
+        "creators": [
+          {
+            "name": "A. Poet",
+            "role": "author"
+          }
+        ],
+        "source": {
+          "name": "Example Archive",
+          "url": "https://example.org/archive/poem"
+        },
+        "licence": "public-domain",
+        "retrieved": "2026-11-20",
+        "changes": [
+          "excerpted",
+          "translated"
+        ],
+        "changeNote": "four lines",
+        "publicDomain": {
+          "basis": "author-died",
+          "jurisdiction": "EU",
+          "deathYear": 1920
+        }
+      }
+    ]
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-22",
+  "needsReview": true,
+  "pages": [
+    {
+      "panels": [
+        {
+          "scene": [
+            "☁️"
+          ],
+          "text": "Ewreke piçûk li ezmên bû."
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "☁️",
+            "⭐"
+          ],
+          "text": "Roj got: silav, ewra piçûk!"
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "🌧️"
+          ],
+          "text": "Ewr giriya û baran barî."
+        }
+      ]
+    }
+  ]
+}

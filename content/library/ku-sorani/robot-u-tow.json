@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0",
+  "id": "robot-u-tow",
+  "language": "ku-sorani",
+  "level": 2,
+  "kind": "comic",
+  "title": "ڕۆبۆت و تۆو",
+  "description": "ئازاد و ڕۆبۆت بە ئەلگۆریتمێک تۆوێک دەچێنن.",
+  "cover": "🤖",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "pages": [
+    {
+      "panels": [
+        {
+          "scene": [
+            "👦",
+            "🤖"
+          ],
+          "speaker": "ئازاد",
+          "text": "ڕۆبۆت، تۆوێک بچێنین؟"
+        },
+        {
+          "scene": [
+            "🤖"
+          ],
+          "speaker": "ڕۆبۆت",
+          "text": "بەڵێ! هەنگاوەکانم پێ بڵێ."
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "👦",
+            "🌰"
+          ],
+          "speaker": "ئازاد",
+          "text": "هەنگاوی ١: تۆوەکە بخە ناو خاکەوە."
+        },
+        {
+          "scene": [
+            "🤖",
+            "🌰"
+          ],
+          "speaker": "ڕۆبۆت",
+          "text": "کرا! تۆوەکە لە ناو خاکدایە."
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "👦",
+            "💧"
+          ],
+          "speaker": "ئازاد",
+          "text": "هەنگاوی ٢: ئاوی بدە. هەنگاوی ٣: با خۆر لێی بدات."
+        },
+        {
+          "scene": [
+            "🤖",
+            "💧",
+            "🌞"
+          ],
+          "speaker": "ڕۆبۆت",
+          "text": "ئاو و خۆر… تەواو!"
+        }
+      ]
+    },
+    {
+      "panels": [
+        {
+          "scene": [
+            "🌱"
+          ],
+          "text": "چەند ڕۆژێک تێدەپەڕێت…"
+        },
+        {
+          "scene": [
+            "👦",
+            "🤖",
+            "🌱"
+          ],
+          "speaker": "ئازاد",
+          "text": "سەیر بکە! نەمامەکە ڕوا. ئەلگۆریتمەکەمان کاری کرد!"
+        }
+      ]
+    }
+  ]
+}

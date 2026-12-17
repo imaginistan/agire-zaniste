@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.0",
+  "id": "xane-u-roshnepekhatin",
+  "language": "ku-sorani",
+  "level": 3,
+  "type": "logic",
+  "subject": "biology",
+  "title": "خانە و ڕۆشنەپێکهاتن",
+  "description": "پرسیار دەربارەی یەکەی ژیان و خۆراکی ڕووەک.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "بچووکترین یەکەی زیندەوەران چییە؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "خانە",
+          "emoji": "🦠",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "بەرد",
+          "emoji": "🪨",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "دڵۆپ",
+          "emoji": "💧",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "هەموو زیندەوەران لە خانە پێکهاتوون؛ هەندێکیان تەنها یەک خانەن."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "ڕووەک لە ڕۆشنەپێکهاتندا چی بەکاردەهێنێت؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "ڕووناکیی خۆر، ئاو و دووەم ئۆکسیدی کاربۆن",
+          "emoji": "🌞",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "تەنها خاک",
+          "emoji": "🟫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "شیر و نان",
+          "emoji": "🍞",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "گەڵا سەوزەکان ڕووناکی وەردەگرن و ئاو و دووەم ئۆکسیدی کاربۆن دەکەن بە خۆراک."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "ڕۆشنەپێکهاتن چی دروست دەکات؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "شەکر (خۆراک) و ئۆکسجین",
+          "emoji": "🍃",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "بەرد",
+          "emoji": "🪨",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "دەنگ",
+          "emoji": "🔊",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "ڕووەک شەکر بۆ خۆی دروست دەکات و ئۆکسجین بۆ هەوا بەردەداتەوە، کە ئێمە هەناسەی پێ دەدەین."
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "بۆ بینینی خانەکان چی بەکاردەهێنین؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "مایکرۆسکۆپ",
+          "emoji": "🔬",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "تەلەسکۆپ",
+          "emoji": "🔭",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "موگناتیس",
+          "emoji": "🧲",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "خانەکان زۆر بچووکن؛ مایکرۆسکۆپ گەورەیان پیشان دەدات."
+    }
+  ]
+}

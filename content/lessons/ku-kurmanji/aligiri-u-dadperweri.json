@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0",
+  "id": "aligiri-u-dadperweri",
+  "language": "ku-kurmanji",
+  "level": 3,
+  "type": "logic",
+  "subject": "ai",
+  "title": "Alîgirî û dadperwerî",
+  "description": "Zekaya çêkirî dikare ne-dadperwer be eger daneyên wê kêm an yekalî bin. Em çawa vê sererast dikin?",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "Bernameyek tenê bi dengê mezinan hatiye perwerdekirin. Ew dengê zarokan baş fêm nake. Çima?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Mînakên dengê zarokan tune bûn",
+          "emoji": "📊",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Zarok bi lez diaxivin",
+          "emoji": "🏃",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Komputer westiya",
+          "emoji": "💻",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Ya ku di daneyan de tune be, bername wê baş fêr nabe."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "Bernameyek werger Kurdî baş nizane. Çareseriya herî baş çi ye?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Gelek nivîs û dengên Kurdî yên baş lê zêde bikin",
+          "emoji": "📚",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Kurdî nenivîsin",
+          "emoji": "❌",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Bernameyê bişkînin",
+          "emoji": "🔨",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Ji ber vê yekê Agirê Zanistê ferheng û dengên Kurdî bi lîsansa azad berhev dike."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "Dadperwerî li vir tê çi wateyê?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Bername bi her kesî re wekhev tevdigere",
+          "emoji": "⚖️",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Bername her tim rast e",
+          "emoji": "✅",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Tenê mezin wê bi kar tînin",
+          "emoji": "👨",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "Kî berpirsiyar e ku zekaya çêkirî dadperwer be?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Mirovên ku wê çêdikin û bi kar tînin",
+          "emoji": "🧑‍🤝‍🧑",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Tenê komputer",
+          "emoji": "💻",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Tu kes",
+          "emoji": "❌",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Makîne bi xwe biryarê nadin ka çi dadperwer e: mirov didin."
+    }
+  ]
+}

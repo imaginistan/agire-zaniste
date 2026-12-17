@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "1.0",
+  "id": "humar",
+  "language": "ku-zazaki",
+  "level": 1,
+  "type": "vocabulary",
+  "title": "Hûmarî 1–5",
+  "description": "Hûmaran bihûmarne: çend sayî estê?",
+  "cefrLevel": "pre-A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "n1",
+      "prompt": {
+        "text": "yew",
+        "emoji": "1️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "yew"
+    },
+    {
+      "id": "n2",
+      "prompt": {
+        "text": "di",
+        "emoji": "2️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "di"
+    },
+    {
+      "id": "n3",
+      "prompt": {
+        "text": "hirê",
+        "emoji": "3️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "hirê"
+    },
+    {
+      "id": "n4",
+      "prompt": {
+        "text": "çar",
+        "emoji": "4️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "çar"
+    },
+    {
+      "id": "n5",
+      "prompt": {
+        "text": "panc",
+        "emoji": "5️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎🍎🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "panc"
+    }
+  ]
+}

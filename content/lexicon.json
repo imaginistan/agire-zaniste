@@ -1,0 +1,1429 @@
+{
+  "schemaVersion": "1.0",
+  "license": "CC-BY-SA-4.0",
+  "needsReview": true,
+  "note": "Seed vocabulary drafted by the project; every word needs review by a native speaker of each variety before it is treated as authoritative. Missing entries mean 'not yet known', never 'no word exists'. Concepts with \"needsExpert\" list the varieties whose word is a draft technical term that both a native speaker and a subject expert must confirm. Turkish (tr) and English (en) words started as the short glosses shown to Turkish and English interfaces; they are learnable words now and need the same review.",
+  "categories": [
+    {
+      "id": "colours",
+      "emoji": "🔴",
+      "labels": {
+        "ku-kurmanji": "Reng",
+        "ku-sorani": "ڕەنگەکان",
+        "ku-zazaki": "Reng",
+        "ar": "الألوان",
+        "fa": "رنگ‌ها"
+      },
+      "subject": "language"
+    },
+    {
+      "id": "numbers",
+      "emoji": "🔢",
+      "labels": {
+        "ku-kurmanji": "Hejmar",
+        "ku-sorani": "ژمارەکان",
+        "ku-zazaki": "Amorî",
+        "ar": "الأعداد",
+        "fa": "عددها"
+      },
+      "subject": "math"
+    },
+    {
+      "id": "animals",
+      "emoji": "🐾",
+      "labels": {
+        "ku-kurmanji": "Heywan",
+        "ku-sorani": "ئاژەڵەکان",
+        "ku-zazaki": "Heywanî",
+        "ar": "الحيوانات",
+        "fa": "حیوانات"
+      },
+      "subject": "nature"
+    },
+    {
+      "id": "food",
+      "emoji": "🍎",
+      "labels": {
+        "ku-kurmanji": "Xwarin û fêkî",
+        "ku-sorani": "خواردن و میوە",
+        "ku-zazaki": "Werd û meywe",
+        "ar": "الطعام والفواكه",
+        "fa": "خوراکی و میوه"
+      },
+      "subject": "language"
+    },
+    {
+      "id": "family",
+      "emoji": "👩",
+      "labels": {
+        "ku-kurmanji": "Malbat",
+        "ku-sorani": "خێزان",
+        "ku-zazaki": "Keye",
+        "ar": "العائلة",
+        "fa": "خانواده"
+      },
+      "subject": "language"
+    },
+    {
+      "id": "body",
+      "emoji": "✋",
+      "labels": {
+        "ku-kurmanji": "Laş",
+        "ku-sorani": "لەش",
+        "ku-zazaki": "Beden",
+        "ar": "الجسم",
+        "fa": "بدن"
+      },
+      "subject": "biology"
+    },
+    {
+      "id": "nature",
+      "emoji": "🌳",
+      "labels": {
+        "ku-kurmanji": "Xweza",
+        "ku-sorani": "سروشت",
+        "ku-zazaki": "Xoza",
+        "ar": "الطبيعة",
+        "fa": "طبیعت"
+      },
+      "subject": "nature"
+    },
+    {
+      "id": "objects",
+      "emoji": "📖",
+      "labels": {
+        "ku-kurmanji": "Tişt",
+        "ku-sorani": "شتەکان",
+        "ku-zazaki": "Çîyî",
+        "ar": "الأشياء",
+        "fa": "اشیا"
+      },
+      "subject": "language"
+    },
+    {
+      "id": "matter",
+      "emoji": "🧊",
+      "labels": {
+        "ku-kurmanji": "Madde û rewşên wê",
+        "ku-sorani": "ماددە و دۆخەکانی",
+        "ku-zazaki": "Made",
+        "ar": "المادة وحالاتها",
+        "fa": "ماده و حالت‌های آن"
+      },
+      "subject": "chemistry"
+    },
+    {
+      "id": "energy",
+      "emoji": "🔦",
+      "labels": {
+        "ku-kurmanji": "Ronahî, deng û hêz",
+        "ku-sorani": "ڕووناکی، دەنگ و هێز",
+        "ku-zazaki": "Roşnî û veng",
+        "ar": "الضوء والصوت والقوة",
+        "fa": "نور، صدا و نیرو"
+      },
+      "subject": "physics"
+    },
+    {
+      "id": "life",
+      "emoji": "🍃",
+      "labels": {
+        "ku-kurmanji": "Jiyan û riwek",
+        "ku-sorani": "ژیان و ڕووەک",
+        "ku-zazaki": "Ciwîyayîş",
+        "ar": "الحياة والنبات",
+        "fa": "زندگی و گیاه"
+      },
+      "subject": "biology"
+    },
+    {
+      "id": "ai",
+      "emoji": "🤖",
+      "labels": {
+        "ku-kurmanji": "Zekaya çêkirî",
+        "ku-sorani": "زیرەکیی دەستکرد",
+        "ku-zazaki": "Zekaya viraşteyî",
+        "ar": "الذكاء الاصطناعي",
+        "fa": "هوش مصنوعی"
+      },
+      "subject": "ai"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "red",
+      "category": "colours",
+      "emoji": "🔴",
+      "words": {
+        "ku-kurmanji": "sor",
+        "ku-sorani": "سوور",
+        "ku-zazaki": "sur",
+        "ar": "أحمر",
+        "fa": "قرمز",
+        "en": "red",
+        "tr": "kırmızı"
+      }
+    },
+    {
+      "id": "green",
+      "category": "colours",
+      "emoji": "🟢",
+      "words": {
+        "ku-kurmanji": "kesk",
+        "ku-sorani": "سەوز",
+        "ku-zazaki": "kesk",
+        "ar": "أخضر",
+        "fa": "سبز",
+        "en": "green",
+        "tr": "yeşil"
+      }
+    },
+    {
+      "id": "blue",
+      "category": "colours",
+      "emoji": "🔵",
+      "words": {
+        "ku-kurmanji": "şîn",
+        "ku-sorani": "شین",
+        "ku-zazaki": "şîn",
+        "ar": "أزرق",
+        "fa": "آبی",
+        "en": "blue",
+        "tr": "mavi"
+      }
+    },
+    {
+      "id": "yellow",
+      "category": "colours",
+      "emoji": "🟡",
+      "words": {
+        "ku-kurmanji": "zer",
+        "ku-sorani": "زەرد",
+        "ku-zazaki": "zerd",
+        "ar": "أصفر",
+        "fa": "زرد",
+        "en": "yellow",
+        "tr": "sarı"
+      }
+    },
+    {
+      "id": "black",
+      "category": "colours",
+      "emoji": "⚫",
+      "words": {
+        "ku-kurmanji": "reş",
+        "ku-sorani": "ڕەش",
+        "ku-zazaki": "sîya",
+        "ar": "أسود",
+        "fa": "سیاه",
+        "en": "black",
+        "tr": "siyah"
+      }
+    },
+    {
+      "id": "white",
+      "category": "colours",
+      "emoji": "⚪",
+      "words": {
+        "ku-kurmanji": "spî",
+        "ku-sorani": "سپی",
+        "ku-zazaki": "sipî",
+        "ar": "أبيض",
+        "fa": "سفید",
+        "en": "white",
+        "tr": "beyaz"
+      }
+    },
+    {
+      "id": "orange",
+      "category": "colours",
+      "emoji": "🟠",
+      "words": {
+        "ku-kurmanji": "porteqalî",
+        "ku-sorani": "پرتەقاڵی",
+        "ar": "برتقالي",
+        "fa": "نارنجی",
+        "en": "orange (colour)",
+        "tr": "turuncu"
+      }
+    },
+    {
+      "id": "purple",
+      "category": "colours",
+      "emoji": "🟣",
+      "words": {
+        "ku-kurmanji": "mor",
+        "ku-sorani": "مۆر",
+        "ar": "بنفسجي",
+        "fa": "بنفش",
+        "en": "purple",
+        "tr": "mor"
+      }
+    },
+    {
+      "id": "brown",
+      "category": "colours",
+      "emoji": "🟤",
+      "words": {
+        "ku-kurmanji": "qehweyî",
+        "ku-sorani": "قاوەیی",
+        "ar": "بني",
+        "fa": "قهوه‌ای",
+        "en": "brown",
+        "tr": "kahverengi"
+      }
+    },
+    {
+      "id": "one",
+      "category": "numbers",
+      "emoji": "1️⃣",
+      "words": {
+        "ku-kurmanji": "yek",
+        "ku-sorani": "یەک",
+        "ku-zazaki": "yew",
+        "ar": "واحد",
+        "fa": "یک",
+        "en": "one",
+        "tr": "bir"
+      }
+    },
+    {
+      "id": "two",
+      "category": "numbers",
+      "emoji": "2️⃣",
+      "words": {
+        "ku-kurmanji": "du",
+        "ku-sorani": "دوو",
+        "ku-zazaki": "di",
+        "ar": "اثنان",
+        "fa": "دو",
+        "en": "two",
+        "tr": "iki"
+      }
+    },
+    {
+      "id": "three",
+      "category": "numbers",
+      "emoji": "3️⃣",
+      "words": {
+        "ku-kurmanji": "sê",
+        "ku-sorani": "سێ",
+        "ku-zazaki": "hîrê",
+        "ar": "ثلاثة",
+        "fa": "سه",
+        "en": "three",
+        "tr": "üç"
+      }
+    },
+    {
+      "id": "four",
+      "category": "numbers",
+      "emoji": "4️⃣",
+      "words": {
+        "ku-kurmanji": "çar",
+        "ku-sorani": "چوار",
+        "ku-zazaki": "çar",
+        "ar": "أربعة",
+        "fa": "چهار",
+        "en": "four",
+        "tr": "dört"
+      }
+    },
+    {
+      "id": "five",
+      "category": "numbers",
+      "emoji": "5️⃣",
+      "words": {
+        "ku-kurmanji": "pênc",
+        "ku-sorani": "پێنج",
+        "ku-zazaki": "panc",
+        "ar": "خمسة",
+        "fa": "پنج",
+        "en": "five",
+        "tr": "beş"
+      }
+    },
+    {
+      "id": "six",
+      "category": "numbers",
+      "emoji": "6️⃣",
+      "words": {
+        "ku-kurmanji": "şeş",
+        "ku-sorani": "شەش",
+        "ku-zazaki": "şeş",
+        "ar": "ستة",
+        "fa": "شش",
+        "en": "six",
+        "tr": "altı"
+      }
+    },
+    {
+      "id": "seven",
+      "category": "numbers",
+      "emoji": "7️⃣",
+      "words": {
+        "ku-kurmanji": "heft",
+        "ku-sorani": "حەوت",
+        "ku-zazaki": "hewt",
+        "ar": "سبعة",
+        "fa": "هفت",
+        "en": "seven",
+        "tr": "yedi"
+      }
+    },
+    {
+      "id": "eight",
+      "category": "numbers",
+      "emoji": "8️⃣",
+      "words": {
+        "ku-kurmanji": "heşt",
+        "ku-sorani": "هەشت",
+        "ku-zazaki": "heşt",
+        "ar": "ثمانية",
+        "fa": "هشت",
+        "en": "eight",
+        "tr": "sekiz"
+      }
+    },
+    {
+      "id": "nine",
+      "category": "numbers",
+      "emoji": "9️⃣",
+      "words": {
+        "ku-kurmanji": "neh",
+        "ku-sorani": "نۆ",
+        "ku-zazaki": "new",
+        "ar": "تسعة",
+        "fa": "نه",
+        "en": "nine",
+        "tr": "dokuz"
+      }
+    },
+    {
+      "id": "ten",
+      "category": "numbers",
+      "emoji": "🔟",
+      "words": {
+        "ku-kurmanji": "deh",
+        "ku-sorani": "دە",
+        "ku-zazaki": "des",
+        "ar": "عشرة",
+        "fa": "ده",
+        "en": "ten",
+        "tr": "on"
+      }
+    },
+    {
+      "id": "cat",
+      "category": "animals",
+      "emoji": "🐱",
+      "words": {
+        "ku-kurmanji": "pisîk",
+        "ku-sorani": "پشیلە",
+        "ku-zazaki": "pisîng",
+        "ar": "قطة",
+        "fa": "گربه",
+        "en": "cat",
+        "tr": "kedi"
+      }
+    },
+    {
+      "id": "dog",
+      "category": "animals",
+      "emoji": "🐶",
+      "words": {
+        "ku-kurmanji": "kûçik",
+        "ku-sorani": "سەگ",
+        "ku-zazaki": "kutik",
+        "ar": "كلب",
+        "fa": "سگ",
+        "en": "dog",
+        "tr": "köpek"
+      }
+    },
+    {
+      "id": "horse",
+      "category": "animals",
+      "emoji": "🐴",
+      "words": {
+        "ku-kurmanji": "hesp",
+        "ku-sorani": "ئەسپ",
+        "ku-zazaki": "estor",
+        "ar": "حصان",
+        "fa": "اسب",
+        "en": "horse",
+        "tr": "at"
+      }
+    },
+    {
+      "id": "bird",
+      "category": "animals",
+      "emoji": "🐦",
+      "words": {
+        "ku-kurmanji": "çûk",
+        "ku-sorani": "باڵندە",
+        "ar": "طائر",
+        "fa": "پرنده",
+        "en": "bird",
+        "tr": "kuş"
+      }
+    },
+    {
+      "id": "fish",
+      "category": "animals",
+      "emoji": "🐟",
+      "words": {
+        "ku-kurmanji": "masî",
+        "ku-sorani": "ماسی",
+        "ku-zazaki": "masî",
+        "ar": "سمكة",
+        "fa": "ماهی",
+        "en": "fish",
+        "tr": "balık"
+      }
+    },
+    {
+      "id": "sheep",
+      "category": "animals",
+      "emoji": "🐑",
+      "words": {
+        "ku-kurmanji": "mî",
+        "ku-sorani": "مەڕ",
+        "ar": "خروف",
+        "fa": "گوسفند",
+        "en": "sheep",
+        "tr": "koyun"
+      }
+    },
+    {
+      "id": "cow",
+      "category": "animals",
+      "emoji": "🐄",
+      "words": {
+        "ku-kurmanji": "çêlek",
+        "ku-sorani": "مانگا",
+        "ar": "بقرة",
+        "fa": "گاو",
+        "en": "cow",
+        "tr": "inek"
+      }
+    },
+    {
+      "id": "bee",
+      "category": "animals",
+      "emoji": "🐝",
+      "words": {
+        "ku-kurmanji": "mêşhingiv",
+        "ku-sorani": "هەنگ",
+        "ar": "نحلة",
+        "fa": "زنبور",
+        "en": "bee",
+        "tr": "arı"
+      }
+    },
+    {
+      "id": "butterfly",
+      "category": "animals",
+      "emoji": "🦋",
+      "words": {
+        "ku-kurmanji": "pêlpelîtk",
+        "ku-sorani": "پەپوولە",
+        "ar": "فراشة",
+        "fa": "پروانه",
+        "en": "butterfly",
+        "tr": "kelebek"
+      }
+    },
+    {
+      "id": "apple",
+      "category": "food",
+      "emoji": "🍎",
+      "words": {
+        "ku-kurmanji": "sêv",
+        "ku-sorani": "سێو",
+        "ku-zazaki": "sa",
+        "ar": "تفاحة",
+        "fa": "سیب",
+        "en": "apple",
+        "tr": "elma"
+      }
+    },
+    {
+      "id": "grapes",
+      "category": "food",
+      "emoji": "🍇",
+      "words": {
+        "ku-kurmanji": "tirî",
+        "ku-sorani": "ترێ",
+        "ar": "عنب",
+        "fa": "انگور",
+        "en": "grapes",
+        "tr": "üzüm"
+      }
+    },
+    {
+      "id": "banana",
+      "category": "food",
+      "emoji": "🍌",
+      "words": {
+        "ku-kurmanji": "mûz",
+        "ku-sorani": "مۆز",
+        "ku-zazaki": "mûz",
+        "ar": "موزة",
+        "fa": "موز",
+        "en": "banana",
+        "tr": "muz"
+      }
+    },
+    {
+      "id": "pear",
+      "category": "food",
+      "emoji": "🍐",
+      "words": {
+        "ku-kurmanji": "hirmî",
+        "ku-sorani": "هەرمێ",
+        "ar": "إجاصة",
+        "fa": "گلابی",
+        "en": "pear",
+        "tr": "armut"
+      }
+    },
+    {
+      "id": "orange-fruit",
+      "category": "food",
+      "emoji": "🍊",
+      "words": {
+        "ku-kurmanji": "porteqal",
+        "ku-sorani": "پرتەقاڵ",
+        "ku-zazaki": "portaqal",
+        "ar": "برتقالة",
+        "fa": "پرتقال",
+        "en": "orange (fruit)",
+        "tr": "portakal"
+      }
+    },
+    {
+      "id": "watermelon",
+      "category": "food",
+      "emoji": "🍉",
+      "words": {
+        "ku-kurmanji": "zebeş",
+        "ku-sorani": "شووتی",
+        "ar": "بطيخ",
+        "fa": "هندوانه",
+        "en": "watermelon",
+        "tr": "karpuz"
+      }
+    },
+    {
+      "id": "tomato",
+      "category": "food",
+      "emoji": "🍅",
+      "words": {
+        "ku-kurmanji": "bacanê sor",
+        "ku-sorani": "تەماتە",
+        "ar": "طماطم",
+        "fa": "گوجه‌فرنگی",
+        "en": "tomato",
+        "tr": "domates"
+      }
+    },
+    {
+      "id": "bread",
+      "category": "food",
+      "emoji": "🍞",
+      "words": {
+        "ku-kurmanji": "nan",
+        "ku-sorani": "نان",
+        "ku-zazaki": "nan",
+        "ar": "خبز",
+        "fa": "نان",
+        "en": "bread",
+        "tr": "ekmek"
+      }
+    },
+    {
+      "id": "egg",
+      "category": "food",
+      "emoji": "🥚",
+      "words": {
+        "ku-kurmanji": "hêk",
+        "ku-sorani": "هێلکە",
+        "ku-zazaki": "hak",
+        "ar": "بيضة",
+        "fa": "تخم‌مرغ",
+        "en": "egg",
+        "tr": "yumurta"
+      }
+    },
+    {
+      "id": "milk",
+      "category": "food",
+      "emoji": "🥛",
+      "words": {
+        "ku-kurmanji": "şîr",
+        "ku-sorani": "شیر",
+        "ku-zazaki": "şit",
+        "ar": "حليب",
+        "fa": "شیر",
+        "en": "milk",
+        "tr": "süt"
+      }
+    },
+    {
+      "id": "salt",
+      "category": "food",
+      "emoji": "🧂",
+      "words": {
+        "ku-kurmanji": "xwê",
+        "ku-sorani": "خوێ",
+        "ku-zazaki": "sole",
+        "ar": "ملح",
+        "fa": "نمک",
+        "en": "salt",
+        "tr": "tuz"
+      }
+    },
+    {
+      "id": "mother",
+      "category": "family",
+      "emoji": "👩",
+      "words": {
+        "ku-kurmanji": "dayik",
+        "ku-sorani": "دایک",
+        "ku-zazaki": "maye",
+        "ar": "أم",
+        "fa": "مادر",
+        "en": "mother",
+        "tr": "anne"
+      }
+    },
+    {
+      "id": "father",
+      "category": "family",
+      "emoji": "👨",
+      "words": {
+        "ku-kurmanji": "bav",
+        "ku-sorani": "باوک",
+        "ku-zazaki": "pî",
+        "ar": "أب",
+        "fa": "پدر",
+        "en": "father",
+        "tr": "baba"
+      }
+    },
+    {
+      "id": "girl",
+      "category": "family",
+      "emoji": "👧",
+      "words": {
+        "ku-kurmanji": "keç",
+        "ku-sorani": "کچ",
+        "ku-zazaki": "keyneke",
+        "ar": "بنت",
+        "fa": "دختر",
+        "en": "girl",
+        "tr": "kız"
+      }
+    },
+    {
+      "id": "boy",
+      "category": "family",
+      "emoji": "👦",
+      "words": {
+        "ku-kurmanji": "kur",
+        "ku-sorani": "کوڕ",
+        "ku-zazaki": "laj",
+        "ar": "ولد",
+        "fa": "پسر",
+        "en": "boy",
+        "tr": "oğlan"
+      }
+    },
+    {
+      "id": "baby",
+      "category": "family",
+      "emoji": "👶",
+      "words": {
+        "ku-kurmanji": "pitik",
+        "ku-sorani": "منداڵی ساوا",
+        "ar": "طفل رضيع",
+        "fa": "نوزاد",
+        "en": "baby",
+        "tr": "bebek"
+      }
+    },
+    {
+      "id": "hand",
+      "category": "body",
+      "emoji": "✋",
+      "words": {
+        "ku-kurmanji": "dest",
+        "ku-sorani": "دەست",
+        "ku-zazaki": "dest",
+        "ar": "يد",
+        "fa": "دست",
+        "en": "hand",
+        "tr": "el"
+      }
+    },
+    {
+      "id": "eye",
+      "category": "body",
+      "emoji": "👁️",
+      "words": {
+        "ku-kurmanji": "çav",
+        "ku-sorani": "چاو",
+        "ku-zazaki": "çım",
+        "ar": "عين",
+        "fa": "چشم",
+        "en": "eye",
+        "tr": "göz"
+      }
+    },
+    {
+      "id": "sun",
+      "category": "nature",
+      "emoji": "🌞",
+      "words": {
+        "ku-kurmanji": "roj",
+        "ku-sorani": "خۆر",
+        "ku-zazaki": "roj",
+        "ar": "شمس",
+        "fa": "خورشید",
+        "en": "sun",
+        "tr": "güneş"
+      }
+    },
+    {
+      "id": "moon",
+      "category": "nature",
+      "emoji": "🌙",
+      "words": {
+        "ku-kurmanji": "heyv",
+        "ku-sorani": "مانگ",
+        "ku-zazaki": "aşme",
+        "ar": "قمر",
+        "fa": "ماه",
+        "en": "moon",
+        "tr": "ay"
+      }
+    },
+    {
+      "id": "star",
+      "category": "nature",
+      "emoji": "⭐",
+      "words": {
+        "ku-kurmanji": "stêrk",
+        "ku-sorani": "ئەستێرە",
+        "ku-zazaki": "estare",
+        "ar": "نجمة",
+        "fa": "ستاره",
+        "en": "star",
+        "tr": "yıldız"
+      }
+    },
+    {
+      "id": "tree",
+      "category": "nature",
+      "emoji": "🌳",
+      "words": {
+        "ku-kurmanji": "dar",
+        "ku-sorani": "دار",
+        "ku-zazaki": "dar",
+        "ar": "شجرة",
+        "fa": "درخت",
+        "en": "tree",
+        "tr": "ağaç"
+      }
+    },
+    {
+      "id": "water",
+      "category": "nature",
+      "emoji": "💧",
+      "words": {
+        "ku-kurmanji": "av",
+        "ku-sorani": "ئاو",
+        "ku-zazaki": "awe",
+        "ar": "ماء",
+        "fa": "آب",
+        "en": "water",
+        "tr": "su"
+      }
+    },
+    {
+      "id": "snow",
+      "category": "nature",
+      "emoji": "❄️",
+      "words": {
+        "ku-kurmanji": "berf",
+        "ku-sorani": "بەفر",
+        "ku-zazaki": "vewr",
+        "ar": "ثلج",
+        "fa": "برف",
+        "en": "snow",
+        "tr": "kar"
+      }
+    },
+    {
+      "id": "rain",
+      "category": "nature",
+      "emoji": "🌧️",
+      "words": {
+        "ku-kurmanji": "baran",
+        "ku-sorani": "باران",
+        "ku-zazaki": "varan",
+        "ar": "مطر",
+        "fa": "باران",
+        "en": "rain",
+        "tr": "yağmur"
+      }
+    },
+    {
+      "id": "cloud",
+      "category": "nature",
+      "emoji": "☁️",
+      "words": {
+        "ku-kurmanji": "ewr",
+        "ku-sorani": "هەور",
+        "ku-zazaki": "hewr",
+        "ar": "غيمة",
+        "fa": "ابر",
+        "en": "cloud",
+        "tr": "bulut"
+      }
+    },
+    {
+      "id": "mountain",
+      "category": "nature",
+      "emoji": "⛰️",
+      "words": {
+        "ku-kurmanji": "çiya",
+        "ku-sorani": "چیا",
+        "ku-zazaki": "ko",
+        "ar": "جبل",
+        "fa": "کوه",
+        "en": "mountain",
+        "tr": "dağ"
+      }
+    },
+    {
+      "id": "flower",
+      "category": "nature",
+      "emoji": "🌸",
+      "words": {
+        "ku-kurmanji": "kulîlk",
+        "ku-sorani": "گوڵ",
+        "ar": "زهرة",
+        "fa": "گل",
+        "en": "flower",
+        "tr": "çiçek"
+      }
+    },
+    {
+      "id": "sea",
+      "category": "nature",
+      "emoji": "🌊",
+      "words": {
+        "ku-kurmanji": "derya",
+        "ku-sorani": "دەریا",
+        "ar": "بحر",
+        "fa": "دریا",
+        "en": "sea",
+        "tr": "deniz"
+      }
+    },
+    {
+      "id": "book",
+      "category": "objects",
+      "emoji": "📖",
+      "words": {
+        "ku-kurmanji": "pirtûk",
+        "ku-sorani": "کتێب",
+        "ku-zazaki": "kitab",
+        "ar": "كتاب",
+        "fa": "کتاب",
+        "en": "book",
+        "tr": "kitap"
+      }
+    },
+    {
+      "id": "pencil",
+      "category": "objects",
+      "emoji": "✏️",
+      "words": {
+        "ku-kurmanji": "qelem",
+        "ku-sorani": "قەڵەم",
+        "ku-zazaki": "qelem",
+        "ar": "قلم رصاص",
+        "fa": "مداد",
+        "en": "pencil",
+        "tr": "kalem"
+      }
+    },
+    {
+      "id": "ball",
+      "category": "objects",
+      "emoji": "⚽",
+      "words": {
+        "ku-kurmanji": "gog",
+        "ku-sorani": "تۆپ",
+        "ku-zazaki": "top",
+        "ar": "كرة",
+        "fa": "توپ",
+        "en": "ball",
+        "tr": "top"
+      }
+    },
+    {
+      "id": "car",
+      "category": "objects",
+      "emoji": "🚗",
+      "words": {
+        "ku-kurmanji": "erebe",
+        "ku-sorani": "ئۆتۆمبێل",
+        "ku-zazaki": "erebe",
+        "ar": "سيارة",
+        "fa": "ماشین",
+        "en": "car",
+        "tr": "araba"
+      }
+    },
+    {
+      "id": "key",
+      "category": "objects",
+      "emoji": "🔑",
+      "words": {
+        "ku-kurmanji": "kilîl",
+        "ku-sorani": "کلیل",
+        "ar": "مفتاح",
+        "fa": "کلید",
+        "en": "key",
+        "tr": "anahtar"
+      }
+    },
+    {
+      "id": "house",
+      "category": "objects",
+      "emoji": "🏠",
+      "words": {
+        "ku-kurmanji": "xanî",
+        "ku-sorani": "خانوو",
+        "ku-zazaki": "keye",
+        "ar": "بيت",
+        "fa": "خانه",
+        "en": "house",
+        "tr": "ev"
+      }
+    },
+    {
+      "id": "spoon",
+      "category": "objects",
+      "emoji": "🥄",
+      "words": {
+        "ku-kurmanji": "kevçî",
+        "ku-sorani": "کەوچک",
+        "ar": "ملعقة",
+        "fa": "قاشق",
+        "en": "spoon",
+        "tr": "kaşık"
+      }
+    },
+    {
+      "id": "magnet",
+      "category": "objects",
+      "emoji": "🧲",
+      "words": {
+        "ku-kurmanji": "mexnatîs",
+        "ku-sorani": "موگناتیس",
+        "ar": "مغناطيس",
+        "fa": "آهنربا",
+        "en": "magnet",
+        "tr": "mıknatıs"
+      }
+    },
+    {
+      "id": "bulb",
+      "category": "objects",
+      "emoji": "💡",
+      "words": {
+        "ku-kurmanji": "ampûl",
+        "ku-sorani": "گڵۆپ",
+        "ar": "مصباح",
+        "fa": "لامپ",
+        "en": "light bulb",
+        "tr": "ampul"
+      }
+    },
+    {
+      "id": "ear",
+      "category": "body",
+      "emoji": "👂",
+      "words": {
+        "ku-kurmanji": "guh",
+        "ku-sorani": "گوێ",
+        "ku-zazaki": "goş",
+        "ar": "أذن",
+        "fa": "گوش",
+        "en": "ear",
+        "tr": "kulak"
+      }
+    },
+    {
+      "id": "ice",
+      "category": "matter",
+      "emoji": "🧊",
+      "words": {
+        "ku-kurmanji": "qeşa",
+        "ku-sorani": "سەهۆڵ",
+        "ku-zazaki": "cemed",
+        "ar": "جليد",
+        "fa": "یخ",
+        "en": "ice",
+        "tr": "buz"
+      },
+      "needsExpert": [
+        "ku-zazaki"
+      ]
+    },
+    {
+      "id": "steam",
+      "category": "matter",
+      "emoji": "♨️",
+      "words": {
+        "ku-kurmanji": "hilm",
+        "ku-sorani": "هەڵم",
+        "ar": "بخار",
+        "fa": "بخار",
+        "en": "steam",
+        "tr": "buhar"
+      }
+    },
+    {
+      "id": "stone",
+      "category": "matter",
+      "emoji": "🪨",
+      "words": {
+        "ku-kurmanji": "kevir",
+        "ku-sorani": "بەرد",
+        "ku-zazaki": "kemer",
+        "ar": "حجر",
+        "fa": "سنگ",
+        "en": "stone",
+        "tr": "taş"
+      }
+    },
+    {
+      "id": "air",
+      "category": "matter",
+      "emoji": "🎈",
+      "words": {
+        "ku-kurmanji": "hewa",
+        "ku-sorani": "هەوا",
+        "ku-zazaki": "hewa",
+        "ar": "هواء",
+        "fa": "هوا",
+        "en": "air",
+        "tr": "hava"
+      }
+    },
+    {
+      "id": "fire",
+      "category": "matter",
+      "emoji": "🔥",
+      "words": {
+        "ku-kurmanji": "agir",
+        "ku-sorani": "ئاگر",
+        "ku-zazaki": "adir",
+        "ar": "نار",
+        "fa": "آتش",
+        "en": "fire",
+        "tr": "ateş"
+      }
+    },
+    {
+      "id": "light",
+      "category": "energy",
+      "emoji": "🔦",
+      "words": {
+        "ku-kurmanji": "ronahî",
+        "ku-sorani": "ڕووناکی",
+        "ku-zazaki": "roşnî",
+        "ar": "ضوء",
+        "fa": "نور",
+        "en": "light",
+        "tr": "ışık"
+      }
+    },
+    {
+      "id": "sound",
+      "category": "energy",
+      "emoji": "🔊",
+      "words": {
+        "ku-kurmanji": "deng",
+        "ku-sorani": "دەنگ",
+        "ku-zazaki": "veng",
+        "ar": "صوت",
+        "fa": "صدا",
+        "en": "sound",
+        "tr": "ses"
+      }
+    },
+    {
+      "id": "force",
+      "category": "energy",
+      "emoji": "➡️",
+      "words": {
+        "ku-kurmanji": "hêz",
+        "ku-sorani": "هێز",
+        "ku-zazaki": "zor",
+        "ar": "قوة",
+        "fa": "نیرو",
+        "en": "force",
+        "tr": "kuvvet"
+      },
+      "needsExpert": [
+        "ku-zazaki"
+      ]
+    },
+    {
+      "id": "battery",
+      "category": "energy",
+      "emoji": "🔋",
+      "words": {
+        "ku-kurmanji": "pîl",
+        "ku-sorani": "پاتری",
+        "ku-zazaki": "pîl",
+        "ar": "بطارية",
+        "fa": "باتری",
+        "en": "battery",
+        "tr": "pil"
+      },
+      "needsExpert": [
+        "ku-kurmanji",
+        "ku-zazaki"
+      ]
+    },
+    {
+      "id": "rainbow",
+      "category": "energy",
+      "emoji": "🌈",
+      "words": {
+        "ku-kurmanji": "keskesor",
+        "ku-sorani": "پەلکەزێڕینە",
+        "ar": "قوس قزح",
+        "fa": "رنگین‌کمان",
+        "en": "rainbow",
+        "tr": "gökkuşağı"
+      }
+    },
+    {
+      "id": "leaf",
+      "category": "life",
+      "emoji": "🍃",
+      "words": {
+        "ku-kurmanji": "pel",
+        "ku-sorani": "گەڵا",
+        "ku-zazaki": "pelg",
+        "ar": "ورقة شجر",
+        "fa": "برگ",
+        "en": "leaf",
+        "tr": "yaprak"
+      }
+    },
+    {
+      "id": "seed",
+      "category": "life",
+      "emoji": "🌰",
+      "words": {
+        "ku-kurmanji": "tov",
+        "ku-sorani": "تۆو",
+        "ku-zazaki": "toxim",
+        "ar": "بذرة",
+        "fa": "دانه",
+        "en": "seed",
+        "tr": "tohum"
+      },
+      "needsExpert": [
+        "ku-zazaki"
+      ]
+    },
+    {
+      "id": "sprout",
+      "category": "life",
+      "emoji": "🌱",
+      "words": {
+        "ku-kurmanji": "şitil",
+        "ku-sorani": "نەمام",
+        "ar": "شتلة",
+        "fa": "نهال",
+        "en": "seedling",
+        "tr": "fidan"
+      },
+      "needsExpert": [
+        "ku-sorani"
+      ]
+    },
+    {
+      "id": "plant",
+      "category": "life",
+      "emoji": "🌿",
+      "words": {
+        "ku-kurmanji": "riwek",
+        "ku-sorani": "ڕووەک",
+        "ar": "نبات",
+        "fa": "گیاه",
+        "en": "plant",
+        "tr": "bitki"
+      },
+      "needsExpert": [
+        "ku-kurmanji"
+      ]
+    },
+    {
+      "id": "cell",
+      "category": "life",
+      "emoji": "🦠",
+      "words": {
+        "ku-kurmanji": "şane",
+        "ku-sorani": "خانە",
+        "ar": "خلية",
+        "fa": "سلول",
+        "en": "cell",
+        "tr": "hücre"
+      },
+      "needsExpert": [
+        "ku-kurmanji",
+        "ku-sorani"
+      ]
+    },
+    {
+      "id": "microscope",
+      "category": "life",
+      "emoji": "🔬",
+      "words": {
+        "ku-kurmanji": "mîkroskop",
+        "ku-sorani": "مایکرۆسکۆپ",
+        "ku-zazaki": "mîkroskop",
+        "ar": "مجهر",
+        "fa": "میکروسکوپ",
+        "en": "microscope",
+        "tr": "mikroskop"
+      }
+    },
+    {
+      "id": "robot",
+      "category": "ai",
+      "emoji": "🤖",
+      "words": {
+        "ku-kurmanji": "robot",
+        "ku-sorani": "ڕۆبۆت",
+        "ku-zazaki": "robot",
+        "ar": "روبوت",
+        "fa": "ربات",
+        "en": "robot",
+        "tr": "robot"
+      }
+    },
+    {
+      "id": "computer",
+      "category": "ai",
+      "emoji": "💻",
+      "words": {
+        "ku-kurmanji": "komputer",
+        "ku-sorani": "کۆمپیوتەر",
+        "ku-zazaki": "komputer",
+        "ar": "حاسوب",
+        "fa": "رایانه",
+        "en": "computer",
+        "tr": "bilgisayar"
+      }
+    },
+    {
+      "id": "data",
+      "category": "ai",
+      "emoji": "📊",
+      "words": {
+        "ku-kurmanji": "dane",
+        "ku-sorani": "داتا",
+        "ku-zazaki": "dane",
+        "ar": "بيانات",
+        "fa": "داده",
+        "en": "data",
+        "tr": "veri"
+      },
+      "needsExpert": [
+        "ku-kurmanji",
+        "ku-sorani",
+        "ku-zazaki"
+      ]
+    },
+    {
+      "id": "step",
+      "category": "ai",
+      "emoji": "🪜",
+      "words": {
+        "ku-kurmanji": "gav",
+        "ku-sorani": "هەنگاو",
+        "ku-zazaki": "gam",
+        "ar": "خطوة",
+        "fa": "گام",
+        "en": "step",
+        "tr": "adım"
+      },
+      "needsExpert": [
+        "ku-zazaki"
+      ]
+    },
+    {
+      "id": "mistake",
+      "category": "ai",
+      "emoji": "❌",
+      "words": {
+        "ku-kurmanji": "şaşî",
+        "ku-sorani": "هەڵە",
+        "ku-zazaki": "xeleti",
+        "ar": "خطأ",
+        "fa": "اشتباه",
+        "en": "mistake",
+        "tr": "hata"
+      },
+      "needsExpert": [
+        "ku-zazaki"
+      ]
+    },
+    {
+      "id": "secret",
+      "category": "ai",
+      "emoji": "🔒",
+      "words": {
+        "ku-kurmanji": "nepenî",
+        "ku-sorani": "نهێنی",
+        "ar": "سر",
+        "fa": "راز",
+        "en": "secret, private",
+        "tr": "gizli, sır"
+      },
+      "needsExpert": [
+        "ku-kurmanji"
+      ]
+    },
+    {
+      "id": "brain",
+      "category": "ai",
+      "emoji": "🧠",
+      "words": {
+        "ku-kurmanji": "mêjî",
+        "ku-sorani": "مێشک",
+        "ku-zazaki": "mezg",
+        "ar": "دماغ",
+        "fa": "مغز",
+        "en": "brain",
+        "tr": "beyin"
+      },
+      "needsExpert": [
+        "ku-zazaki"
+      ]
+    }
+  ]
+}

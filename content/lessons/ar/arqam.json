@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "1.0",
+  "id": "arqam",
+  "language": "ar",
+  "level": 1,
+  "type": "vocabulary",
+  "title": "الأرقام ١–٥",
+  "description": "عُدّ: كم تفاحة هنا؟",
+  "cefrLevel": "pre-A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "n1",
+      "prompt": {
+        "text": "واحد",
+        "emoji": "1️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "واحد"
+    },
+    {
+      "id": "n2",
+      "prompt": {
+        "text": "اثنان",
+        "emoji": "2️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "اثنان"
+    },
+    {
+      "id": "n3",
+      "prompt": {
+        "text": "ثلاثة",
+        "emoji": "3️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "ثلاثة"
+    },
+    {
+      "id": "n4",
+      "prompt": {
+        "text": "أربعة",
+        "emoji": "4️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "أربعة"
+    },
+    {
+      "id": "n5",
+      "prompt": {
+        "text": "خمسة",
+        "emoji": "5️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎🍎🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "خمسة"
+    }
+  ]
+}

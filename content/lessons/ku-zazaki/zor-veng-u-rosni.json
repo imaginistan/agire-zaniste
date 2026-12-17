@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "1.0",
+  "id": "zor-veng-u-rosni",
+  "language": "ku-zazaki",
+  "level": 3,
+  "type": "logic",
+  "subject": "physics",
+  "title": "Zor, veng û roşnî",
+  "description": "Persê mantiqî: hereket, veng û roşnî.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "Vilçike yena. Ma verê cû çi hîs kenê?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Roşnî",
+          "emoji": "⚡",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Veng",
+          "emoji": "🔊",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Her di pîya",
+          "emoji": "🔁",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Roşnî veng ra zaf lezabêrî ya: saniye de nizdîyê 300 000 km, veng tena nizdîyê 340 m."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "Veng kotî de nêşono?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Veyveyîya asmênî",
+          "emoji": "🌌",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Hewa",
+          "emoji": "🎈",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Awe",
+          "emoji": "💧",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Veng bi lerzayîşê madeyî şono. Veyveyîye de made çin o, coka veng nêaseno."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "Top erd ser o hêdî hêdî vindeno. Çira?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Erd û hewa ey hêdî kenê",
+          "emoji": "⚽",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Top qefelîyeno",
+          "emoji": "😴",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Top tersêno",
+          "emoji": "😨",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Yew zoro ke verê herekete de yo, leza topî kêm keno."
+    }
+  ]
+}

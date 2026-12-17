@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "1.0",
+  "id": "feki-an-heywan",
+  "language": "ku-kurmanji",
+  "level": 1,
+  "type": "sort",
+  "subject": "nature",
+  "title": "Fêkî an heywan?",
+  "description": "Her tiştî bixe selika wê ya rast.",
+  "cefrLevel": "pre-A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "sev",
+      "prompt": {
+        "text": "sêv",
+        "emoji": "🍎",
+        "audioUrl": null
+      },
+      "group": "feki"
+    },
+    {
+      "id": "tiri",
+      "prompt": {
+        "text": "tirî",
+        "emoji": "🍇",
+        "audioUrl": null
+      },
+      "group": "feki"
+    },
+    {
+      "id": "pisik",
+      "prompt": {
+        "text": "pisîk",
+        "emoji": "🐱",
+        "audioUrl": null
+      },
+      "group": "heywan"
+    },
+    {
+      "id": "kucik",
+      "prompt": {
+        "text": "kûçik",
+        "emoji": "🐶",
+        "audioUrl": null
+      },
+      "group": "heywan"
+    },
+    {
+      "id": "muz",
+      "prompt": {
+        "text": "mûz",
+        "emoji": "🍌",
+        "audioUrl": null
+      },
+      "group": "feki"
+    },
+    {
+      "id": "masi",
+      "prompt": {
+        "text": "masî",
+        "emoji": "🐟",
+        "audioUrl": null
+      },
+      "group": "heywan"
+    }
+  ],
+  "groups": [
+    {
+      "id": "feki",
+      "label": "Fêkî",
+      "emoji": "🧺"
+    },
+    {
+      "id": "heywan",
+      "label": "Heywan",
+      "emoji": "🐾"
+    }
+  ]
+}

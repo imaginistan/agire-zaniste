@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.0",
+  "id": "sane-u-fotosentez",
+  "language": "ku-kurmanji",
+  "level": 3,
+  "type": "logic",
+  "subject": "biology",
+  "title": "Şane û fotosentez",
+  "description": "Pirs li ser yekîneya jiyanê û xwarina riwekan.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "Yekîneya herî biçûk a zindiyan çi ye?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Şane",
+          "emoji": "🦠",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Kevir",
+          "emoji": "🪨",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Dilop",
+          "emoji": "💧",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Hemû zindî ji şaneyan pêk tên; hin zindî tenê ji yek şaneyê ne."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "Riwek di fotosentezê de çi bi kar tînin?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Ronahiya rojê, av û karbondîoksît",
+          "emoji": "🌞",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Tenê ax",
+          "emoji": "🟫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Şîr û nan",
+          "emoji": "🍞",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Pelên kesk ronahiyê digirin û av û karbondîoksîtê dikin xwarin."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "Fotosentez çi çêdike?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Şekir (xwarin) û oksîjen",
+          "emoji": "🍃",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Kevir",
+          "emoji": "🪨",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Deng",
+          "emoji": "🔊",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Riwek şekir ji bo xwe çêdikin û oksîjenê berdidin hewayê, ku em pê bêhn digirin."
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "Ji bo dîtina şaneyan em çi bi kar tînin?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Mîkroskop",
+          "emoji": "🔬",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Teleskop",
+          "emoji": "🔭",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Mexnatîs",
+          "emoji": "🧲",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Şane pir biçûk in; mîkroskop wan mezin nîşan dide."
+    }
+  ]
+}

@@ -1,0 +1,734 @@
+@import "tailwindcss";
+@import "./kok-tokens.css";
+@import "./kok.css";
+
+/*
+ * Fonts are self-hosted (docs/design/CIRA.md): no request leaves this school at run time.
+ * Every family is SIL OFL 1.1; licences sit beside the files in public/fonts and in CREDITS.json.
+ */
+
+/* Arabic script (Vazirmatn): Arabic, Persian and the Kurdish letters ڕ ڵ ێ ۆ ڤ ە. */
+@font-face {
+  font-family: "Arabic Script";
+  src: url("/fonts/vazirmatn-arabic.woff2") format("woff2-variations"), url("/fonts/vazirmatn-arabic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+/* Nunito: only the titles the media studio paints into a film (src/components/media-studio/render.ts). */
+@font-face {
+  font-family: "Nunito";
+  src: url("/fonts/nunito-latin.woff2") format("woff2-variations"), url("/fonts/nunito-latin.woff2") format("woff2");
+  font-weight: 200 1000;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("/fonts/nunito-latin-ext.woff2") format("woff2-variations"), url("/fonts/nunito-latin-ext.woff2") format("woff2");
+  font-weight: 200 1000;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* Source Serif 4: long reading (Academy texts, paper mode). Loaded only where it is used. */
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("/fonts/source-serif-4-latin.woff2") format("woff2-variations"), url("/fonts/source-serif-4-latin.woff2") format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("/fonts/source-serif-4-latin-ext.woff2") format("woff2-variations"), url("/fonts/source-serif-4-latin-ext.woff2") format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* JetBrains Mono: formulas, hashes and code (and the formulas drifting in the sky). */
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/jetbrains-mono-latin.woff2") format("woff2-variations"), url("/fonts/jetbrains-mono-latin.woff2") format("woff2");
+  font-weight: 100 800;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/jetbrains-mono-latin-ext.woff2") format("woff2-variations"), url("/fonts/jetbrains-mono-latin-ext.woff2") format("woff2");
+  font-weight: 100 800;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/*
+ * Kök tokens (docs/design/KOK.md). The colours come from one study of a tree under a sky, derived
+ * and contrast-checked in src/engine/kok and written to app/kok-tokens.css: light paper by day,
+ * deep night by dark, a different ink for each season. The names components already use
+ * (--sky, --panel, --text, --ember … and the older --background, --primary …) are kept and
+ * mapped onto the Kök values, so every screen changes together and the change stays reviewable.
+ */
+:root {
+  --sky: var(--k-paper);
+  --panel: var(--k-surf);
+  --panel-2: var(--k-wash);
+  --panel-a: rgb(var(--k-surf-rgb) / 0.97);
+  --bar: rgb(var(--k-paper-rgb) / 0.92);
+  --line: var(--k-hair);
+  --line-strong: var(--k-edge);
+  --text: var(--k-ink);
+  --muted: var(--k-ink2);
+  --ember: var(--k-ember);
+  --signal: var(--k-v-learn-t);
+  --leaf: var(--k-ok);
+  --sun: var(--k-v-share-t);
+  --rose: var(--k-warn);
+  --ink: var(--k-ember-on);
+  --on-signal: var(--k-paper);
+  --e-rgb: var(--k-ember-rgb);
+  --s-rgb: var(--k-v-learn-t-rgb);
+  --l-rgb: var(--k-ok-rgb);
+
+  /* Kept names, Çira values. */
+  --background: var(--sky);
+  --surface: var(--panel);
+  --surface-2: var(--panel-2);
+  --foreground: var(--text);
+  --border: var(--line);
+  --tile-edge: var(--line);
+  --night: var(--k-wash);
+  --cyan: var(--signal);
+  --saffron: var(--sun);
+  --magenta: var(--rose);
+  --neon-red: var(--rose);
+  --primary: var(--ember);
+  --primary-deep: var(--k-ember-h);
+  --primary-foreground: var(--ink);
+  --secondary: var(--signal);
+  --secondary-deep: var(--k-v-learn);
+  --accent: var(--sun);
+  --accent-deep: var(--k-v-share);
+  --olive: var(--leaf);
+  --plum: var(--rose);
+  --success: var(--leaf);
+  --success-deep: var(--k-v-make);
+  --danger: var(--rose);
+  --ring: var(--signal);
+  --primary-ink: var(--ember);
+  --secondary-ink: var(--signal);
+  --success-ink: var(--leaf);
+  --danger-ink: var(--k-warn);
+
+  /*
+   * Shape and type: the Kök study's square corners and its serif for every person (one interface;
+   * docs/DECISIONS.md #68). Vazirmatn comes first only for the Arabic letters it covers.
+   */
+  --font-kok-serif: "Arabic Script", "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", "TeX Gyre Pagella", P052, "Source Serif 4", "Noto Serif", Georgia, serif;
+  --font-kok-sans: "Arabic Script", "Seravek", "Gill Sans Nova", "Gill Sans", "Optima", "Candara", "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "Source Serif 4", "Noto Serif", Georgia, serif;
+  --radius: 4px;
+  --radius-sm: 4px;
+  --target: 44px;
+  --font-ui: var(--font-kok-serif);
+  --font-read: "Source Serif 4", Georgia, "Noto Serif", serif;
+  --glow-e: 0 0 18px rgb(var(--e-rgb) / 0.55);
+  --glow-s: 0 0 18px rgb(var(--s-rgb) / 0.55);
+}
+
+/*
+ * Paper mode: only for long reading (Academy texts, library books). Accents are darkened to
+ * pass 4.5:1 on the paper ground; light-art strokes follow because they use the same variables.
+ */
+.paper,
+[data-paper="on"] {
+  color-scheme: light;
+  --sky: #f7f5ef;
+  --panel: #ffffff;
+  --panel-2: #efece3;
+  --panel-a: rgb(255 255 255 / 0.96);
+  --line: #d9d5c8;
+  --line-strong: #8a8572;
+  --text: #1b2030;
+  --muted: #4a5270;
+  --ember: #a84a0c;
+  --signal: #1a5bbf;
+  --leaf: #0f7a55;
+  --sun: #8a5a00;
+  --rose: #b3364a;
+  --ink: #ffffff;
+  --on-signal: #ffffff;
+  --danger-ink: #9e2433;
+  --night: #efece3;
+  background: var(--sky);
+  color: var(--text);
+}
+.font-read,
+.paper {
+  font-family: "Arabic Script", var(--font-read);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-deep: var(--primary-deep);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-deep: var(--secondary-deep);
+  --color-accent: var(--accent);
+  --color-ember: var(--ember);
+  --color-signal: var(--signal);
+  --color-leaf: var(--leaf);
+  --color-sun: var(--sun);
+  --color-rose: var(--rose);
+  --color-ink: var(--ink);
+  --color-on-signal: var(--on-signal);
+  --color-sky: var(--sky);
+  --color-panel: var(--panel);
+  --color-line: var(--line);
+  --color-cyan: var(--cyan);
+  --color-olive: var(--olive);
+  --color-plum: var(--plum);
+  --color-night: var(--night);
+  --color-success: var(--success);
+  --color-tile-edge: var(--tile-edge);
+  --color-primary-ink: var(--primary-ink);
+  --color-secondary-ink: var(--secondary-ink);
+  --color-success-ink: var(--success-ink);
+  --color-danger-ink: var(--danger-ink);
+  --color-danger: var(--danger);
+  --radius-card: var(--radius);
+  /* Kök corners: every rounded utility is the study's small square corner; only true circles stay round. */
+  --radius-xs: 3px;
+  --radius-sm: 4px;
+  --radius-md: 4px;
+  --radius-lg: 4px;
+  --radius-xl: 4px;
+  --radius-2xl: 4px;
+  --radius-3xl: 4px;
+  --font-sans: var(--font-ui);
+  --font-display: var(--font-ui);
+  --font-serif: "Arabic Script", var(--font-read);
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+html {
+  /* Keep focused or scrolled-to elements clear of the top bar and the bottom gate bar. */
+  scroll-padding-top: 5.5rem;
+  scroll-padding-bottom: 7rem;
+}
+
+/* Text never escapes its panel: long words wrap inside cards, tiles and headings. */
+h1,
+h2,
+h3,
+p,
+li,
+.cira-card,
+.cira-tile {
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+body {
+  /* The body background is propagated to the page canvas, so the sky canvas
+     (src/components/sky, z-index -10) paints over it; the gradient is what shows without it. */
+  background-color: var(--sky);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.6;
+  font-variant-numeric: lining-nums;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: contain;
+  /* Never let stray overflow widen the mobile layout viewport (it zooms the whole page out). */
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0;
+  line-height: 1.2;
+}
+/* The study's weights: headings at 600, never the heavy rounded black of the old look. */
+:is(h1, h2, h3, .font-display):is(.font-bold, .font-extrabold, .font-black) {
+  font-weight: 600;
+}
+
+/* ---------- Çira surfaces: a card, a button, a tile. Nothing else. ---------- */
+
+.cira-card {
+  position: relative;
+  background: var(--panel-a);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+/* A whole card that is a link (language, age, tool cards). */
+.cira-link {
+  background: var(--panel-a);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--text);
+  transition: border-color 140ms, box-shadow 140ms, transform 140ms;
+}
+.cira-link:hover {
+  border-color: var(--text);
+}
+
+/* Buttons: ember is the one filled action; the others are outlined in their light. */
+.cira-btn {
+  --tone: var(--ember);
+  min-height: var(--target);
+  border-radius: var(--radius-sm);
+  border: 0;
+  background: var(--ember);
+  color: var(--ink);
+  font-weight: 600;
+  transition: background-color 140ms, transform 90ms ease-out;
+}
+.cira-btn:hover:not(:disabled) {
+  background: var(--k-ember-h);
+}
+/* Quiet lines on an ember button stay above 4.5:1 at the Kök reading weight. */
+.cira-btn:not(.cira-btn-signal, .cira-btn-sun, .cira-btn-leaf, .cira-btn-danger, .cira-btn-ghost) :is(.opacity-60, .opacity-70, .opacity-75, .opacity-80) {
+  opacity: 0.92;
+}
+.cira-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.cira-btn-signal,
+.cira-btn-sun,
+.cira-btn-leaf,
+.cira-btn-danger,
+.cira-btn-ghost {
+  background: var(--panel);
+  color: var(--text);
+  border: 1.5px solid var(--tone);
+  box-shadow: none;
+}
+.cira-btn-signal {
+  --tone: var(--signal);
+}
+.cira-btn-sun {
+  --tone: var(--sun);
+}
+.cira-btn-leaf {
+  --tone: var(--leaf);
+}
+.cira-btn-danger {
+  --tone: var(--rose);
+  color: var(--danger-ink);
+}
+.cira-btn-ghost {
+  --tone: var(--line);
+}
+.cira-btn-signal:hover:not(:disabled),
+.cira-btn-sun:hover:not(:disabled),
+.cira-btn-leaf:hover:not(:disabled),
+.cira-btn-danger:hover:not(:disabled),
+.cira-btn-ghost:hover:not(:disabled) {
+  background: var(--panel);
+  border-color: var(--text);
+}
+.cira-btn-ghost {
+  --tone: var(--k-edge);
+}
+
+/* The round listen button: signal light, dark icon. */
+.cira-listen {
+  border-radius: 999px;
+  border: 0;
+  background: var(--signal);
+  color: var(--on-signal);
+}
+
+/* Answer tiles: a plain card; a correct one gets a leaf ring, a wrong one a rose ring and a shake. */
+.cira-tile {
+  background: var(--panel-a);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--text);
+  transition: border-color 140ms, box-shadow 140ms, transform 90ms ease-out;
+}
+.cira-tile:hover:not(:disabled) {
+  border-color: var(--line-strong);
+}
+.cira-tile:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.cira-tile.is-correct {
+  border-color: var(--leaf) !important;
+}
+.cira-tile.is-wrong {
+  border-color: var(--rose) !important;
+  border-style: dashed;
+}
+.cira-tile.is-selected {
+  border-color: var(--signal) !important;
+}
+
+.cira-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 0.25rem 0.75rem;
+  /* Chips often sit straight on the sky: a solid panel keeps the artwork out from behind the text. */
+  background: var(--panel-a);
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+/* Kök draws with ink on paper: the old glows are kept as names but no longer shine. */
+.glow-e,
+.glow-s {
+  filter: none;
+}
+
+/* Lesson pictures stand on the panel itself; no plate is needed on the twilight sky. */
+.picture-plate {
+  border-radius: 999px;
+  padding: 0.2em;
+}
+
+/* Progress bar: a thin ember line on a quiet track (prototype ".bar"). */
+.progress-track {
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--ember);
+  transition: width 400ms ease-out;
+}
+
+/* Screens appear softly; nothing scans or flickers. */
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-enter {
+  animation: enter 260ms ease-out both;
+}
+
+/* The lamp breathes: a slow swell of warm light, never distracting. */
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 8px rgb(var(--e-rgb) / 0.45));
+  }
+  50% {
+    transform: scale(1.04);
+    filter: drop-shadow(0 0 22px rgb(var(--e-rgb) / 0.85));
+  }
+}
+.animate-breathe {
+  animation: breathe 3.2s ease-in-out infinite;
+  transform-origin: 50% 80%;
+}
+
+/* The child or parent can switch motion off in Settings, in addition to the system setting. */
+:root[data-motion="reduced"] *,
+:root[data-motion="reduced"] *::before,
+:root[data-motion="reduced"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  /* No transition at all, not a very short one: a short transition on every element also runs on
+     inherited colours, and WebKit can leave descendants on the old colour (paper mode). */
+  transition-property: none !important;
+}
+
+[dir="rtl"] .ltr-only {
+  direction: ltr;
+}
+/* Arrows and "back" chevrons point the reading direction. */
+[dir="rtl"] .flip-rtl {
+  transform: scaleX(-1);
+}
+
+/* Touch targets: 44 px for everyone (WCAG 2.5.5). */
+button,
+a[role="button"] {
+  min-height: 44px;
+}
+main :is(button, a[role="button"]):not([data-words] > button) {
+  min-height: var(--target);
+}
+
+.touch-xl {
+  min-height: max(64px, var(--target));
+  min-width: max(64px, var(--target));
+}
+
+:focus-visible {
+  outline: 3px solid var(--k-focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-property: none !important;
+  }
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.92);
+  }
+  45% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-8px);
+  }
+  75% {
+    transform: translateX(8px);
+  }
+}
+.animate-pop {
+  animation: pop 450ms ease-out;
+}
+.animate-shake {
+  animation: shake 350ms ease-in-out;
+}
+
+/* Diploma print layout */
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 12mm;
+  }
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .diploma-sheet {
+    box-shadow: none !important;
+    border-width: 3px !important;
+    page-break-after: always;
+  }
+  /* Credits print with the page, black on white, and keep the addresses their links point to. */
+  .attribution {
+    display: block !important;
+    color: #000 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    border: 1px solid #000 !important;
+    break-inside: avoid;
+  }
+  .attribution-line {
+    border: 0 !important;
+  }
+  .attribution * {
+    color: #000 !important;
+  }
+  .attribution a[data-print-url]::after {
+    content: " <" attr(data-print-url) ">";
+    word-break: break-all;
+  }
+}
+
+/*
+ * Living record print: a portrait page whose size the printer chooses (A4 or Letter both fit the
+ * 180 mm sheet), black on white. While the print view is open (<html data-print="record">) only the
+ * sheet prints; the shell, the sky and the navigation do not.
+ */
+@media print {
+  @page record {
+    size: portrait;
+    margin: 14mm;
+  }
+  html[data-print="record"] body * {
+    visibility: hidden;
+  }
+  html[data-print="record"] .record-sheet,
+  html[data-print="record"] .record-sheet * {
+    visibility: visible;
+    text-shadow: none !important;
+    color: #000 !important;
+  }
+  html[data-print="record"] .record-sheet {
+    page: record;
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    background: #fff !important;
+    color: #000 !important;
+  }
+  html[data-print="record"] canvas {
+    display: none !important;
+  }
+}
+
+.record-sheet,
+.record-sheet * {
+  text-shadow: none;
+}
+
+/* Inputs and the teacher assistant's chat lines. */
+.cira-input {
+  background: var(--panel-2);
+  border: 1.5px solid var(--line-strong);
+  color: var(--text);
+  border-radius: var(--radius-sm);
+  transition: border-color 140ms, box-shadow 140ms;
+}
+.cira-input:focus {
+  outline: none;
+  border-color: var(--signal);
+  box-shadow: 0 0 0 3px rgb(var(--s-rgb) / 0.25);
+}
+.chat-line-assistant {
+  background: var(--panel);
+  border: 1px solid rgb(var(--s-rgb) / 0.35);
+  border-inline-start: 3px solid var(--signal);
+}
+.chat-line-user {
+  background: var(--panel-2);
+  border: 1px solid rgb(var(--e-rgb) / 0.4);
+  border-inline-end: 3px solid var(--ember);
+}
+.console {
+  background: var(--night);
+  border: 1px solid var(--line);
+  color: var(--signal);
+  font-family: var(--font-mono);
+}
+@keyframes rec-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgb(255 138 122 / 0.6);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgb(255 138 122 / 0);
+  }
+}
+.rec-pulse {
+  animation: rec-pulse 1.2s ease-out infinite;
+}
+
+/*
+ * Direction follows the content language (data-content-dir on the lesson area and the studio
+ * preview): text aligns to the start.
+ */
+[data-content-dir] {
+  text-align: start;
+}
+[data-content-dir="rtl"] .chat-line-user,
+[data-content-dir="rtl"] input,
+[data-content-dir="rtl"] textarea {
+  text-align: right;
+}
+textarea[dir="rtl"],
+input[dir="rtl"] {
+  text-align: right;
+}
+/*
+ * Mixed directions: inside a right-to-left lesson area, interface text in a left-to-right
+ * language (e.g. Kurmanji labels around Sorani content) keeps its own reading order, and
+ * vice versa. Each paragraph takes its direction from its own first strong character.
+ */
+[data-content-dir] :is(p, h1, h2, h3, li, label, span, button, a, figcaption) {
+  unicode-bidi: plaintext;
+}
+/*
+ * Tap-a-word text: every word is its own button. Isolating each word would leave the sentence
+ * with no strong character of its own and lay a right-to-left sentence out left to right, so the
+ * sentence is one isolate with the language's direction and the words inside are plain inline boxes.
+ */
+[data-content-dir] [data-words] {
+  unicode-bidi: isolate;
+}
+[data-content-dir] [data-words] > button,
+[data-content-dir] [data-words] > span {
+  unicode-bidi: normal;
+}
+
+/*
+ * Formulas (KaTeX, src/components/ui/formula.tsx). They take the colour of the text around them,
+ * so the dark theme and paper mode need nothing of their own, and they always read left to right,
+ * also inside right-to-left text. The stylesheet and fonts of KaTeX itself are loaded only when a
+ * formula appears (/fonts/katex/katex.css, own files). A display formula wider than the screen
+ * scrolls inside its own focusable box, never the page.
+ */
+.formula,
+.formula-display,
+[data-content-dir] .formula,
+[data-content-dir] .formula-display,
+[data-content-dir] [data-words] > .formula,
+[data-content-dir] [data-words] > .formula-display {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+[data-content-dir] .formula span,
+[data-content-dir] .formula-display span {
+  unicode-bidi: normal;
+}
+.formula-source {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.9em;
+  white-space: pre;
+}
+.formula-display {
+  display: block;
+  max-width: 100%;
+  margin-block: 0.5rem;
+  padding: 0.25rem 0.5rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  text-align: center;
+  font-weight: 400;
+  border-radius: 0.5rem;
+}
+.formula-display .katex-display {
+  width: max-content;
+  min-width: 100%;
+  margin: 0;
+}
+.formula .katex-error,
+.formula-display .katex-error,
+.formula [style*="color:#cc0000"],
+.formula-display [style*="color:#cc0000"] {
+  color: var(--danger-ink) !important;
+}

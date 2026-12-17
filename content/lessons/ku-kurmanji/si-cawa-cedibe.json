@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "1.0",
+  "id": "si-cawa-cedibe",
+  "language": "ku-kurmanji",
+  "level": 2,
+  "type": "steps",
+  "subject": "physics",
+  "title": "Sî çawa çêdibe?",
+  "description": "Ceribandineke bi fener û pêlîstokekê: ronahî û sî.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "Sî çawa çêdibe?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Fenerekê û pêlîstokekê amade bike.",
+          "emoji": "🔦",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "Sî çawa çêdibe?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Di odeyeke tarî de fenerê ber bi dîwar ve vêxe.",
+          "emoji": "🔦",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "Sî çawa çêdibe?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Pêlîstokê bixe navbera fenerê û dîwar.",
+          "emoji": "🧸",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": {
+        "text": "Sî çawa çêdibe?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Li ser dîwar sî xuya dibe! Ronahî di nav pêlîstokê re derbas nabe.",
+          "emoji": "🌑",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": {
+        "text": "Sî çawa çêdibe?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Fenerê nêzîkî pêlîstokê bike: sî mezin dibe.",
+          "emoji": "🔍",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "Sî çima çêdibe?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Tişt rê li ronahiyê digire",
+          "emoji": "🧸",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Dîwar reş e",
+          "emoji": "⬛",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Fener germ e",
+          "emoji": "🔥",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Ronahî bi rêya rast diçe. Tiştê ku li ber e, wê digire û li pişt xwe sî çêdike."
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "Fener nêzîkî pêlîstokê bû. Sî çi dibe?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Mezin dibe",
+          "emoji": "⬆️",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Biçûk dibe",
+          "emoji": "⬇️",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Winda dibe",
+          "emoji": "✨",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    }
+  ]
+}

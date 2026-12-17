@@ -1,0 +1,50 @@
+{
+  "_about": "Deny-lists and allow-lists for npm run check:charter (docs/CHARTER_CHECKS.md). Package entries match exactly, or as a prefix when they end in *. Domains match whole host names. A list can only be extended in a pull request, in the open.",
+  "paymentPackages": [
+    "stripe", "@stripe/*", "stripe-*", "react-stripe-js", "paypal*", "@paypal/*", "braintree*", "@braintree/*", "paddle*", "@paddle/*",
+    "lemonsqueezy*", "@lemonsqueezy/*", "@lemon-squeezy/*", "revenuecat*", "@revenuecat/*", "react-native-purchases*", "react-native-iap",
+    "expo-in-app-purchases", "cordova-plugin-purchase", "in-app-purchase*", "mollie*", "@mollie/*", "adyen*", "@adyen/*", "razorpay*",
+    "square", "squareup*", "@square/*", "chargebee*", "recurly*", "fastspring*", "gumroad*", "@gumroad/*", "checkout-sdk-*", "@sumup/*",
+    "klarna*", "@klarna/*", "authorizenet", "2checkout*", "@polar-sh/*", "creem*"
+  ],
+  "paymentDomains": [
+    "stripe.com", "stripe.network", "paypal.com", "paypalobjects.com", "paddle.com", "paddle.net", "lemonsqueezy.com", "lmsqueezy.com",
+    "revenuecat.com", "mollie.com", "adyen.com", "braintreegateway.com", "razorpay.com", "squareup.com", "chargebee.com", "recurly.com",
+    "fastspring.com", "gumroad.com", "klarna.com", "polar.sh", "buy.stripe.com", "checkout.com", "sumup.com", "2checkout.com"
+  ],
+  "paymentCodePatterns": [
+    "\\bnew\\s+PaymentRequest\\b", "\\bgetDigitalGoodsService\\b", "\\bwindow\\.PaymentRequest\\b", "\\bStoreKit\\b", "\\bBillingClient\\b", "\\bgoogle\\.payments\\b"
+  ],
+  "trackerPackages": [
+    "react-ga", "react-ga4", "ga-4-react", "gtag*", "@types/gtag*", "@next/third-parties", "@vercel/analytics", "@vercel/speed-insights",
+    "@segment/*", "analytics-node", "analytics-next", "@analytics/*", "use-analytics", "mixpanel*", "@mixpanel/*", "amplitude*", "@amplitude/*",
+    "hotjar*", "@hotjar/*", "react-hotjar", "posthog*", "@posthog/*", "plausible*", "@plausible-analytics/*", "next-plausible", "matomo*", "@datapunt/matomo-tracker-*",
+    "@sentry/*", "sentry*", "logrocket*", "@fullstory/*", "fullstory*", "heap-*", "@heap/*", "@microsoft/clarity", "clarity-js", "smartlook*",
+    "mouseflow*", "rudder*", "@rudderstack/*", "newrelic", "@newrelic/*", "@datadog/browser-rum*", "@datadog/browser-logs", "bugsnag*", "@bugsnag/*",
+    "rollbar", "firebase", "@firebase/analytics", "react-ga-*", "@google-analytics/*", "universal-analytics", "countly*", "@openreplay/*", "openreplay*",
+    "@pendo/*", "pendo*", "intercom*", "@intercom/*", "hubspot*", "@hubspot/*", "crisp-sdk-web", "@crisp/*", "react-adsense*", "adsense*",
+    "react-google-adsense", "@googleads/*", "google-publisher-tag*", "@types/google-publisher-tag", "react-facebook-pixel", "react-pixel", "react-tiktok-pixel", "tiktok-pixel*"
+  ],
+  "trackerDomains": [
+    "google-analytics.com", "googletagmanager.com", "googletagservices.com", "googlesyndication.com", "googleadservices.com", "doubleclick.net",
+    "analytics.google.com", "adservice.google.com", "pagead2.googlesyndication.com", "facebook.net", "connect.facebook.net", "facebook.com/tr",
+    "segment.com", "segment.io", "cdn.segment.com", "mixpanel.com", "amplitude.com", "hotjar.com", "hotjar.io", "sentry.io", "ingest.sentry.io",
+    "posthog.com", "plausible.io", "matomo.cloud", "matomo.org", "logrocket.com", "fullstory.com", "heap.io", "heapanalytics.com", "clarity.ms",
+    "smartlook.com", "mouseflow.com", "rudderstack.com", "newrelic.com", "nr-data.net", "datadoghq.com", "bugsnag.com", "rollbar.com", "firebaseio.com",
+    "google-analytics.l.google.com", "taboola.com", "outbrain.com", "criteo.com", "criteo.net", "amazon-adsystem.com", "scorecardresearch.com", "quantserve.com",
+    "adnxs.com", "adsrvr.org", "ads-twitter.com", "static.ads-twitter.com", "analytics.tiktok.com", "snap.licdn.com", "px.ads.linkedin.com", "ads.linkedin.com",
+    "hs-scripts.com", "hs-analytics.net", "hubspot.com", "intercom.io", "intercomcdn.com", "pendo.io", "countly.com", "openreplay.com", "yandex.ru/metrika",
+    "mc.yandex.ru", "counter.yandex.ru", "statcounter.com", "clicky.com", "chartbeat.com", "parsely.com", "optimizely.com", "crazyegg.com", "tawk.to",
+    "vercel-insights.com", "vitals.vercel-insights.com", "va.vercel-scripts.com"
+  ],
+  "trackerCodePatterns": [
+    "\\bgtag\\s*\\(", "\\bfbq\\s*\\(", "\\bga\\s*\\(\\s*['\"]create", "\\bdataLayer\\s*\\.\\s*push\\b", "\\bttq\\s*\\.", "\\bsnaptr\\s*\\(", "\\b_paq\\s*\\.\\s*push\\b",
+    "\\bhj\\s*\\(\\s*['\"]", "\\bmixpanel\\s*\\.\\s*(init|track)\\b", "\\bposthog\\s*\\.\\s*(init|capture)\\b", "\\bamplitude\\s*\\.\\s*(init|getInstance)\\b"
+  ],
+  "networkModules": "see NETWORK_PATTERNS in scripts/lib/charter.ts",
+  "agplCompatibleLicences": [
+    "MIT", "MIT-0", "ISC", "BSD-2-Clause", "BSD-3-Clause", "0BSD", "Apache-2.0", "Unlicense", "CC0-1.0", "CC-BY-4.0", "CC-BY-3.0", "BlueOak-1.0.0",
+    "Zlib", "WTFPL", "Python-2.0", "MPL-2.0", "Artistic-2.0", "OFL-1.1", "LGPL-2.1-only", "LGPL-2.1-or-later", "LGPL-3.0-only", "LGPL-3.0-or-later",
+    "GPL-3.0-only", "GPL-3.0-or-later", "AGPL-3.0-only", "AGPL-3.0-or-later"
+  ]
+}

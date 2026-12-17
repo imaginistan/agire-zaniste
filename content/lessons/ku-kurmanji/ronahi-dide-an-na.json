@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "1.0",
+  "id": "ronahi-dide-an-na",
+  "language": "ku-kurmanji",
+  "level": 1,
+  "type": "sort",
+  "subject": "physics",
+  "title": "Ronahî dide an na?",
+  "description": "Hin tişt ronahiyê didin, hin jî nadin. Her tiştî bixe selika wê.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "groups": [
+    {
+      "id": "dide",
+      "label": "Ronahî dide",
+      "emoji": "💡"
+    },
+    {
+      "id": "nade",
+      "label": "Ronahî nade",
+      "emoji": "🌑"
+    }
+  ],
+  "items": [
+    {
+      "id": "roj",
+      "prompt": {
+        "text": "roj",
+        "emoji": "🌞",
+        "audioUrl": null
+      },
+      "group": "dide"
+    },
+    {
+      "id": "ampul",
+      "prompt": {
+        "text": "ampûl",
+        "emoji": "💡",
+        "audioUrl": null
+      },
+      "group": "dide"
+    },
+    {
+      "id": "agir",
+      "prompt": {
+        "text": "agir",
+        "emoji": "🔥",
+        "audioUrl": null
+      },
+      "group": "dide"
+    },
+    {
+      "id": "sterk",
+      "prompt": {
+        "text": "stêrk",
+        "emoji": "⭐",
+        "audioUrl": null
+      },
+      "group": "dide"
+    },
+    {
+      "id": "pirtuk",
+      "prompt": {
+        "text": "pirtûk",
+        "emoji": "📖",
+        "audioUrl": null
+      },
+      "group": "nade"
+    },
+    {
+      "id": "dar",
+      "prompt": {
+        "text": "dar",
+        "emoji": "🌳",
+        "audioUrl": null
+      },
+      "group": "nade"
+    },
+    {
+      "id": "gog",
+      "prompt": {
+        "text": "gog",
+        "emoji": "⚽",
+        "audioUrl": null
+      },
+      "group": "nade"
+    },
+    {
+      "id": "kevir",
+      "prompt": {
+        "text": "kevir",
+        "emoji": "🪨",
+        "audioUrl": null
+      },
+      "group": "nade"
+    }
+  ]
+}

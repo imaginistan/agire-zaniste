@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "1.0",
+  "id": "sebar-chon-drust-debet",
+  "language": "ku-sorani",
+  "level": 2,
+  "type": "steps",
+  "subject": "physics",
+  "title": "سێبەر چۆن دروست دەبێت؟",
+  "description": "تاقیکردنەوەیەک بە چرا و یاریەک: ڕووناکی و سێبەر.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "سێبەر چۆن دروست دەبێت؟",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "چرایەکی دەستی و یاریەک ئامادە بکە.",
+          "emoji": "🔦",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "سێبەر چۆن دروست دەبێت؟",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "لە ژوورێکی تاریکدا چراکە بەرەو دیوار هەڵبکە.",
+          "emoji": "🔦",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "سێبەر چۆن دروست دەبێت؟",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "یارییەکە بخە نێوان چرا و دیوارەکە.",
+          "emoji": "🧸",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": {
+        "text": "سێبەر چۆن دروست دەبێت؟",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "سێبەرێک لەسەر دیوار دەردەکەوێت! ڕووناکی بە ناو یارییەکەدا تێناپەڕێت.",
+          "emoji": "🌑",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": {
+        "text": "سێبەر چۆن دروست دەبێت؟",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "چراکە نزیکی یارییەکە بکەرەوە: سێبەرەکە گەورە دەبێت.",
+          "emoji": "🔍",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "بۆچی سێبەر دروست دەبێت؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "شتەکە ڕێگە لە ڕووناکی دەگرێت",
+          "emoji": "🧸",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "دیوارەکە ڕەشە",
+          "emoji": "⬛",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "چراکە گەرمە",
+          "emoji": "🔥",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "ڕووناکی بە هێڵی ڕاست دەڕوات. ئەو شتەی لە ڕێگایدایە دەیگرێت و لە پشتیەوە سێبەر دروست دەکات."
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "چراکە نزیکی یارییەکە کرایەوە. سێبەرەکە چی لێ دێت؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "گەورە دەبێت",
+          "emoji": "⬆️",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "بچووک دەبێت",
+          "emoji": "⬇️",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "ون دەبێت",
+          "emoji": "✨",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "1.0",
+  "id": "sib-ghermez",
+  "language": "fa",
+  "level": 2,
+  "type": "story",
+  "title": "سیب قرمز",
+  "description": "یک داستان کوتاه و دو سؤال.",
+  "cefrLevel": "A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "سیب قرمز",
+        "emoji": "🍎",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "این سیب است. سیب قرمز است.",
+          "emoji": "🍎",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "سیب قرمز",
+        "emoji": "👦",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "آزاد سیب را می‌بیند. می‌گوید: «من سیب می‌خواهم.»",
+          "emoji": "👦",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "سیب قرمز",
+        "emoji": "😋",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "آزاد سیب را می‌خورد. سیب خوشمزه است!",
+          "emoji": "😋",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "سیب چه رنگی است؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "قرمز",
+          "emoji": "🔴",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "سبز",
+          "emoji": "🟢",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "آبی",
+          "emoji": "🔵",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "چه کسی سیب را می‌خورد؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "گربه",
+          "emoji": "🐱",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "آزاد",
+          "emoji": "👦",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "سگ",
+          "emoji": "🐶",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2"
+    }
+  ]
+}

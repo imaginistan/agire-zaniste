@@ -1,0 +1,216 @@
+{
+  "howTo": "Write the missing words and category names into content/lexicon.json (words → concept.words[language], categories → category.labels[language]).",
+  "languages": {
+    "ku-zazaki": {
+      "words": {
+        "orange": {
+          "emoji": "🟠",
+          "word": ""
+        },
+        "purple": {
+          "emoji": "🟣",
+          "word": ""
+        },
+        "brown": {
+          "emoji": "🟤",
+          "word": ""
+        },
+        "bird": {
+          "emoji": "🐦",
+          "word": ""
+        },
+        "sheep": {
+          "emoji": "🐑",
+          "word": ""
+        },
+        "cow": {
+          "emoji": "🐄",
+          "word": ""
+        },
+        "bee": {
+          "emoji": "🐝",
+          "word": ""
+        },
+        "butterfly": {
+          "emoji": "🦋",
+          "word": ""
+        },
+        "grapes": {
+          "emoji": "🍇",
+          "word": ""
+        },
+        "pear": {
+          "emoji": "🍐",
+          "word": ""
+        },
+        "watermelon": {
+          "emoji": "🍉",
+          "word": ""
+        },
+        "tomato": {
+          "emoji": "🍅",
+          "word": ""
+        },
+        "baby": {
+          "emoji": "👶",
+          "word": ""
+        },
+        "flower": {
+          "emoji": "🌸",
+          "word": ""
+        },
+        "sea": {
+          "emoji": "🌊",
+          "word": ""
+        },
+        "key": {
+          "emoji": "🔑",
+          "word": ""
+        },
+        "spoon": {
+          "emoji": "🥄",
+          "word": ""
+        },
+        "magnet": {
+          "emoji": "🧲",
+          "word": ""
+        },
+        "bulb": {
+          "emoji": "💡",
+          "word": ""
+        },
+        "steam": {
+          "emoji": "♨️",
+          "word": ""
+        },
+        "rainbow": {
+          "emoji": "🌈",
+          "word": ""
+        },
+        "sprout": {
+          "emoji": "🌱",
+          "word": ""
+        },
+        "plant": {
+          "emoji": "🌿",
+          "word": ""
+        },
+        "cell": {
+          "emoji": "🦠",
+          "word": ""
+        },
+        "secret": {
+          "emoji": "🔒",
+          "word": ""
+        }
+      },
+      "categories": {}
+    },
+    "tr": {
+      "words": {},
+      "categories": {
+        "colours": {
+          "emoji": "🔴",
+          "label": ""
+        },
+        "numbers": {
+          "emoji": "🔢",
+          "label": ""
+        },
+        "animals": {
+          "emoji": "🐾",
+          "label": ""
+        },
+        "food": {
+          "emoji": "🍎",
+          "label": ""
+        },
+        "family": {
+          "emoji": "👩",
+          "label": ""
+        },
+        "body": {
+          "emoji": "✋",
+          "label": ""
+        },
+        "nature": {
+          "emoji": "🌳",
+          "label": ""
+        },
+        "objects": {
+          "emoji": "📖",
+          "label": ""
+        },
+        "matter": {
+          "emoji": "🧊",
+          "label": ""
+        },
+        "energy": {
+          "emoji": "🔦",
+          "label": ""
+        },
+        "life": {
+          "emoji": "🍃",
+          "label": ""
+        },
+        "ai": {
+          "emoji": "🤖",
+          "label": ""
+        }
+      }
+    },
+    "en": {
+      "words": {},
+      "categories": {
+        "colours": {
+          "emoji": "🔴",
+          "label": ""
+        },
+        "numbers": {
+          "emoji": "🔢",
+          "label": ""
+        },
+        "animals": {
+          "emoji": "🐾",
+          "label": ""
+        },
+        "food": {
+          "emoji": "🍎",
+          "label": ""
+        },
+        "family": {
+          "emoji": "👩",
+          "label": ""
+        },
+        "body": {
+          "emoji": "✋",
+          "label": ""
+        },
+        "nature": {
+          "emoji": "🌳",
+          "label": ""
+        },
+        "objects": {
+          "emoji": "📖",
+          "label": ""
+        },
+        "matter": {
+          "emoji": "🧊",
+          "label": ""
+        },
+        "energy": {
+          "emoji": "🔦",
+          "label": ""
+        },
+        "life": {
+          "emoji": "🍃",
+          "label": ""
+        },
+        "ai": {
+          "emoji": "🤖",
+          "label": ""
+        }
+      }
+    }
+  }
+}

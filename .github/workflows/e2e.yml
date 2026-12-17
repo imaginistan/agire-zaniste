@@ -1,0 +1,105 @@
+# End-to-end tests and the accessibility scan on three engines:
+# Chromium (Android), WebKit (iPhone Safari) and Firefox.
+#
+# Cost (docs/DECISIONS.md #68, the monthly Actions allowance): Chromium runs on every pull request
+# event and every push to main. Firefox and WebKit run on pushes to main, on a pull request that is
+# ready for review (marked ready, or synchronized while not a draft) and on a manual run. Draft work
+# no longer pays for three browsers on every push; no test is skipped. A pull request is merged only
+# when it is ready for review and all three browsers are green.
+name: E2E
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A newer push to the same branch cancels the run it replaces.
+concurrency:
+  group: e2e-${{ github.head_ref || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    # WebKit runs the whole suite on one worker and needed about 29 minutes on main before the spelling
+    # tests were added (152 tests, about 26 to 30 minutes of tests alone); 45 leaves room for runner variance.
+    # A job that hangs is still stopped by Playwright's own per-test timeouts long before this.
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - project: chromium-android
+            browser: chromium
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      # The credits tests need the two invented fixture books (tests/fixtures/library), which only a
+      # build made with AGIR_E2E_FIXTURES=1 contains; the server reads them with the same setting.
+      # Same build as before otherwise, so no browser job gets slower.
+      - run: npm run build
+        env:
+          AGIR_E2E_FIXTURES: "1"
+      - name: Playwright (${{ matrix.project }})
+        env:
+          E2E_ALL_BROWSERS: "1"
+          AGIR_E2E_FIXTURES: "1"
+        run: npx playwright test --project=${{ matrix.project }}
+      - if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: playwright-results-${{ matrix.project }}
+          path: test-results/
+          retention-days: 7
+
+  e2e-other-browsers:
+    # Firefox and WebKit: on main, on a pull request that is not a draft, and on a manual run.
+    if: github.event_name != 'pull_request' || !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    # WebKit runs the whole suite on one worker and needed about 29 minutes on main before the spelling
+    # tests were added (152 tests, about 26 to 30 minutes of tests alone); 45 leaves room for runner variance.
+    # A job that hangs is still stopped by Playwright's own per-test timeouts long before this.
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - project: webkit-iphone
+            browser: webkit
+          - project: firefox
+            browser: firefox
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      # The credits tests need the two invented fixture books (tests/fixtures/library), which only a
+      # build made with AGIR_E2E_FIXTURES=1 contains; the server reads them with the same setting.
+      # Same build as before otherwise, so no browser job gets slower.
+      - run: npm run build
+        env:
+          AGIR_E2E_FIXTURES: "1"
+      - name: Playwright (${{ matrix.project }})
+        env:
+          E2E_ALL_BROWSERS: "1"
+          AGIR_E2E_FIXTURES: "1"
+        run: npx playwright test --project=${{ matrix.project }}
+      - if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: playwright-results-${{ matrix.project }}
+          path: test-results/
+          retention-days: 7

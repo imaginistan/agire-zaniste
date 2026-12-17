@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "1.0",
+  "id": "sehol-detwetewe",
+  "language": "ku-sorani",
+  "level": 2,
+  "type": "steps",
+  "subject": "chemistry",
+  "title": "سەهۆڵ دەتوێتەوە",
+  "description": "تاقیکردنەوە: سەهۆڵ دەبێتە ئاو، ئاو دەبێتە هەڵم.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "سەهۆڵ دەتوێتەوە",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "پارچە سەهۆڵێک بخە ناو پەرداخێکەوە.",
+          "emoji": "🧊",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "سەهۆڵ دەتوێتەوە",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "پەرداخەکە دابنێ بەر خۆر.",
+          "emoji": "🌞",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "سەهۆڵ دەتوێتەوە",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "سەهۆڵەکە دەتوێتەوە و دەبێتە ئاو: لە ڕەقەوە دەبێتە شل.",
+          "emoji": "💧",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": {
+        "text": "سەهۆڵ دەتوێتەوە",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "گەورەیەک ئاوەکە دەکوڵێنێت: ئاو دەبێتە هەڵم، لە شلەوە دەبێتە گاز. نزیک مەبەوە!",
+          "emoji": "♨️",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": {
+        "text": "سەهۆڵ دەتوێتەوە",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "هەڵمەکە لەسەر شووشە سارد دەبێتەوە و دیسان دەبێتە دڵۆپ.",
+          "emoji": "💧",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "بۆچی سەهۆڵەکە تواوە؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "گەرم بوو",
+          "emoji": "🌞",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "سارد بوو",
+          "emoji": "❄️",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "تاریک بوو",
+          "emoji": "🌙",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "گەرمی سەهۆڵ دەتوێنێتەوە: ماددە لە دۆخی ڕەقەوە دەچێتە دۆخی شل."
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "ئاو دەکوڵێت. چی لێی دەردەچێت؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "هەڵم (گاز)",
+          "emoji": "♨️",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "بەرد",
+          "emoji": "🪨",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "سەهۆڵ",
+          "emoji": "🧊",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    }
+  ]
+}

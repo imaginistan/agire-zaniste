@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.0",
+  "id": "hez-deng-runaki",
+  "language": "ku-sorani",
+  "level": 3,
+  "type": "logic",
+  "subject": "physics",
+  "title": "هێز، دەنگ و ڕووناکی",
+  "description": "پرسیاری لۆژیکی دەربارەی جووڵە، دەنگ و ڕووناکی.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "بروسکە دەدات. یەکەم جار چی هەست پێ دەکەین؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "ڕووناکییەکە",
+          "emoji": "⚡",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "دەنگەکە",
+          "emoji": "🔊",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "هەردووکیان پێکەوە",
+          "emoji": "🔁",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "ڕووناکی زۆر خێراترە لە دەنگ: نزیکەی ٣٠٠٠٠٠ کم لە چرکەیەکدا، دەنگ تەنها نزیکەی ٣٤٠ م لە چرکەیەکدا."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "دەنگ لە کوێ ناتوانێت بڕوات؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "بۆشاییی ئاسمان",
+          "emoji": "🌌",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "هەوا",
+          "emoji": "🎈",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "ئاو",
+          "emoji": "💧",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "دەنگ بە لەرینەوەی ماددە دەڕوات. لە بۆشاییدا ماددە نییە، بۆیە دەنگ نابیسترێت."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "تۆپێک لەسەر زەوی هێواش هێواش دەوەستێت. بۆچی؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "زەوی و هەوا هێواشی دەکەنەوە",
+          "emoji": "⚽",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "تۆپەکە ماندوو دەبێت",
+          "emoji": "😴",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "تۆپەکە دەترسێت",
+          "emoji": "😨",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "هێزێکی دژ بە جووڵە لە زەوی و هەواوە خێرایی تۆپەکە کەم دەکاتەوە."
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "موگناتیس چی ڕادەکێشێت؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "بزماری ئاسن",
+          "emoji": "🔩",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "کاغەز",
+          "emoji": "📄",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "تەختە",
+          "emoji": "🪵",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "موگناتیس ئاسن و هەندێک کانزای تر ڕادەکێشێت، نەک کاغەز و تەختە."
+    }
+  ]
+}

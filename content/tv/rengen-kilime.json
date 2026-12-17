@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0",
+  "id": "rengen-kilime",
+  "level": 1,
+  "subject": "language",
+  "title": {
+    "ku-kurmanji": "Wêneyên kilîmê",
+    "ku-sorani": "وێنەکانی بەڕە",
+    "ku-zazaki": "Resmê kilîmî",
+    "tr": "Kilimin resimleri"
+  },
+  "description": {
+    "ku-kurmanji": "Sêv, roj, dar û stêrk ji girêkên kilîmê derdikevin. Vîdyoya mînak a Agirê TV.",
+    "ku-sorani": "سێو، خۆر، دار و ئەستێرە لە گرێکانی بەڕەوە دەردەکەون. ڤیدیۆی نموونەی ئاگرێ تیڤی.",
+    "ku-zazaki": "Sa, roj, dar û estare girêyanê kilîmî ra vejîyenê. Vîdyoya nimûneyî ya Agirê TV.",
+    "tr": "Elma, güneş, ağaç ve yıldız kilim düğümlerinden doğuyor. Agirê TV örnek videosu."
+  },
+  "poster": "🌞",
+  "durationSeconds": 8,
+  "license": "CC-BY-SA-4.0",
+  "source": {
+    "kind": "self",
+    "credit": "Agirê Zanistê, drawn from the project's woven art library"
+  },
+  "contributor": { "name": "Sample content (needs native review)", "role": "seed content" },
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "video": [
+    { "url": "/content/tv/media/rengen-kilime/video.webm", "type": "video/webm; codecs=vp9" },
+    { "url": "/content/tv/media/rengen-kilime/video.mp4", "type": "video/mp4; codecs=avc1.42E01E" }
+  ],
+  "videoHasOwnAudio": false,
+  "audioTracks": [
+    {
+      "language": "ku-kurmanji",
+      "status": "placeholder",
+      "sources": [
+        { "url": "/content/tv/media/rengen-kilime/audio-ku-kurmanji.ogg", "type": "audio/ogg; codecs=opus" },
+        { "url": "/content/tv/media/rengen-kilime/audio-ku-kurmanji.m4a", "type": "audio/mp4; codecs=mp4a.40.2" }
+      ]
+    },
+    {
+      "language": "ku-sorani",
+      "status": "placeholder",
+      "sources": [
+        { "url": "/content/tv/media/rengen-kilime/audio-ku-sorani.ogg", "type": "audio/ogg; codecs=opus" },
+        { "url": "/content/tv/media/rengen-kilime/audio-ku-sorani.m4a", "type": "audio/mp4; codecs=mp4a.40.2" }
+      ]
+    },
+    {
+      "language": "ku-zazaki",
+      "status": "placeholder",
+      "sources": [
+        { "url": "/content/tv/media/rengen-kilime/audio-ku-zazaki.ogg", "type": "audio/ogg; codecs=opus" },
+        { "url": "/content/tv/media/rengen-kilime/audio-ku-zazaki.m4a", "type": "audio/mp4; codecs=mp4a.40.2" }
+      ]
+    }
+  ],
+  "subtitles": [
+    { "language": "ku-kurmanji", "url": "/content/tv/media/rengen-kilime/subtitles-ku-kurmanji.vtt" },
+    { "language": "ku-sorani", "url": "/content/tv/media/rengen-kilime/subtitles-ku-sorani.vtt" },
+    { "language": "ku-zazaki", "url": "/content/tv/media/rengen-kilime/subtitles-ku-zazaki.vtt" },
+    { "language": "tr", "url": "/content/tv/media/rengen-kilime/subtitles-tr.vtt" }
+  ]
+}

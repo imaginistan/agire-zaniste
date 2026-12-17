@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "1.0",
+  "id": "reza-humaran",
+  "language": "ku-zazaki",
+  "level": 3,
+  "type": "logic",
+  "title": "Rêza hûmaran",
+  "description": "Hûmara ke yena bivîne. Rêze teqîb bike.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "2, 4, 6, ?",
+        "emoji": "🔢",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "8"
+        },
+        {
+          "id": "o2",
+          "text": "7"
+        },
+        {
+          "id": "o3",
+          "text": "9"
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "Ferqê mabênê hûmaran bivîne."
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "1, 2, 4, 8, ?",
+        "emoji": "🔢",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "12"
+        },
+        {
+          "id": "o2",
+          "text": "10"
+        },
+        {
+          "id": "o3",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "Ferqê mabênê hûmaran bivîne."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "10, 8, 6, ?",
+        "emoji": "🔢",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "2"
+        },
+        {
+          "id": "o2",
+          "text": "4"
+        },
+        {
+          "id": "o3",
+          "text": "5"
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "Ferqê mabênê hûmaran bivîne."
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "1, 1, 2, 3, 5, ?",
+        "emoji": "🔢",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "8"
+        },
+        {
+          "id": "o2",
+          "text": "6"
+        },
+        {
+          "id": "o3",
+          "text": "7"
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "Ferqê mabênê hûmaran bivîne."
+    },
+    {
+      "id": "s5",
+      "prompt": {
+        "text": "3, 6, 9, ?",
+        "emoji": "🔢",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "10"
+        },
+        {
+          "id": "o2",
+          "text": "11"
+        },
+        {
+          "id": "o3",
+          "text": "12"
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "Ferqê mabênê hûmaran bivîne."
+    },
+    {
+      "id": "s6",
+      "prompt": {
+        "text": "5, 10, 20, 40, ?",
+        "emoji": "🔢",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "50"
+        },
+        {
+          "id": "o2",
+          "text": "80"
+        },
+        {
+          "id": "o3",
+          "text": "60"
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "Ferqê mabênê hûmaran bivîne."
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "schemaVersion": "1.0",
+  "id": "reng",
+  "language": "ku-kurmanji",
+  "level": 1,
+  "type": "vocabulary",
+  "title": "Reng",
+  "description": "Rengên bingehîn: li wêneyê rast bitikîne.",
+  "cefrLevel": "pre-A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "c1",
+      "prompt": {
+        "text": "sor",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🔴",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🟢",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🟡",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "🔴 sor"
+    },
+    {
+      "id": "c2",
+      "prompt": {
+        "text": "kesk",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🔵",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "⚫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🟢",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "🟢 kesk"
+    },
+    {
+      "id": "c3",
+      "prompt": {
+        "text": "şîn",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "⚪",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🔵",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🟡",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "🔵 şîn"
+    },
+    {
+      "id": "c4",
+      "prompt": {
+        "text": "zer",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🟡",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "⚫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🔴",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "🟡 zer"
+    },
+    {
+      "id": "c5",
+      "prompt": {
+        "text": "reş",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "⚪",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🟢",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "⚫",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "⚫ reş"
+    },
+    {
+      "id": "c6",
+      "prompt": {
+        "text": "spî",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🔵",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "⚪",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🔴",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "⚪ spî"
+    }
+  ],
+  "translations": {
+    "tr": {
+      "items": {
+        "c1": {
+          "prompt": "kırmızı",
+          "hint": "🔴 kırmızı"
+        },
+        "c2": {
+          "prompt": "yeşil",
+          "hint": "🟢 yeşil"
+        },
+        "c3": {
+          "prompt": "mavi",
+          "hint": "🔵 mavi"
+        },
+        "c4": {
+          "prompt": "sarı",
+          "hint": "🟡 sarı"
+        },
+        "c5": {
+          "prompt": "siyah",
+          "hint": "⚫ siyah"
+        },
+        "c6": {
+          "prompt": "beyaz",
+          "hint": "⚪ beyaz"
+        }
+      }
+    },
+    "ku-sorani": {
+      "title": "ڕەنگەکان",
+      "items": {
+        "c1": {
+          "prompt": "سوور",
+          "hint": "🔴 سوور"
+        },
+        "c2": {
+          "prompt": "سەوز",
+          "hint": "🟢 سەوز"
+        },
+        "c3": {
+          "prompt": "شین",
+          "hint": "🔵 شین"
+        },
+        "c4": {
+          "prompt": "زەرد",
+          "hint": "🟡 زەرد"
+        },
+        "c5": {
+          "prompt": "ڕەش",
+          "hint": "⚫ ڕەش"
+        },
+        "c6": {
+          "prompt": "سپی",
+          "hint": "⚪ سپی"
+        }
+      }
+    }
+  }
+}

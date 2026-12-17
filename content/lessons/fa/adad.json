@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "1.0",
+  "id": "adad",
+  "language": "fa",
+  "level": 1,
+  "type": "vocabulary",
+  "title": "عددها ۱–۵",
+  "description": "بشمار: چند سیب هست؟",
+  "cefrLevel": "pre-A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "n1",
+      "prompt": {
+        "text": "یک",
+        "emoji": "1️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "یک"
+    },
+    {
+      "id": "n2",
+      "prompt": {
+        "text": "دو",
+        "emoji": "2️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "دو"
+    },
+    {
+      "id": "n3",
+      "prompt": {
+        "text": "سه",
+        "emoji": "3️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2",
+      "hint": "سه"
+    },
+    {
+      "id": "n4",
+      "prompt": {
+        "text": "چهار",
+        "emoji": "4️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "hint": "چهار"
+    },
+    {
+      "id": "n5",
+      "prompt": {
+        "text": "پنج",
+        "emoji": "5️⃣",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "emoji": "🍎🍎🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "emoji": "🍎🍎🍎🍎🍎",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o3",
+      "hint": "پنج"
+    }
+  ]
+}

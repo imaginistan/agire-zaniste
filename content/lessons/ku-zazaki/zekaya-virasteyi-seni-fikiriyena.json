@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.0",
+  "id": "zekaya-virasteyi-seni-fikiriyena",
+  "language": "ku-zazaki",
+  "level": 3,
+  "type": "story",
+  "subject": "ai",
+  "title": "Zekaya viraşteyî senî fikirîyena?",
+  "description": "Yew hîkaye: makîneyî senî musenê, çira xeletî kenê û çira daneyê ma nimite yê.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "Zekaya viraşteyî senî fikirîyena?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Zekaya viraşteyî mezg nîya. Ena yew programa komputerî ya ke hetê zaf nimûneyan ra museno.",
+          "emoji": "🧠",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "Zekaya viraşteyî senî fikirîyena?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Nimûne: ma hezar resmê pisîngan musnenê ci. Nimûneyan vîneno: goş, çim, zimbêl.",
+          "emoji": "🐱",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "Zekaya viraşteyî senî fikirîyena?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Labelê eke heme resmî pisîngê sipîyî bê, beno ke yew pisîngêka sîya nas nêkero. Daneyê kêmî yan yewalî xeletî ardenê.",
+          "emoji": "❌",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": {
+        "text": "Zekaya viraşteyî senî fikirîyena?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Zekaya viraşteyî tayê reyan bi bawerî çîyê xeletî vana. Coka ma her tim kontrol kenê û persenê.",
+          "emoji": "❓",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": {
+        "text": "Zekaya viraşteyî senî fikirîyena?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Daneyê to yê xusûsî — name, adres, resm, şîfre — nimite yê. Înan nêde programan û kesanê ke ti nas nêkenî.",
+          "emoji": "🔒",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "Zekaya viraşteyî senî musena?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Hetê zaf nimûneyan (daneyan) ra",
+          "emoji": "📊",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Heme çî xo ra zana",
+          "emoji": "🧠",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Hewnan vînena",
+          "emoji": "🌙",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Nimûneyan daneyan de vînena. Bê nimûne, nêşena bimuso."
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "Çira zekaya viraşteyî pisîngê sîyay nas nêkerd?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Heme nimûneyî pisîngê sipîyî bî",
+          "emoji": "🐱",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Pisîngê sîyayî çin ê",
+          "emoji": "⚫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Komputer bîbi qefelîyaye",
+          "emoji": "💻",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Daneyê yewalî netîceyê xeletî danê. Nimûneyê zafî û cîyayî lazim ê."
+    },
+    {
+      "id": "q3",
+      "prompt": {
+        "text": "Zekaya viraşteyî cewabêk dana. Ti se kenî?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Yewna çimeyî ra kontrol kena",
+          "emoji": "🔬",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Bê persî bawer kena",
+          "emoji": "✅",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Kesî rê nêvana",
+          "emoji": "🤐",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Zekaya viraşteyî şena xelet bo. Kontrolkerdiş aqil o."
+    },
+    {
+      "id": "q4",
+      "prompt": {
+        "text": "Yew program adresê keyeyê to persena. Ti se kenî?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nêdan û yew pîlî ra persena",
+          "emoji": "🔒",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Nusena",
+          "emoji": "✏️",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Resmê keyeyî zî rusnena",
+          "emoji": "🏠",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Daneyê xusûsî nimite yê. Verê cû maye, pî yan malimê xo ra bipers."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "1.0",
+  "id": "req-shil-gaz",
+  "language": "ku-sorani",
+  "level": 1,
+  "type": "sort",
+  "subject": "chemistry",
+  "title": "ڕەق، شل یان گاز؟",
+  "description": "ماددە سێ دۆخی هەیە. هەر شتێک بخە سەبەتەکەی خۆی.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "groups": [
+    {
+      "id": "req",
+      "label": "ڕەق",
+      "emoji": "🪨"
+    },
+    {
+      "id": "shil",
+      "label": "شل",
+      "emoji": "💧"
+    },
+    {
+      "id": "gaz",
+      "label": "گاز",
+      "emoji": "🎈"
+    }
+  ],
+  "items": [
+    {
+      "id": "berd",
+      "prompt": {
+        "text": "بەرد",
+        "emoji": "🪨",
+        "audioUrl": null
+      },
+      "group": "req"
+    },
+    {
+      "id": "sehol",
+      "prompt": {
+        "text": "سەهۆڵ",
+        "emoji": "🧊",
+        "audioUrl": null
+      },
+      "group": "req"
+    },
+    {
+      "id": "klil",
+      "prompt": {
+        "text": "کلیل",
+        "emoji": "🔑",
+        "audioUrl": null
+      },
+      "group": "req"
+    },
+    {
+      "id": "aw",
+      "prompt": {
+        "text": "ئاو",
+        "emoji": "💧",
+        "audioUrl": null
+      },
+      "group": "shil"
+    },
+    {
+      "id": "shir",
+      "prompt": {
+        "text": "شیر",
+        "emoji": "🥛",
+        "audioUrl": null
+      },
+      "group": "shil"
+    },
+    {
+      "id": "helm",
+      "prompt": {
+        "text": "هەڵم",
+        "emoji": "♨️",
+        "audioUrl": null
+      },
+      "group": "gaz"
+    },
+    {
+      "id": "hewa",
+      "prompt": {
+        "text": "هەوای ناو باڵۆن",
+        "emoji": "🎈",
+        "audioUrl": null
+      },
+      "group": "gaz"
+    }
+  ]
+}

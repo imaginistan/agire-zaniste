@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below and preserve the founder attribution (see LICENSE-ADDITIONAL-TERMS.md)."
+type: software
+title: "Agirê Zanistê"
+abstract: "Open-source, decentralised digital school and gamified AI education platform, started for Kurdish children (ages 3–15) and open to every stateless or endangered language community. PWA front end, decoupled JSON curriculum, teacher AI studio with voice recording and automatic GitHub pull requests, and Open Badges 3.0 diplomas."
+authors:
+  - given-names: "Esat"
+    family-names: "Kaya"
+    orcid: "https://orcid.org/0009-0003-4224-7546"
+  - given-names: "Ahmet"
+    family-names: "Argiş"
+    orcid: "https://orcid.org/0009-0000-3271-1382"
+version: 0.1.0
+date-released: "2026-11-01"
+license: AGPL-3.0-or-later
+repository-code: "https://github.com/kayaesatt-byte/agire-zaniste"
+url: "https://github.com/kayaesatt-byte/agire-zaniste"
+keywords:
+  - education
+  - endangered-languages
+  - kurdish
+  - kurmanji
+  - sorani
+  - zazaki
+  - mother-tongue-education
+  - open-badges
+  - progressive-web-app
+  - open-educational-resources

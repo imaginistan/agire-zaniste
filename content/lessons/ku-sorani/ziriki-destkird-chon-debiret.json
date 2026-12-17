@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.0",
+  "id": "ziriki-destkird-chon-debiret",
+  "language": "ku-sorani",
+  "level": 3,
+  "type": "story",
+  "subject": "ai",
+  "title": "زیرەکیی دەستکرد چۆن بیر دەکاتەوە؟",
+  "description": "چیرۆکێک دەربارەی فێربوونی ئامێرەکان، هەڵەکانیان و نهێنیی داتا.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "زیرەکیی دەستکرد چۆن بیر دەکاتەوە؟",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "زیرەکیی دەستکرد مێشک نییە. بەرنامەیەکی کۆمپیوتەرە کە لە نموونەیەکی زۆر فێر دەبێت.",
+          "emoji": "🧠",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "زیرەکیی دەستکرد چۆن بیر دەکاتەوە؟",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "بۆ نموونە: هەزار وێنەی پشیلەی پیشان دەدەین. نموونەکان دەبینێت: گوێ، چاو، سمێڵ.",
+          "emoji": "🐱",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "زیرەکیی دەستکرد چۆن بیر دەکاتەوە؟",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "بەڵام ئەگەر هەموو وێنەکان پشیلەی سپی بن، لەوانەیە پشیلەیەکی ڕەش نەناسێتەوە. داتای کەم یان یەکلایەنە دەبێتە هۆی هەڵە.",
+          "emoji": "❌",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": {
+        "text": "زیرەکیی دەستکرد چۆن بیر دەکاتەوە؟",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "زیرەکیی دەستکرد هەندێک جار بە دڵنیاییەوە شتی هەڵە دەڵێت. بۆیە هەمیشە دەپشکنین و دەپرسین.",
+          "emoji": "❓",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": {
+        "text": "زیرەکیی دەستکرد چۆن بیر دەکاتەوە؟",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "داتا تایبەتییەکانت — ناو، ناونیشان، وێنە، وشەی نهێنی — نهێنین. مەیاندە بە بەرنامە و کەسانێک کە نایانناسیت.",
+          "emoji": "🔒",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "زیرەکیی دەستکرد چۆن فێر دەبێت؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "لە نموونەی زۆر (داتا)",
+          "emoji": "📊",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "هەموو شتێک خۆی دەزانێت",
+          "emoji": "🧠",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "خەون دەبینێت",
+          "emoji": "🌙",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "نموونەکان لە داتادا دەبینێت. بێ نموونە ناتوانێت فێر ببێت."
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "بۆچی زیرەکیی دەستکرد پشیلە ڕەشەکەی نەناسییەوە؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "هەموو نموونەکان پشیلەی سپی بوون",
+          "emoji": "🐱",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "پشیلەی ڕەش بوونی نییە",
+          "emoji": "⚫",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "کۆمپیوتەرەکە ماندوو بوو",
+          "emoji": "💻",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "داتای یەکلایەنە ئەنجامی هەڵە دەدات. نموونەی زۆر و جیاواز پێویستە."
+    },
+    {
+      "id": "q3",
+      "prompt": {
+        "text": "زیرەکیی دەستکرد وەڵامێک دەداتەوە. تۆ چی دەکەیت؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "لە سەرچاوەیەکی تر دەیپشکنم",
+          "emoji": "🔬",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "بێ پرسیار باوەڕ دەکەم",
+          "emoji": "✅",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "بە کەس ناڵێم",
+          "emoji": "🤐",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "زیرەکیی دەستکرد دەتوانێت هەڵە بێت. پشکنین ژیرییە."
+    },
+    {
+      "id": "q4",
+      "prompt": {
+        "text": "بەرنامەیەک ناونیشانی ماڵەکەت دەپرسێت. چی دەکەیت؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "نایدەم و لە گەورەیەک دەپرسم",
+          "emoji": "🔒",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "دەینووسم",
+          "emoji": "✏️",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "وێنەی ماڵەکەش دەنێرم",
+          "emoji": "🏠",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "داتا تایبەتییەکان نهێنین. سەرەتا لە دایک، باوک یان مامۆستاکەت بپرسە."
+    }
+  ]
+}

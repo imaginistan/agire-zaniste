@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "1.0",
+  "id": "siye-seni-virazina",
+  "language": "ku-zazaki",
+  "level": 2,
+  "type": "steps",
+  "subject": "physics",
+  "title": "Sîye senî virazîyena?",
+  "description": "Ceribnayîş bi fener û kayêk: roşnî û sîye.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "Sîye senî virazîyena?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Yew fener û yew kay hadre ke.",
+          "emoji": "🔦",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "Sîye senî virazîyena?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Yew odaya tarî de fenerî dês ser o vêşne.",
+          "emoji": "🔦",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "Sîye senî virazîyena?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Kay bierze mabênê fenerî û dêsî.",
+          "emoji": "🧸",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": {
+        "text": "Sîye senî virazîyena?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Dês ser o sîye aseno! Roşnî kay ra nêvîyarena.",
+          "emoji": "🌑",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "prompt": {
+        "text": "Sîye senî virazîyena?",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Fenerî nizdîyê kay ke: sîye gird bena.",
+          "emoji": "🔍",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "Sîye çira virazîyena?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Çî verê roşnî gêno",
+          "emoji": "🧸",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Dês sîya yo",
+          "emoji": "⬛",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Fener germ o",
+          "emoji": "🔥",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Roşnî raşt şona. Çîyo ke verê ci de yo, ae gêno û peyê xo de sîye virazeno."
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "Fener nizdîyê kay bi. Sîye se bena?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Gird bena",
+          "emoji": "⬆️",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Qij bena",
+          "emoji": "⬇️",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Vindî bena",
+          "emoji": "✨",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    }
+  ]
+}

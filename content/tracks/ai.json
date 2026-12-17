@@ -1,0 +1,704 @@
+{
+  "version": 1,
+  "id": "ai",
+  "subject": "ai",
+  "needsReview": true,
+  "title": {
+    "en": "AI education",
+    "tr": "Yapay zekâ öğrenimi",
+    "ku-kurmanji": "Perwerdeya zekaya çêkirî",
+    "ku-sorani": "پەروەردەی زیرەکیی دەستکرد",
+    "ku-zazaki": "Perwerdeyê zekaya viraşteyî",
+    "ar": "تعليم الذكاء الاصطناعي",
+    "fa": "آموزش هوش مصنوعی"
+  },
+  "intro": {
+    "en": "A programme in three levels: from 'is it alive or a machine?' to designing your own project and asking whether AI is fair. Every unit has a lesson in Kurmanji, Sorani and Zazaki, a screen-free activity and a check for the one who teaches.",
+    "tr": "Üç seviyeli bir program: 'canlı mı, makine mi?' sorusundan kendi projeni tasarlamaya ve yapay zekânın adil olup olmadığını sorgulamaya. Her ünitede Kurmancî, Soranî ve Zazakî bir ders, ekransız bir etkinlik ve öğreten için bir kontrol var.",
+    "ku-kurmanji": "Bernameyeke sê astî: ji 'zindî ye an makîne?' heta sêwirana projeya xwe û pirsîna ka zekaya çêkirî dadperwer e. Di her yekîneyê de dersek bi Kurmancî, Soranî û Zazakî, çalakiyeke bê ekran û kontrolek ji bo mamoste heye."
+  },
+  "framework": {
+    "name": "UNESCO AI competency framework for students (2024)",
+    "url": "https://unesdoc.unesco.org/ark:/48223/pf0000391105",
+    "note": {
+      "en": "Units are mapped to its four dimensions and three levels; the mapping is ours.",
+      "tr": "Üniteler çerçevenin dört boyutuna ve üç seviyesine eşlendi; eşleştirme bize aittir.",
+      "ku-kurmanji": "Yekîne bi çar rehend û sê astên wê re hatine lihevkirin; lihevanîn ya me ye."
+    }
+  },
+  "contentLanguages": [
+    "ku-kurmanji",
+    "ku-sorani",
+    "ku-zazaki"
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "stage": "understand",
+      "weeks": 4,
+      "sessionsPerWeek": 1,
+      "title": {
+        "en": "Machines and patterns",
+        "tr": "Makineler ve örüntüler",
+        "ku-kurmanji": "Makîne û nimûne",
+        "ku-sorani": "ئامێر و نموونە",
+        "ku-zazaki": "Makîne û nimûne",
+        "ar": "الآلات والأنماط",
+        "fa": "ماشین‌ها و الگوها"
+      },
+      "summary": {
+        "en": "Children tell living things from machines, sort by pattern, give a robot step-by-step commands and learn that machines help but people care.",
+        "tr": "Çocuklar canlıyı makineden ayırır, örüntüye göre sınıflar, robota adım adım komut verir ve makinenin yardım ettiğini ama sevginin insandan geldiğini öğrenir.",
+        "ku-kurmanji": "Zarok zindiyan ji makîneyan cuda dikin, li gorî nimûneyan kom dikin, gav bi gav fermanan didin robotê û fêr dibin ku makîne alîkar in, lê hezkirin ji mirovan tê."
+      },
+      "units": [
+        {
+          "id": "makine-ci-ye",
+          "dimensions": [
+            "human",
+            "techniques"
+          ],
+          "minutes": 20,
+          "title": {
+            "en": "What is a machine?",
+            "tr": "Makine nedir?",
+            "ku-kurmanji": "Makîne çi ye?",
+            "ku-sorani": "ئامێر چییە؟",
+            "ku-zazaki": "Makîne çi ya?"
+          },
+          "goal": {
+            "en": "Tell living things from machines.",
+            "tr": "Canlıyı makineden ayırt eder.",
+            "ku-kurmanji": "Zindiyan ji makîneyan cuda dike."
+          },
+          "lessons": {
+            "ku-kurmanji": [
+              "zindi-an-makine"
+            ],
+            "ku-sorani": [
+              "zindu-yan-amer"
+            ],
+            "ku-zazaki": [
+              "ciwiyayi-yan-makine"
+            ]
+          },
+          "unplugged": {
+            "en": "Walk around the room: children point at things and say 'alive' or 'machine'. Ask: does it eat? does it grow? does it need a plug or a battery?",
+            "tr": "Sınıfta dolaşın: çocuklar eşyaları gösterip 'canlı' ya da 'makine' desin. Sorun: yemek yer mi? büyür mü? fişe ya da pile ihtiyacı var mı?",
+            "ku-kurmanji": "Li odeyê bigerin: zarok tiştan nîşan didin û dibêjin 'zindî' an 'makîne'. Bipirsin: ma dixwe? mezin dibe? pîl an kabloyê dixwaze?"
+          },
+          "check": {
+            "en": "The child sorts five pictures into living and machine with at most one mistake.",
+            "tr": "Çocuk beş resmi en fazla bir hatayla canlı/makine olarak ayırır.",
+            "ku-kurmanji": "Zarok pênc wêneyan bi herî zêde şaşiyekê kom dike."
+          }
+        },
+        {
+          "id": "nimune-nas-bike",
+          "dimensions": [
+            "techniques"
+          ],
+          "minutes": 20,
+          "title": {
+            "en": "Spot the pattern",
+            "tr": "Örüntüyü bul",
+            "ku-kurmanji": "Nimûneyê nas bike",
+            "ku-sorani": "نموونەکە بناسەوە",
+            "ku-zazaki": "Nimûne nas bike"
+          },
+          "goal": {
+            "en": "Group things by one feature, the way a machine looks for patterns.",
+            "tr": "Bir makinenin örüntü araması gibi, nesneleri tek bir özelliğe göre gruplar.",
+            "ku-kurmanji": "Wek makîneyekê, tiştan li gorî taybetiyekê kom dike."
+          },
+          "lessons": {
+            "ku-kurmanji": [
+              "rengan-kom-bike"
+            ],
+            "ku-sorani": [
+              "rengekan-kombikewe"
+            ],
+            "ku-zazaki": [
+              "rengan-kom-ke"
+            ]
+          },
+          "unplugged": {
+            "en": "Mix red and green objects (or paper squares) on the floor. Children are 'sorting machines': each child may only look at colour and must say the rule out loud.",
+            "tr": "Yere kırmızı ve yeşil nesneler (ya da kâğıt kareler) karıştırın. Çocuklar 'sınıflama makinesi' olur: yalnızca renge bakabilir ve kuralı yüksek sesle söylemelidir.",
+            "ku-kurmanji": "Tiştên sor û kesk li erdê tevlihev bikin. Zarok dibin 'makîneyên komkirinê': tenê li rengan dinêrin û rêzikê bi deng dibêjin."
+          },
+          "check": {
+            "en": "The child says the rule ('red here, green there') before sorting.",
+            "tr": "Çocuk sınıflamadan önce kuralı söyler ('kırmızılar buraya, yeşiller şuraya').",
+            "ku-kurmanji": "Zarok berî komkirinê rêzikê dibêje."
+          }
+        },
+        {
+          "id": "robot-ferman",
+          "dimensions": [
+            "techniques",
+            "design"
+          ],
+          "minutes": 25,
+          "title": {
+            "en": "Commands for a robot",
+            "tr": "Robota komutlar",
+            "ku-kurmanji": "Fermanên ji robotê re",
+            "ku-sorani": "فەرمان بۆ ڕۆبۆت",
+            "ku-zazaki": "Fermanê robotî rê"
+          },
+          "goal": {
+            "en": "Give clear step-by-step commands and fix a wrong step.",
+            "tr": "Açık, adım adım komut verir ve yanlış bir adımı düzeltir.",
+            "ku-kurmanji": "Fermanên zelal gav bi gav dide û gaveke şaş sererast dike."
+          },
+          "activity": {
+            "kind": "game",
+            "template": "robot-to-apple",
+            "text": {
+              "en": "Game studio: steer the robot to the apple with the arrow keys, then read the rules that make it work.",
+              "tr": "Oyun stüdyosu: robotu ok tuşlarıyla elmaya götür, sonra oyunu çalıştıran kurallara bak.",
+              "ku-kurmanji": "Studyoya lîstikan: robotê bi tîran bibe ba sêvê, paşê li rêzikên lîstikê binêre."
+            }
+          },
+          "unplugged": {
+            "en": "One child is the robot, another gives commands: 'one step forward', 'turn left'. The robot only does exactly what is said. Swap roles.",
+            "tr": "Bir çocuk robot olur, diğeri komut verir: 'bir adım ileri', 'sola dön'. Robot yalnızca söyleneni yapar. Roller değişir.",
+            "ku-kurmanji": "Zarokek dibe robot, yê din fermanan dide: 'gavek pêş', 'bizivire çepê'. Robot tenê tiştê ku tê gotin dike. Rol biguherînin."
+          },
+          "check": {
+            "en": "The child guides the robot (or a friend) to a target in at most two tries.",
+            "tr": "Çocuk robotu (ya da arkadaşını) en fazla iki denemede hedefe ulaştırır.",
+            "ku-kurmanji": "Zarok robotê (an hevalekî) di herî zêde du ceriban de digihîne armancê."
+          }
+        },
+        {
+          "id": "makine-alikar",
+          "dimensions": [
+            "human",
+            "ethics"
+          ],
+          "minutes": 20,
+          "title": {
+            "en": "Machines that help",
+            "tr": "Yardım eden makineler",
+            "ku-kurmanji": "Makîneyên alîkar",
+            "ku-sorani": "ئامێرە یارمەتیدەرەکان",
+            "ku-zazaki": "Makîneyê ardimkerî"
+          },
+          "goal": {
+            "en": "Name helpful machines, know what only people can do, and ask an adult before telling a machine about yourself.",
+            "tr": "Yardımcı makineleri sayar, yalnızca insanların yapabileceklerini bilir, bir makineye kendinden söz etmeden önce bir büyüğe sorar.",
+            "ku-kurmanji": "Makîneyên alîkar dijmêre, dizane ku çi tenê ji mirovan tê, û berî ku li ser xwe tiştekî bibêje ji mezinekî dipirse."
+          },
+          "lessons": {
+            "ku-kurmanji": [
+              "makine-alikar"
+            ],
+            "ku-sorani": [
+              "amer-yarmeti-dedat"
+            ],
+            "ku-zazaki": [
+              "makineyi-ardim-kene"
+            ]
+          },
+          "unplugged": {
+            "en": "Draw 'a machine that helps my family'. Then each child finishes the sentence: 'A machine cannot …'.",
+            "tr": "'Aileme yardım eden bir makine' çizin. Sonra her çocuk şu cümleyi tamamlar: 'Bir makine … yapamaz'.",
+            "ku-kurmanji": "'Makîneyeke ku alîkariya malbata min dike' xêz bikin. Paşê her zarok dibêje: 'Makîne nikare …'."
+          },
+          "check": {
+            "en": "Asked 'a game asks your name and address: what do you do?', the child answers 'I ask an adult'.",
+            "tr": "'Bir oyun adını ve adresini soruyor, ne yaparsın?' sorusuna çocuk 'bir büyüğe sorarım' der.",
+            "ku-kurmanji": "Li pirsa 'lîstikek nav û navnîşana te dipirse, tu çi dikî?' zarok dibêje 'ji mezinekî dipirsim'."
+          }
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "stage": "apply",
+      "weeks": 6,
+      "sessionsPerWeek": 1,
+      "title": {
+        "en": "Algorithms and data",
+        "tr": "Algoritmalar ve veri",
+        "ku-kurmanji": "Algorîtma û dane",
+        "ku-sorani": "ئەلگۆریتم و داتا",
+        "ku-zazaki": "Algorîtma û dane",
+        "ar": "الخوارزميات والبيانات",
+        "fa": "الگوریتم‌ها و داده"
+      },
+      "summary": {
+        "en": "Children write step-by-step instructions, use if/then rules in their own games, collect and count data, and teach a 'machine' with labelled examples.",
+        "tr": "Çocuklar adım adım talimat yazar, kendi oyunlarında eğer/o zaman kuralları kullanır, veri toplayıp sayar ve etiketli örneklerle bir 'makineye' öğretir.",
+        "ku-kurmanji": "Zarok rêwerzên gav bi gav dinivîsin, di lîstikên xwe de rêzikên eger/wê demê bi kar tînin, dane berhev dikin û dijmêrin, û bi mînakên nîşankirî makîneyekê hîn dikin."
+      },
+      "units": [
+        {
+          "id": "algoritma",
+          "dimensions": [
+            "techniques"
+          ],
+          "minutes": 35,
+          "title": {
+            "en": "Step by step",
+            "tr": "Adım adım",
+            "ku-kurmanji": "Gav bi gav",
+            "ku-sorani": "هەنگاو بە هەنگاو",
+            "ku-zazaki": "Gam bi gam"
+          },
+          "goal": {
+            "en": "Put the steps of a task in the right order and explain why order matters.",
+            "tr": "Bir işin adımlarını doğru sıraya koyar ve sıranın neden önemli olduğunu açıklar.",
+            "ku-kurmanji": "Gavên karekî bi rêza rast datîne û rave dike çima rêz girîng e."
+          },
+          "lessons": {
+            "ku-kurmanji": [
+              "algoritma-gav-bi-gav"
+            ],
+            "ku-sorani": [
+              "algorithm-hengaw"
+            ],
+            "ku-zazaki": [
+              "algoritma-gam-bi-gam"
+            ]
+          },
+          "unplugged": {
+            "en": "Write the steps for making tea or planting a seed on cards, shuffle them and let another group put them in order.",
+            "tr": "Çay yapmanın ya da tohum ekmenin adımlarını kartlara yazın, karıştırın ve başka bir grup sıraya koysun.",
+            "ku-kurmanji": "Gavên çêkirina çayê an çandina tovekê li ser kartan binivîsin, tevlihev bikin û bila komeke din rêz bike."
+          },
+          "check": {
+            "en": "The child orders five step cards correctly and finds the one step that was missing.",
+            "tr": "Çocuk beş adım kartını doğru sıralar ve eksik adımı bulur.",
+            "ku-kurmanji": "Zarok pênc kartên gavan rast rêz dike û gava kêm dibîne."
+          }
+        },
+        {
+          "id": "eger-we-deme",
+          "dimensions": [
+            "techniques",
+            "design"
+          ],
+          "minutes": 40,
+          "title": {
+            "en": "If… then…",
+            "tr": "Eğer… o zaman…",
+            "ku-kurmanji": "Eger… wê demê…",
+            "ku-sorani": "ئەگەر… ئەوا…",
+            "ku-zazaki": "Eke… o wext…"
+          },
+          "goal": {
+            "en": "Read and write if/then rules and predict what a rule will do.",
+            "tr": "Eğer/o zaman kurallarını okur, yazar ve bir kuralın ne yapacağını önceden söyler.",
+            "ku-kurmanji": "Rêzikên eger/wê demê dixwîne, dinivîse û pêşbîn dike ka rêzik dê çi bike."
+          },
+          "lessons": {
+            "ku-kurmanji": [
+              "eger-we-deme"
+            ],
+            "ku-sorani": [
+              "eger-ewa"
+            ],
+            "ku-zazaki": [
+              "eke-o-wext"
+            ]
+          },
+          "activity": {
+            "kind": "game",
+            "template": "collect-apples",
+            "text": {
+              "en": "Game studio: open 'Collect the apples', change one rule (for example 2 points per apple) and test your change.",
+              "tr": "Oyun stüdyosu: 'Elmaları topla' oyununu aç, bir kuralı değiştir (örneğin elma başına 2 puan) ve değişikliğini dene.",
+              "ku-kurmanji": "Studyoya lîstikan: 'Sêvan berhev bike' veke, rêzikekê biguherîne (mînak: ji bo her sêvê 2 xal) û biceribîne."
+            }
+          },
+          "unplugged": {
+            "en": "Play 'Simon says' with rules: 'IF I raise my hand, THEN you clap'. Children invent their own rules for the class.",
+            "tr": "Kurallarla bir oyun oynayın: 'EĞER elimi kaldırırsam, O ZAMAN el çırpın'. Çocuklar sınıf için kendi kurallarını uydurur.",
+            "ku-kurmanji": "Bi rêzikan bilîzin: 'EGER ez destê xwe rakim, WÊ DEMÊ li çepikan bidin'. Zarok rêzikên xwe ji polê re çêdikin."
+          },
+          "check": {
+            "en": "The child changes a rule in the game studio and says beforehand what will happen.",
+            "tr": "Çocuk oyun stüdyosunda bir kuralı değiştirir ve ne olacağını önceden söyler.",
+            "ku-kurmanji": "Zarok di studyoyê de rêzikekê diguherîne û berê dibêje ka dê çi bibe."
+          }
+        },
+        {
+          "id": "dane-ci-ye",
+          "dimensions": [
+            "techniques",
+            "human"
+          ],
+          "minutes": 35,
+          "title": {
+            "en": "What is data?",
+            "tr": "Veri nedir?",
+            "ku-kurmanji": "Dane çi ye?",
+            "ku-sorani": "داتا چییە؟",
+            "ku-zazaki": "Dane çi ya?"
+          },
+          "goal": {
+            "en": "Collect answers from the class, count them and read the result.",
+            "tr": "Sınıftan cevap toplar, sayar ve sonucu okur.",
+            "ku-kurmanji": "Ji polê bersivan berhev dike, dijmêre û encamê dixwîne."
+          },
+          "lessons": {
+            "ku-kurmanji": [
+              "dane-bijmere"
+            ],
+            "ku-sorani": [
+              "data-bijmere"
+            ],
+            "ku-zazaki": [
+              "dane-bihumare"
+            ]
+          },
+          "unplugged": {
+            "en": "Class survey: 'Which fruit do you like most?'. Make a tally on the board or with stones, then decide together what the data says.",
+            "tr": "Sınıf anketi: 'En çok hangi meyveyi seversin?'. Tahtaya çentik atın ya da taşlarla sayın, sonra verinin ne söylediğine birlikte karar verin.",
+            "ku-kurmanji": "Anketa polê: 'Tu herî zêde kîjan fêkiyî hez dikî?'. Li ser text an bi keviran bijmêrin, paşê bi hev re biryar bidin ka dane çi dibêje."
+          },
+          "check": {
+            "en": "The child reads a small tally chart and says which group is biggest and by how much.",
+            "tr": "Çocuk küçük bir çetele tablosunu okur, hangi grubun en büyük olduğunu ve farkı söyler.",
+            "ku-kurmanji": "Zarok tabloyeke biçûk dixwîne û dibêje kîjan kom mezintir e û çiqas."
+          }
+        },
+        {
+          "id": "makineye-fer-bike",
+          "dimensions": [
+            "techniques",
+            "ethics"
+          ],
+          "minutes": 40,
+          "title": {
+            "en": "Teach the machine",
+            "tr": "Makineye öğret",
+            "ku-kurmanji": "Makîneyê hîn bike",
+            "ku-sorani": "ئامێر فێر بکە",
+            "ku-zazaki": "Makîneyî bimusne"
+          },
+          "goal": {
+            "en": "Understand that a machine learns from labelled examples, and that few or wrong examples give wrong answers.",
+            "tr": "Makinenin etiketli örneklerden öğrendiğini, az ya da yanlış örneğin yanlış cevap verdirdiğini anlar.",
+            "ku-kurmanji": "Fêm dike ku makîne ji mînakên nîşankirî hîn dibe, û mînakên kêm an şaş bersivên şaş didin."
+          },
+          "lessons": {
+            "ku-kurmanji": [
+              "makineye-hin-bike"
+            ],
+            "ku-sorani": [
+              "amer-fer-bike"
+            ],
+            "ku-zazaki": [
+              "makineyi-bimusne"
+            ]
+          },
+          "unplugged": {
+            "en": "'Human classifier' game: one child is the machine and has only seen three examples of 'fruit'. Show a new picture: does the machine guess right? Add more examples and try again.",
+            "tr": "'İnsan sınıflandırıcı' oyunu: bir çocuk makinedir ve 'meyve' için yalnızca üç örnek görmüştür. Yeni bir resim gösterin: makine doğru tahmin ediyor mu? Daha çok örnek ekleyip tekrar deneyin.",
+            "ku-kurmanji": "Lîstika 'mirovê komker': zarokek makîne ye û tenê sê mînakên 'fêkî' dîtine. Wêneyeke nû nîşan bidin: ma makîne rast texmîn dike? Mînakên zêdetir lê zêde bikin û dîsa biceribînin."
+          },
+          "check": {
+            "en": "The child explains in their own words why more and more varied examples help.",
+            "tr": "Çocuk daha çok ve daha çeşitli örneğin neden yardımcı olduğunu kendi sözleriyle açıklar.",
+            "ku-kurmanji": "Zarok bi gotinên xwe rave dike çima mînakên zêdetir û cudatir alîkar in."
+          }
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "stage": "create",
+      "weeks": 8,
+      "sessionsPerWeek": 1,
+      "title": {
+        "en": "AI and society",
+        "tr": "Yapay zekâ ve toplum",
+        "ku-kurmanji": "Zekaya çêkirî û civak",
+        "ku-sorani": "زیرەکیی دەستکرد و کۆمەڵگا",
+        "ku-zazaki": "Zekaya viraşteyî û komel",
+        "ar": "الذكاء الاصطناعي والمجتمع",
+        "fa": "هوش مصنوعی و جامعه"
+      },
+      "summary": {
+        "en": "Students learn how AI learns and fails, examine bias (including how little Kurdish data exists), protect their privacy, and make their own project.",
+        "tr": "Öğrenenler yapay zekânın nasıl öğrendiğini ve yanıldığını öğrenir, önyargıyı inceler (Kürtçe verinin ne kadar az olduğu dahil), mahremiyetlerini korur ve kendi projelerini yapar.",
+        "ku-kurmanji": "Xwendekar fêr dibin ka zekaya çêkirî çawa hîn dibe û şaş dibe, alîgiriyê lêkolîn dikin (di nav de kêmbûna daneyên Kurdî), nepeniya xwe diparêzin û projeya xwe çêdikin."
+      },
+      "units": [
+        {
+          "id": "zeka-cawa-difikire",
+          "dimensions": [
+            "techniques",
+            "human"
+          ],
+          "minutes": 45,
+          "title": {
+            "en": "How does AI 'think'?",
+            "tr": "Yapay zekâ nasıl 'düşünür'?",
+            "ku-kurmanji": "Zekaya çêkirî çawa 'difikire'?",
+            "ku-sorani": "زیرەکیی دەستکرد چۆن 'بیر دەکاتەوە'؟",
+            "ku-zazaki": "Zekaya viraşteyî senî 'fikirîyena'?"
+          },
+          "goal": {
+            "en": "Explain that AI finds patterns in data and predicts, and that it can be confidently wrong.",
+            "tr": "Yapay zekânın veride örüntü bulup tahmin yaptığını ve kendinden emin biçimde yanılabileceğini açıklar.",
+            "ku-kurmanji": "Rave dike ku zekaya çêkirî di daneyan de nimûneyan dibîne û texmîn dike, û dikare bi bawerî şaş be."
+          },
+          "lessons": {
+            "ku-kurmanji": [
+              "zekaya-cekiri-cawa-difikire"
+            ],
+            "ku-sorani": [
+              "ziriki-destkird-chon-debiret"
+            ],
+            "ku-zazaki": [
+              "zekaya-virasteyi-seni-fikiriyena"
+            ]
+          },
+          "unplugged": {
+            "en": "Predict-the-next-word game: read the start of a sentence and let the class guess the next word. Discuss: you guessed from patterns you have heard. That is roughly what a language model does.",
+            "tr": "Sonraki kelimeyi tahmin et oyunu: bir cümlenin başını okuyun, sınıf sonraki kelimeyi tahmin etsin. Konuşun: duyduğunuz örüntülerden tahmin ettiniz. Bir dil modeli de kabaca bunu yapar.",
+            "ku-kurmanji": "Lîstika texmînkirina peyva din: destpêka hevokekê bixwînin, bila pol peyva din texmîn bike. Biaxivin: we ji nimûneyên ku we bihîstine texmîn kir. Modeleke zimên jî bi qasî vê dike."
+          },
+          "check": {
+            "en": "The student gives one example of an AI mistake and says why it could happen.",
+            "tr": "Öğrenen yapay zekâ hatasına bir örnek verir ve neden olabileceğini söyler.",
+            "ku-kurmanji": "Xwendekar mînakek ji şaşiyeke zekaya çêkirî dide û dibêje çima dibe."
+          }
+        },
+        {
+          "id": "aligiri-u-dadperweri",
+          "dimensions": [
+            "ethics",
+            "human"
+          ],
+          "minutes": 45,
+          "title": {
+            "en": "Bias and fairness",
+            "tr": "Önyargı ve adalet",
+            "ku-kurmanji": "Alîgirî û dadperwerî",
+            "ku-sorani": "لایەنگری و دادپەروەری",
+            "ku-zazaki": "Alîgirî û heqperwerî"
+          },
+          "goal": {
+            "en": "Recognise that missing or one-sided data makes AI unfair, and suggest how to fix it.",
+            "tr": "Eksik ya da tek yanlı verinin yapay zekâyı adaletsiz yaptığını fark eder ve nasıl düzeltileceğini önerir.",
+            "ku-kurmanji": "Fêm dike ku daneyên kêm an yekalî zekaya çêkirî ne-dadperwer dikin, û rêyên sererastkirinê pêşniyar dike."
+          },
+          "lessons": {
+            "ku-kurmanji": [
+              "aligiri-u-dadperweri"
+            ],
+            "ku-sorani": [
+              "layengiri-u-dadperweri"
+            ],
+            "ku-zazaki": [
+              "aligiri-u-heqperweri"
+            ]
+          },
+          "unplugged": {
+            "en": "Try a voice assistant or translator (on the teacher's device) with a sentence in Kurdish and in a big language. Compare. Why does one work better? Who could collect better Kurdish data, and how, with consent?",
+            "tr": "Bir sesli asistanı ya da çeviri aracını (öğretenin cihazında) bir Kürtçe ve bir büyük dilde cümleyle deneyin. Karşılaştırın. Biri neden daha iyi çalışıyor? Daha iyi Kürtçe veriyi kim, nasıl ve rızayla toplayabilir?",
+            "ku-kurmanji": "Alîkareke dengî an wergêrekê (li ser cîhaza mamoste) bi hevokeke Kurdî û bi hevokeke bi zimanekî mezin biceribînin. Berawird bikin. Çima yek baştir dixebite? Kî dikare daneyên Kurdî yên baştir, çawa û bi razîbûnê berhev bike?"
+          },
+          "check": {
+            "en": "The student names one cause of bias and one fix.",
+            "tr": "Öğrenen önyargının bir nedenini ve bir çözümünü söyler.",
+            "ku-kurmanji": "Xwendekar sedemek û çareseriyek ji bo alîgiriyê dibêje."
+          }
+        },
+        {
+          "id": "nepeni-u-ewlehi",
+          "dimensions": [
+            "ethics",
+            "human"
+          ],
+          "minutes": 45,
+          "title": {
+            "en": "Privacy and safety",
+            "tr": "Mahremiyet ve güvenlik",
+            "ku-kurmanji": "Nepenî û ewlehî",
+            "ku-sorani": "نهێنی و سەلامەتی",
+            "ku-zazaki": "Nimitîye û ewlehî"
+          },
+          "goal": {
+            "en": "Protect personal data, check before sharing possible fakes, and give apps only the permissions they need.",
+            "tr": "Kişisel veriyi korur, sahte olabilecek içeriği paylaşmadan önce kontrol eder ve uygulamalara yalnızca gereken izinleri verir.",
+            "ku-kurmanji": "Daneyên kesane diparêze, berî parvekirina naverokên belkî sexte kontrol dike, û tenê destûrên hewce dide sepanan."
+          },
+          "lessons": {
+            "ku-kurmanji": [
+              "nepeni-u-ewlehi"
+            ],
+            "ku-sorani": [
+              "nheni-u-selameti"
+            ],
+            "ku-zazaki": [
+              "nimitiye-u-ewlehi"
+            ]
+          },
+          "unplugged": {
+            "en": "Sort cards into 'fine to share', 'ask an adult', 'never share' (favourite colour, password, home address, a drawing, a photo of a friend). Discuss the friend's photo: whose permission is needed?",
+            "tr": "Kartları 'paylaşılabilir', 'bir büyüğe sor', 'asla paylaşma' olarak ayırın (sevdiğin renk, şifre, ev adresi, bir çizim, bir arkadaşın fotoğrafı). Arkadaşın fotoğrafını konuşun: kimin izni gerekir?",
+            "ku-kurmanji": "Kartan bikin sê kom: 'dikare were parvekirin', 'ji mezinekî bipirse', 'qet parve neke' (rengê hezkirî, şîfre, navnîşana malê, xêzek, wêneyê hevalekî). Li ser wêneyê heval biaxivin: destûra kê lazim e?"
+          },
+          "check": {
+            "en": "The student sorts the cards correctly and explains one way to check a suspicious video.",
+            "tr": "Öğrenen kartları doğru ayırır ve şüpheli bir videoyu kontrol etmenin bir yolunu açıklar.",
+            "ku-kurmanji": "Xwendekar kartan rast kom dike û rêyekê ji bo kontrolkirina vîdyoyeke gumanbar rave dike."
+          }
+        },
+        {
+          "id": "afirandin",
+          "dimensions": [
+            "design",
+            "human",
+            "ethics"
+          ],
+          "minutes": 90,
+          "title": {
+            "en": "Create: my own project",
+            "tr": "Üret: kendi projem",
+            "ku-kurmanji": "Biafirîne: projeya min",
+            "ku-sorani": "دروست بکە: پڕۆژەکەی خۆم",
+            "ku-zazaki": "Biafirne: projeya mi"
+          },
+          "goal": {
+            "en": "Design a small rule-based game or a short film that explains one idea about AI, and present it with its limits.",
+            "tr": "Yapay zekâyla ilgili bir fikri anlatan küçük, kurala dayalı bir oyun ya da kısa bir film tasarlar ve sınırlarıyla birlikte sunar.",
+            "ku-kurmanji": "Lîstikeke biçûk a bi rêzikan an fîlmekî kurt ê ku ramanekê li ser zekaya çêkirî rave dike çêdike, û bi sînorên wê pêşkêş dike."
+          },
+          "activity": {
+            "kind": "game",
+            "text": {
+              "en": "Game studio or media studio: make a game whose rules 'decide' like a simple AI, or a short film about bias or privacy, narrated in your language.",
+              "tr": "Oyun stüdyosu ya da medya stüdyosu: kuralları basit bir yapay zekâ gibi 'karar veren' bir oyun ya da önyargı veya mahremiyet üzerine kendi dilinde seslendirilmiş kısa bir film yap.",
+              "ku-kurmanji": "Studyoya lîstikan an studyoya medyayê: lîstikeke ku rêzikên wê wek zekaya çêkirî ya sade 'biryar didin', an fîlmekî kurt li ser alîgirî an nepeniyê, bi zimanê xwe dengdayî, çêbike."
+            }
+          },
+          "unplugged": {
+            "en": "Plan on paper first: who is it for, what idea does it explain, what could go wrong, who must give permission (for voices or faces)?",
+            "tr": "Önce kâğıt üzerinde planlayın: kimin için, hangi fikri anlatıyor, ne ters gidebilir, (sesler ya da yüzler için) kim izin vermeli?",
+            "ku-kurmanji": "Pêşî li ser kaxezê plan bikin: ji bo kê ye, kîjan ramanê rave dike, çi dikare şaş biçe, (ji bo deng an rûyan) divê kî destûrê bide?"
+          },
+          "check": {
+            "en": "The student presents the project and names one thing it cannot do or could get wrong.",
+            "tr": "Öğrenen projesini sunar ve projenin yapamayacağı ya da yanlış yapabileceği bir şeyi söyler.",
+            "ku-kurmanji": "Xwendekar projeya xwe pêşkêş dike û tiştekî ku nikare bike an dikare şaş bike dibêje."
+          }
+        }
+      ]
+    }
+  ],
+  "guide": [
+    {
+      "id": "how-it-runs",
+      "title": {
+        "en": "How the programme runs",
+        "tr": "Program nasıl işler",
+        "ku-kurmanji": "Bername çawa dimeşe"
+      },
+      "body": [
+        {
+          "en": "Three levels follow the age groups: 3–6 Understand (4 weeks), 7–10 Apply (6 weeks), 11–15 Create (8 weeks). Each level has four units; one unit is one or two sessions.",
+          "tr": "Üç seviye yaş gruplarını izler: 3–6 Anlamak (4 hafta), 7–10 Uygulamak (6 hafta), 11–15 Üretmek (8 hafta). Her seviyede dört ünite vardır; bir ünite bir ya da iki derstir.",
+          "ku-kurmanji": "Sê ast li pey komên temenan diçin: 3–6 Fêmkirin (4 hefte), 7–10 Bikaranîn (6 hefte), 11–15 Afirandin (8 hefte). Di her astê de çar yekîne hene; yekîneyek yek an du ders e."
+        },
+        {
+          "en": "Units build on each other, so teach them in order. A child who joins later starts at the first unit of their age level; older beginners can do the younger level's lessons quickly as a warm-up.",
+          "tr": "Üniteler birbirinin üzerine kurulur, bu yüzden sırayla işleyin. Sonradan katılan çocuk kendi yaş seviyesinin ilk ünitesinden başlar; büyük yaşta başlayanlar küçük seviyenin derslerini ısınma olarak hızlıca yapabilir.",
+          "ku-kurmanji": "Yekîne li ser hev ava dibin, loma bi rêzê bixwînin. Zarokê ku paşê tê, ji yekîneya yekem a asta temenê xwe dest pê dike; yên mezin dikarin dersên asta biçûk bi lez wek germbûn bikin."
+        }
+      ]
+    },
+    {
+      "id": "session",
+      "title": {
+        "en": "One session",
+        "tr": "Bir ders",
+        "ku-kurmanji": "Dersek"
+      },
+      "body": [
+        {
+          "en": "1. Unplugged warm-up (about a third of the time): the activity on the unit card, with objects, bodies or paper. 2. App lesson: each child or pair plays the unit's lesson in their language. 3. Studio activity, if the unit has one. 4. Circle talk: ask the unit's check question.",
+          "tr": "1. Ekransız ısınma (sürenin yaklaşık üçte biri): ünite kartındaki etkinlik; nesnelerle, bedenle ya da kâğıtla. 2. Uygulama dersi: her çocuk ya da ikili, ünitenin dersini kendi dilinde oynar. 3. Varsa stüdyo etkinliği. 4. Çember konuşması: ünitenin kontrol sorusunu sorun.",
+          "ku-kurmanji": "1. Germbûna bê ekran (nêzîkî sêyeka demê): çalakiya li ser karta yekîneyê; bi tiştan, bi laş an bi kaxezê. 2. Dersa sepanê: her zarok an cot dersa yekîneyê bi zimanê xwe dilîze. 3. Çalakiya studyoyê, eger hebe. 4. Axaftina xelekê: pirsa kontrolê ya yekîneyê bipirsin."
+        },
+        {
+          "en": "Screen time stays short: for 3–6 year olds the app part is about 10 minutes.",
+          "tr": "Ekran süresi kısa kalır: 3–6 yaş için uygulama bölümü yaklaşık 10 dakikadır.",
+          "ku-kurmanji": "Dema ekranê kurt dimîne: ji bo 3–6 salî beşa sepanê nêzîkî 10 deqeyan e."
+        }
+      ]
+    },
+    {
+      "id": "no-devices",
+      "title": {
+        "en": "Without enough devices",
+        "tr": "Yeterli cihaz yoksa",
+        "ku-kurmanji": "Eger cîhaz têr nebin"
+      },
+      "body": [
+        {
+          "en": "Every unit works with one device for the whole group: play the lesson together on the teacher's phone, children answer by pointing or voting. Lessons and the studios work offline once opened.",
+          "tr": "Her ünite tüm grup için tek bir cihazla işlenebilir: dersi öğretenin telefonunda birlikte oynayın, çocuklar göstererek ya da oylayarak cevap versin. Dersler ve stüdyolar bir kez açıldıktan sonra internetsiz çalışır.",
+          "ku-kurmanji": "Her yekîne bi yek cîhazê ji bo tevahiya komê dixebite: dersê bi hev re li ser telefona mamoste bilîzin, zarok bi nîşandanê an dengdanê bersiv didin. Ders û studyo piştî vekirina yekem bê înternet dixebitin."
+        }
+      ]
+    },
+    {
+      "id": "assessment",
+      "title": {
+        "en": "Checking progress",
+        "tr": "İlerlemeyi izleme",
+        "ku-kurmanji": "Şopandina pêşketinê"
+      },
+      "body": [
+        {
+          "en": "The stars on this page come from the lessons played on this device and never leave it. The 'check' on each unit card is for the teacher's eyes and ears: watch and listen, do not grade. A unit is done when most children can do the check.",
+          "tr": "Bu sayfadaki yıldızlar bu cihazda oynanan derslerden gelir ve cihazdan hiç çıkmaz. Her ünite kartındaki 'kontrol' öğretenin gözü ve kulağı içindir: izleyin ve dinleyin, not vermeyin. Çocukların çoğu kontrolü yapabildiğinde ünite tamamlanmış sayılır.",
+          "ku-kurmanji": "Stêrkên vê rûpelê ji dersên ku li ser vê cîhazê hatine lîstin tên û qet ji cîhazê dernakevin. 'Kontrol'a li ser her karta yekîneyê ji bo çav û guhên mamoste ye: binêrin û guhdarî bikin, not nedin. Dema piraniya zarokan kontrolê dikarin bikin, yekîne qediyaye."
+        }
+      ]
+    },
+    {
+      "id": "ethics",
+      "title": {
+        "en": "Safety and ethics for the teacher",
+        "tr": "Öğreten için güvenlik ve etik",
+        "ku-kurmanji": "Ewlehî û exlaq ji bo mamoste"
+      },
+      "body": [
+        {
+          "en": "Children never need an account or an online AI for this programme. If you show a real AI tool, use your own device, never type a child's name, face or voice into it, and talk about what it got wrong.",
+          "tr": "Bu program için çocukların hiçbir zaman hesaba ya da çevrimiçi bir yapay zekâya ihtiyacı yoktur. Gerçek bir yapay zekâ aracı gösterecekseniz kendi cihazınızı kullanın, asla bir çocuğun adını, yüzünü ya da sesini girmeyin ve aracın nerede yanıldığını konuşun.",
+          "ku-kurmanji": "Ji bo vê bernameyê zarok qet hewceyê hesabekê an zekaya çêkirî ya serhêl nînin. Eger hûn amûreke rastîn nîşan bidin, cîhaza xwe bi kar bînin, qet nav, rû an dengê zarokekî nekin nav, û biaxivin ka li ku şaş bû."
+        },
+        {
+          "en": "Talk about AI as a tool made by people, not as a person or a friend. Keep the core above politics: discuss data and fairness for all languages and communities.",
+          "tr": "Yapay zekâdan bir kişi ya da arkadaş gibi değil, insanların yaptığı bir araç olarak söz edin. Çekirdeği siyasetin üstünde tutun: veriyi ve adaleti tüm diller ve topluluklar için konuşun.",
+          "ku-kurmanji": "Li ser zekaya çêkirî wek amûreke ku mirovan çêkiriye biaxivin, ne wek kes an heval. Bingehê li ser siyasetê bihêlin: li ser dane û dadperweriyê ji bo hemû ziman û civakan biaxivin."
+        }
+      ]
+    },
+    {
+      "id": "framework",
+      "title": {
+        "en": "Where this comes from",
+        "tr": "Bu program nereden geliyor",
+        "ku-kurmanji": "Ev bername ji ku tê"
+      },
+      "body": [
+        {
+          "en": "The units follow the four dimensions (human-centred mindset, ethics of AI, AI techniques and applications, AI system design) and three levels (understand, apply, create) of UNESCO's AI competency framework for students (2024). The mapping is ours and is open to review.",
+          "tr": "Üniteler UNESCO'nun öğrenenler için yapay zekâ yeterlik çerçevesinin (2024) dört boyutunu (insan merkezli bakış, yapay zekâ etiği, yapay zekâ teknikleri ve uygulamaları, yapay zekâ sistem tasarımı) ve üç seviyesini (anlamak, uygulamak, üretmek) izler. Eşleştirme bize aittir ve incelemeye açıktır.",
+          "ku-kurmanji": "Yekîne li pey çar rehendan (nêrîna mirov-navendî, exlaqa zekaya çêkirî, teknîk û sepanên zekaya çêkirî, sêwirana pergalên zekaya çêkirî) û sê astên (fêmkirin, bikaranîn, afirandin) çarçoveya jêhatîbûna zekaya çêkirî ya UNESCO ji bo xwendekaran (2024) diçin. Lihevanîn ya me ye û ji bo nirxandinê vekirî ye."
+        }
+      ]
+    }
+  ]
+}

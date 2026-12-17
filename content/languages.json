@@ -1,0 +1,89 @@
+[
+  {
+    "code": "ku-kurmanji",
+    "bcp47": "kmr",
+    "name": "Kurmancî",
+    "englishName": "Kurdish (Kurmanji)",
+    "script": "Latn",
+    "dir": "ltr",
+    "stewards": [],
+    "speechLang": "ku",
+    "numerals": "latn",
+    "altScript": {
+      "script": "Arab",
+      "transliterator": "kmr-latn-arab",
+      "numerals": "arab"
+    }
+  },
+  {
+    "code": "ku-sorani",
+    "bcp47": "ckb",
+    "name": "سۆرانی",
+    "englishName": "Kurdish (Sorani)",
+    "script": "Arab",
+    "dir": "rtl",
+    "stewards": [],
+    "speechLang": "ckb",
+    "numerals": "arab",
+    "altScript": {
+      "script": "Latn",
+      "transliterator": "ckb-arab-latn",
+      "numerals": "latn"
+    }
+  },
+  {
+    "code": "ku-zazaki",
+    "bcp47": "zza",
+    "name": "Zazakî",
+    "englishName": "Zazaki",
+    "script": "Latn",
+    "dir": "ltr",
+    "stewards": [],
+    "speechLang": "zza",
+    "numerals": "latn"
+  },
+  {
+    "code": "ar",
+    "bcp47": "ar",
+    "name": "العربية",
+    "englishName": "Arabic",
+    "script": "Arab",
+    "dir": "rtl",
+    "stewards": [],
+    "speechLang": "ar",
+    "numerals": "arab"
+  },
+  {
+    "code": "fa",
+    "bcp47": "fa",
+    "name": "فارسی",
+    "englishName": "Persian",
+    "script": "Arab",
+    "dir": "rtl",
+    "stewards": [],
+    "speechLang": "fa",
+    "numerals": "arabext"
+  },
+  {
+    "code": "tr",
+    "bcp47": "tr",
+    "name": "Türkçe",
+    "englishName": "Turkish",
+    "script": "Latn",
+    "dir": "ltr",
+    "stewards": [],
+    "speechLang": "tr",
+    "numerals": "latn"
+  },
+  {
+    "code": "en",
+    "bcp47": "en",
+    "name": "English",
+    "englishName": "English",
+    "script": "Latn",
+    "dir": "ltr",
+    "stewards": [],
+    "speechLang": "en",
+    "numerals": "latn"
+  }
+]

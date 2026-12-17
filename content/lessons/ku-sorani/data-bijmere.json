@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0",
+  "id": "data-bijmere",
+  "language": "ku-sorani",
+  "level": 2,
+  "type": "logic",
+  "subject": "ai",
+  "title": "داتا چییە؟",
+  "description": "داتا ئەو زانیارییانەن کە کۆیان دەکەینەوە، دەیانژمێرین و ڕێکیان دەخەین. ئامێرەکان لە داتا فێر دەبن.",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-02",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "s1",
+      "prompt": {
+        "text": "🍎🍎🍎 🍌🍌 — کامیان زیاترن؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "سێو",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "مۆز",
+          "emoji": "🍌",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "یەکسانن",
+          "emoji": "⚖️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "s2",
+      "prompt": {
+        "text": "لە ١٠ منداڵمان پرسی: ٦ کەس سەگیان خۆش دەوێت، ٤ کەس پشیلە. کامیان زیاتر خۆشەویستە؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "سەگ",
+          "emoji": "🐶",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "پشیلە",
+          "emoji": "🐱",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "یەکسانن",
+          "emoji": "⚖️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "٦ لە ٤ زیاترە. ئەمە داتایە: پرسیمان، ژماردمان، کۆمان کردەوە."
+    },
+    {
+      "id": "s3",
+      "prompt": {
+        "text": "داتا چییە؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "ئەو زانیارییانەی کۆیان دەکەینەوە و دەیانژمێرین",
+          "emoji": "📊",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "جۆرێک میوە",
+          "emoji": "🍎",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "ناوی ڕۆبۆتێک",
+          "emoji": "🤖",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "s4",
+      "prompt": {
+        "text": "بۆ ئەوەی ئامێر پشیلە بناسێتەوە، چی پێویستە؟",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "زۆر وێنەی جیاوازی پشیلە",
+          "emoji": "🐱",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "تەنها یەک وێنە",
+          "emoji": "1️⃣",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "هیچ",
+          "emoji": "❌",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "ئامێر لە زۆر نموونەی جیاواز فێر دەبێت. داتای کەم هەڵە دروست دەکات."
+    }
+  ]
+}

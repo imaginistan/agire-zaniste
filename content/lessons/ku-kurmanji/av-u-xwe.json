@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "1.0",
+  "id": "av-u-xwe",
+  "language": "ku-kurmanji",
+  "level": 2,
+  "type": "steps",
+  "subject": "chemistry",
+  "title": "Av û xwê",
+  "description": "Ceribandineke biçûk: xwê di avê de çi dibe?",
+  "cefrLevel": "pre-A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "Av û xwê",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Avê bike nav qedehekê.",
+          "emoji": "🥛",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "Av û xwê",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Kevçiyek xwê lê zêde bike.",
+          "emoji": "🧂",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "Av û xwê",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Bi kevçî tevlihev bike û temaşe bike.",
+          "emoji": "🥄",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "prompt": {
+        "text": "Av û xwê",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Xwê winda bû? Na — ew di avê de heliya!",
+          "emoji": "✨",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "Xwê çû ku derê?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "Di avê de heliya",
+          "emoji": "💧",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Firiya",
+          "emoji": "🕊️",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "Ket erdê",
+          "emoji": "⬇️",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1",
+      "explanation": "Xwê di avê de dihele: tu nabînî, lê tama avê şor dibe."
+    }
+  ]
+}

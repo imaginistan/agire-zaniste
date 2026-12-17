@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "1.0",
+  "id": "saya-sure",
+  "language": "ku-zazaki",
+  "level": 2,
+  "type": "story",
+  "title": "Saya Sûre",
+  "description": "Yew hîkaya kilme û di persî.",
+  "cefrLevel": "A1",
+  "contributor": {
+    "name": "Sample content (needs native review)",
+    "role": "seed content"
+  },
+  "license": "CC-BY-SA-4.0",
+  "version": 1,
+  "createdAt": "2026-11-01",
+  "needsReview": true,
+  "rewards": {
+    "starsPerCorrect": 2,
+    "bonusForPerfect": 3
+  },
+  "items": [
+    {
+      "id": "p1",
+      "prompt": {
+        "text": "Saya Sûre",
+        "emoji": "🍎",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Na sa ya. Sa sûr a.",
+          "emoji": "🍎",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "prompt": {
+        "text": "Saya Sûre",
+        "emoji": "👦",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Azad sa vîneno. O vano: \"Ez sa wazena.\"",
+          "emoji": "👦",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "prompt": {
+        "text": "Saya Sûre",
+        "emoji": "😋",
+        "audioUrl": null
+      },
+      "storyPages": [
+        {
+          "text": "Azad sa weno. Sa weş a!",
+          "emoji": "😋",
+          "audioUrl": null
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "prompt": {
+        "text": "Sa çi reng a?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "sûr",
+          "emoji": "🔴",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "kesk",
+          "emoji": "🟢",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "kewe",
+          "emoji": "🔵",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o1"
+    },
+    {
+      "id": "q2",
+      "prompt": {
+        "text": "Kam sa weno?",
+        "audioUrl": null
+      },
+      "options": [
+        {
+          "id": "o1",
+          "text": "pisîng",
+          "emoji": "🐱",
+          "audioUrl": null
+        },
+        {
+          "id": "o2",
+          "text": "Azad",
+          "emoji": "👦",
+          "audioUrl": null
+        },
+        {
+          "id": "o3",
+          "text": "kutik",
+          "emoji": "🐶",
+          "audioUrl": null
+        }
+      ],
+      "correctOptionId": "o2"
+    }
+  ]
+}
